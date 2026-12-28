@@ -383,5 +383,838 @@
     "type": "Influence",
     "note": "Einstein's relativity extended and revised Newtonian mechanics and gravity.",
     "verification": "starter; references pending"
+  },
+  {
+    "from": "homer",
+    "to": "plato",
+    "type": "Influence",
+    "note": "Plato repeatedly examined and criticized Homeric poetry in the Republic.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "plato",
+    "to": "diogenes",
+    "type": "Association",
+    "note": "Ancient anecdotes portray encounters and disagreements between Plato and Diogenes; details are uncertain.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "plato",
+    "to": "augustine-of-hippo",
+    "type": "Influence",
+    "note": "Platonic thought, mediated by Neoplatonism, shaped Augustine's philosophy.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "aristotle",
+    "to": "thomas-aquinas",
+    "type": "Influence",
+    "note": "Aquinas extensively interpreted Aristotle in his theological and philosophical works.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "albertus-magnus",
+    "to": "thomas-aquinas",
+    "type": "Teaching",
+    "note": "Aquinas studied under Albertus in Paris and Cologne.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "epictetus",
+    "to": "marcus-aurelius",
+    "type": "Influence",
+    "note": "Marcus explicitly credits access to Epictetus's teachings in Meditations.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "hippocrates",
+    "to": "galen",
+    "type": "Influence",
+    "note": "Galen interpreted and extended Hippocratic medicine.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "aristotle",
+    "to": "galen",
+    "type": "Influence",
+    "note": "Aristotelian biology and logic informed Galen's medical philosophy.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "aristotle",
+    "to": "avicenna",
+    "type": "Influence",
+    "note": "Avicenna developed a distinctive philosophical system through engagement with Aristotle.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "archimedes",
+    "to": "galileo-galilei",
+    "type": "Influence",
+    "note": "Archimedean mechanics and hydrostatics shaped Galileo's mathematical physics.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "galileo-galilei",
+    "to": "isaac-newton",
+    "type": "Influence",
+    "note": "Galileo's studies of motion helped establish foundations for Newtonian mechanics.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "william-gilbert",
+    "to": "johannes-kepler",
+    "type": "Influence",
+    "note": "Kepler drew on Gilbert's magnetic theory in developing physical explanations of planetary motion.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "william-harvey",
+    "to": "rene-descartes",
+    "type": "Influence",
+    "note": "Descartes discussed Harvey's discovery of circulation while disputing his explanation of the heartbeat.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "rene-descartes",
+    "to": "christiaan-huygens",
+    "type": "Influence",
+    "note": "Huygens engaged critically with Cartesian mechanics and optics.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "robert-boyle",
+    "to": "john-locke",
+    "type": "Association",
+    "note": "Locke knew Boyle and participated in his scientific circle.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "isaac-newton",
+    "to": "john-locke",
+    "type": "Correspondence",
+    "note": "Newton and Locke exchanged letters on theology and other subjects.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "isaac-newton",
+    "to": "voltaire",
+    "type": "Influence",
+    "note": "Voltaire popularized Newtonian physics in France.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "john-locke",
+    "to": "voltaire",
+    "type": "Influence",
+    "note": "Voltaire praised Locke's empiricism in Letters on England.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "john-locke",
+    "to": "david-hume",
+    "type": "Influence",
+    "note": "Hume developed and criticized the empiricist tradition associated with Locke.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "david-hume",
+    "to": "immanuel-kant",
+    "type": "Influence",
+    "note": "Kant credited Hume with interrupting his dogmatic slumber.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "isaac-newton",
+    "to": "immanuel-kant",
+    "type": "Influence",
+    "note": "Newtonian physics shaped Kant's early cosmology and critical philosophy.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "immanuel-kant",
+    "to": "georg-wilhelm-friedrich-hegel",
+    "type": "Influence",
+    "note": "Hegel developed his idealism through critical engagement with Kant.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "immanuel-kant",
+    "to": "arthur-schopenhauer",
+    "type": "Influence",
+    "note": "Schopenhauer explicitly built his philosophy on Kant's distinction between appearances and things in themselves.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "georg-wilhelm-friedrich-hegel",
+    "to": "arthur-schopenhauer",
+    "type": "Association",
+    "note": "Schopenhauer attacked Hegel's philosophy and deliberately scheduled competing Berlin lectures; this was an intellectual rivalry, not a recorded formal debate.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "arthur-schopenhauer",
+    "to": "friedrich-nietzsche",
+    "type": "Influence",
+    "note": "Nietzsche's early philosophy was deeply shaped by Schopenhauer before he rejected much of it.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "plato",
+    "to": "friedrich-nietzsche",
+    "type": "Influence",
+    "note": "Nietzsche critically engaged with Platonism throughout his work.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "socrates",
+    "to": "friedrich-nietzsche",
+    "type": "Influence",
+    "note": "Nietzsche examined Socrates as a decisive figure in Greek intellectual history.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "gautama-buddha",
+    "to": "arthur-schopenhauer",
+    "type": "Influence",
+    "note": "Schopenhauer engaged with Buddhist teachings through European sources.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "georg-wilhelm-friedrich-hegel",
+    "to": "karl-marx",
+    "type": "Influence",
+    "note": "Marx transformed Hegelian dialectics through his materialist critique.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "karl-marx",
+    "to": "friedrich-engels",
+    "type": "Collaboration",
+    "note": "They coauthored the Communist Manifesto and collaborated for decades.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "karl-marx",
+    "to": "vladimir-lenin",
+    "type": "Influence",
+    "note": "Lenin adapted Marx's theory to revolutionary organization and Russian politics.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "friedrich-engels",
+    "to": "vladimir-lenin",
+    "type": "Influence",
+    "note": "Lenin drew extensively on Engels's political and philosophical writings.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "vladimir-lenin",
+    "to": "joseph-stalin",
+    "type": "Association",
+    "note": "They worked together in the Bolshevik leadership, with significant disagreements near Lenin's death.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "vladimir-lenin",
+    "to": "mao-zedong",
+    "type": "Influence",
+    "note": "Leninist revolutionary theory shaped Mao's political thought.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "karl-marx",
+    "to": "mao-zedong",
+    "type": "Influence",
+    "note": "Mao adapted Marxism to China's revolutionary circumstances.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "joseph-stalin",
+    "to": "mao-zedong",
+    "type": "Association",
+    "note": "They met in Moscow and negotiated the Sino-Soviet alliance.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "vladimir-lenin",
+    "to": "ho-chi-minh",
+    "type": "Influence",
+    "note": "Ho described Lenin's theses on colonial questions as decisive to his political development.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "karl-marx",
+    "to": "fidel-castro",
+    "type": "Influence",
+    "note": "Marxism became an ideological foundation of Castro's government.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "mao-zedong",
+    "to": "ho-chi-minh",
+    "type": "Association",
+    "note": "The leaders met and maintained political relations during the Vietnamese revolutionary struggle.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "peter-kropotkin",
+    "to": "vladimir-lenin",
+    "type": "Correspondence",
+    "note": "Kropotkin met Lenin and wrote to him criticizing Bolshevik policies.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "charles-darwin",
+    "to": "peter-kropotkin",
+    "type": "Influence",
+    "note": "Kropotkin developed his account of mutual aid through engagement with evolutionary theory.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "charles-darwin",
+    "to": "karl-marx",
+    "type": "Influence",
+    "note": "Marx read Darwin and discussed his significance in correspondence with Engels.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "ralph-waldo-emerson",
+    "to": "henry-david-thoreau",
+    "type": "Association",
+    "note": "Emerson mentored Thoreau, who lived on Emerson's land at Walden Pond.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "ralph-waldo-emerson",
+    "to": "friedrich-nietzsche",
+    "type": "Influence",
+    "note": "Nietzsche read and admired Emerson's essays.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "fyodor-dostoevsky",
+    "to": "friedrich-nietzsche",
+    "type": "Influence",
+    "note": "Nietzsche praised Dostoevsky's psychological insights.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "fyodor-dostoevsky",
+    "to": "albert-camus",
+    "type": "Influence",
+    "note": "Camus explored Dostoevsky's characters and ideas in his writings on absurdity and revolt.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "friedrich-nietzsche",
+    "to": "albert-camus",
+    "type": "Influence",
+    "note": "Camus critically engaged Nietzsche's account of nihilism and revolt.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "friedrich-nietzsche",
+    "to": "martin-heidegger",
+    "type": "Influence",
+    "note": "Heidegger devoted extensive lectures to Nietzsche's philosophy.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "martin-heidegger",
+    "to": "hannah-arendt",
+    "type": "Teaching",
+    "note": "Arendt studied under Heidegger at Marburg.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "karl-jaspers",
+    "to": "hannah-arendt",
+    "type": "Teaching",
+    "note": "Jaspers supervised Arendt's doctoral dissertation on Augustine.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "martin-heidegger",
+    "to": "karl-jaspers",
+    "type": "Correspondence",
+    "note": "They maintained a philosophical friendship and extensive correspondence, interrupted by political differences.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "augustine-of-hippo",
+    "to": "hannah-arendt",
+    "type": "Influence",
+    "note": "Arendt's doctoral dissertation examined Augustine's concept of love.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "martin-heidegger",
+    "to": "jean-paul-sartre",
+    "type": "Influence",
+    "note": "Sartre drew on Being and Time while developing his own existentialism.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "georg-wilhelm-friedrich-hegel",
+    "to": "jean-paul-sartre",
+    "type": "Influence",
+    "note": "Sartre engaged Hegel's account of consciousness and recognition.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "jean-paul-sartre",
+    "to": "simone-de-beauvoir",
+    "type": "Association",
+    "note": "They were lifelong intellectual partners who discussed and developed existentialist ideas.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "jean-paul-sartre",
+    "to": "albert-camus",
+    "type": "Debate",
+    "note": "Their friendship ended after a public dispute over The Rebel and revolutionary violence.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "simone-de-beauvoir",
+    "to": "judith-butler",
+    "type": "Influence",
+    "note": "Butler critically developed Beauvoir's account of becoming a woman.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "michel-foucault",
+    "to": "judith-butler",
+    "type": "Influence",
+    "note": "Butler drew on Foucault's analyses of power and subject formation.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "friedrich-nietzsche",
+    "to": "michel-foucault",
+    "type": "Influence",
+    "note": "Nietzsche's genealogical method shaped Foucault's historical investigations.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "martin-heidegger",
+    "to": "michel-foucault",
+    "type": "Influence",
+    "note": "Foucault acknowledged Heidegger as a major philosophical influence.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "noam-chomsky",
+    "to": "michel-foucault",
+    "type": "Debate",
+    "note": "They debated human nature, justice and power on Dutch television in 1971.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "georg-wilhelm-friedrich-hegel",
+    "to": "slavoj-zizek",
+    "type": "Influence",
+    "note": "Žižek develops a contemporary interpretation of Hegelian dialectics.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "karl-marx",
+    "to": "slavoj-zizek",
+    "type": "Influence",
+    "note": "Žižek engages Marxist critiques of ideology and capitalism.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "sigmund-freud",
+    "to": "slavoj-zizek",
+    "type": "Influence",
+    "note": "Freudian psychoanalysis, especially through Lacan, informs Žižek's work.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "jordan-b-peterson",
+    "to": "slavoj-zizek",
+    "type": "Debate",
+    "note": "They debated happiness, capitalism and Marxism in Toronto in 2019.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "gottlob-frege",
+    "to": "bertrand-russell",
+    "type": "Correspondence",
+    "note": "Russell wrote to Frege in 1902 about the paradox affecting Frege's logical system.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "gottlob-frege",
+    "to": "ludwig-wittgenstein",
+    "type": "Association",
+    "note": "Wittgenstein visited Frege, who advised him to study with Russell.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "bertrand-russell",
+    "to": "ludwig-wittgenstein",
+    "type": "Teaching",
+    "note": "Wittgenstein studied with Russell at Cambridge.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "bertrand-russell",
+    "to": "karl-popper",
+    "type": "Association",
+    "note": "Russell and Popper were acquainted and Russell chaired the 1946 Cambridge meeting involving Wittgenstein.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "karl-popper",
+    "to": "ludwig-wittgenstein",
+    "type": "Debate",
+    "note": "They clashed at the Cambridge Moral Sciences Club in 1946.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "karl-popper",
+    "to": "thomas-kuhn",
+    "type": "Debate",
+    "note": "They publicly disagreed about scientific method and normal science, including at the 1965 London colloquium.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "george-boole",
+    "to": "gottlob-frege",
+    "type": "Influence",
+    "note": "Frege engaged critically with the Boolean tradition of symbolic logic.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "bertrand-russell",
+    "to": "alan-turing",
+    "type": "Influence",
+    "note": "Russell's work on mathematical foundations formed part of the logical tradition underlying Turing's research.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "albert-einstein",
+    "to": "bertrand-russell",
+    "type": "Collaboration",
+    "note": "They jointly issued the Russell-Einstein Manifesto warning of nuclear war.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "albert-einstein",
+    "to": "karl-popper",
+    "type": "Association",
+    "note": "Popper met Einstein at Princeton and discussed physics and philosophy.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "john-locke",
+    "to": "jeremy-bentham",
+    "type": "Influence",
+    "note": "Bentham critically engaged the natural-rights tradition associated with Locke.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "david-hume",
+    "to": "jeremy-bentham",
+    "type": "Influence",
+    "note": "Bentham credited Hume's Treatise with inspiring his thinking about utility.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "victor-hugo",
+    "to": "voltaire",
+    "type": "Influence",
+    "note": "Hugo celebrated Voltaire in his 1878 centenary address.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "charles-dickens",
+    "to": "mark-twain",
+    "type": "Influence",
+    "note": "Twain read Dickens and attended one of his American readings.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "mark-twain",
+    "to": "oscar-wilde",
+    "type": "Association",
+    "note": "They met during Wilde's American lecture tour.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "george-orwell",
+    "to": "joseph-stalin",
+    "type": "Influence",
+    "note": "Stalinism was a central target of Orwell's political satire, especially Animal Farm.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "george-orwell",
+    "to": "margaret-atwood",
+    "type": "Influence",
+    "note": "Atwood has discussed Orwell's influence on her dystopian fiction.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "james-baldwin",
+    "to": "albert-camus",
+    "type": "Influence",
+    "note": "Baldwin engaged Camus's work in his essays on literature and moral responsibility.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "marie-curie",
+    "to": "ernest-rutherford",
+    "type": "Correspondence",
+    "note": "Curie and Rutherford exchanged scientific correspondence concerning radioactivity.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "marie-curie",
+    "to": "albert-einstein",
+    "type": "Association",
+    "note": "They met at Solvay conferences and maintained a friendship.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "albert-einstein",
+    "to": "max-planck",
+    "type": "Correspondence",
+    "note": "They exchanged letters on physics and academic affairs.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "niels-bohr",
+    "to": "richard-feynman",
+    "type": "Association",
+    "note": "They interacted at Los Alamos during the Manhattan Project.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "john-von-neumann",
+    "to": "j-robert-oppenheimer",
+    "type": "Association",
+    "note": "They worked in overlapping wartime research and at the Institute for Advanced Study.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "john-von-neumann",
+    "to": "richard-feynman",
+    "type": "Association",
+    "note": "Both worked at Los Alamos and interacted in the scientific community there.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "william-shockley",
+    "to": "jack-kilby",
+    "type": "Influence",
+    "note": "The transistor co-invented by Shockley was a technological precursor to Kilby's integrated circuit.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "peter-higgs",
+    "to": "edward-witten",
+    "type": "Influence",
+    "note": "The Higgs mechanism is part of the particle-physics framework engaged by Witten's theoretical research.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "edwin-hubble",
+    "to": "adam-riess",
+    "type": "Influence",
+    "note": "Hubble's expansion measurements established the observational framework extended by Riess's acceleration research.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "rachel-carson",
+    "to": "david-attenborough",
+    "type": "Influence",
+    "note": "Carson's environmental writing helped shape the conservation movement in which Attenborough became a prominent voice.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "louis-leakey",
+    "to": "david-attenborough",
+    "type": "Association",
+    "note": "Attenborough interviewed Leakey in the context of broadcasting about human evolution.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "sigmund-freud",
+    "to": "eric-kandel",
+    "type": "Influence",
+    "note": "Kandel has discussed psychoanalysis as an early motivation for his biological research into mind and memory.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "camillo-golgi",
+    "to": "eric-kandel",
+    "type": "Influence",
+    "note": "Golgi's neuronal staining contributed to the anatomical foundations of later neuroscience.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "carl-linnaeus",
+    "to": "charles-darwin",
+    "type": "Influence",
+    "note": "Darwin interpreted the hierarchical classification of organisms in terms of common descent.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "nicolas-steno",
+    "to": "james-hutton",
+    "type": "Influence",
+    "note": "Steno's stratigraphic principles helped establish the geological tradition developed by Hutton.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "gilbert-white",
+    "to": "charles-darwin",
+    "type": "Influence",
+    "note": "Darwin read White's Natural History of Selborne and valued close naturalistic observation.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "louis-agassiz",
+    "to": "charles-darwin",
+    "type": "Debate",
+    "note": "Agassiz rejected Darwinian evolution and defended separate origins of species.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "antoine-lavoisier",
+    "to": "joseph-black",
+    "type": "Influence",
+    "note": "Black's work on fixed air and heat informed the quantitative chemistry developed by Lavoisier.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "henning-brand",
+    "to": "robert-boyle",
+    "type": "Influence",
+    "note": "Boyle independently developed a method for preparing phosphorus after Brand's discovery became known.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "joseph-priestley",
+    "to": "john-locke",
+    "type": "Influence",
+    "note": "Priestley engaged Locke's empiricism and philosophy of mind.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "jabir-ibn-hayyan",
+    "to": "paracelsus",
+    "type": "Influence",
+    "note": "Paracelsus worked within a European alchemical tradition influenced by Arabic alchemical texts; direct reading is not established.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "al-razi",
+    "to": "avicenna",
+    "type": "Influence",
+    "note": "Avicenna engaged the earlier medical and philosophical tradition represented by al-Razi.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "ibn-al-haytham",
+    "to": "johannes-kepler",
+    "type": "Influence",
+    "note": "Kepler developed optics in the tradition of Ibn al-Haytham's transmitted work.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "christiaan-huygens",
+    "to": "robert-hooke",
+    "type": "Debate",
+    "note": "They disputed priority over spring-driven watch mechanisms.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "robert-hooke",
+    "to": "christiaan-huygens",
+    "type": "Correspondence",
+    "note": "Their scientific exchanges concerned mechanics and instrumentation.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "william-harvey",
+    "to": "robert-boyle",
+    "type": "Influence",
+    "note": "Harvey's experimental physiology formed part of the scientific background to Boyle's studies of respiration.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "leonardo-da-vinci",
+    "to": "michelangelo",
+    "type": "Association",
+    "note": "They were artistic rivals in Florence and received competing commissions for the Palazzo Vecchio.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "galileo-galilei",
+    "to": "santorio-santorio",
+    "type": "Association",
+    "note": "They belonged to overlapping scientific circles in Padua and Venice.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "humphry-davy",
+    "to": "james-prescott-joule",
+    "type": "Influence",
+    "note": "Davy's experiments on heat and motion preceded Joule's quantitative work.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "michael-faraday",
+    "to": "lord-kelvin",
+    "type": "Correspondence",
+    "note": "Faraday and Kelvin exchanged ideas on electromagnetism and field theory.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "michael-faraday",
+    "to": "james-prescott-joule",
+    "type": "Association",
+    "note": "Faraday supported Joule's experimental work and its communication to the scientific community.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "j-j-thomson",
+    "to": "niels-bohr",
+    "type": "Association",
+    "note": "Bohr initially worked at Thomson's Cavendish Laboratory before moving to Rutherford's group.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "ernest-rutherford",
+    "to": "j-robert-oppenheimer",
+    "type": "Association",
+    "note": "Oppenheimer studied at Cambridge in Rutherford's scientific environment.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "max-planck",
+    "to": "niels-bohr",
+    "type": "Influence",
+    "note": "Planck's quantum hypothesis was foundational to Bohr's atomic model.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "albert-einstein",
+    "to": "edwin-hubble",
+    "type": "Association",
+    "note": "Einstein visited Mount Wilson Observatory and met Hubble in 1931.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "jennifer-doudna",
+    "to": "rudolf-jaenisch",
+    "type": "Influence",
+    "note": "CRISPR-Cas9 genome editing co-developed by Doudna has been used in Jaenisch's research on genetic modification.",
+    "verification": "Historical starter; individual references pending"
   }
 ]
