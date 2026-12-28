@@ -1,5 +1,23 @@
 [
   {
+    "id": "homer",
+    "title": "Homer",
+    "type": "People",
+    "category": "Literature",
+    "summary": "Traditional author of the Iliad and Odyssey; historicity and dating remain uncertain.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Literature"
+    ],
+    "year": -750,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
     "id": "thales",
     "title": "Thales",
     "type": "People",
@@ -11,6 +29,60 @@
       "Philosophy"
     ],
     "year": -624,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "laozi",
+    "title": "Laozi",
+    "type": "People",
+    "category": "Philosophy",
+    "summary": "Traditional figure associated with the Tao Te Ching and Daoist ideas of naturalness and non-forcing; historicity and dates are uncertain.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Philosophy"
+    ],
+    "year": -600,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "confucius",
+    "title": "Confucius",
+    "type": "People",
+    "category": "Philosophy",
+    "summary": "Established an influential ethical tradition centered on education, virtue and social relationships.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Philosophy"
+    ],
+    "year": -551,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "gautama-buddha",
+    "title": "Siddhartha Gautama (the Buddha)",
+    "type": "People",
+    "category": "Religion",
+    "summary": "Founded the teaching tradition of Buddhism, emphasizing suffering, its causes and liberation; dates are disputed.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Religion"
+    ],
+    "year": -480,
     "status": "Unexplored",
     "sources": [],
     "links": [],
@@ -65,6 +137,24 @@
       "Philosophy"
     ],
     "year": -428,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "diogenes",
+    "title": "Diogenes of Sinope",
+    "type": "People",
+    "category": "Philosophy",
+    "summary": "Exemplified Cynicism through radical simplicity and criticism of social conventions.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Philosophy"
+    ],
+    "year": -412,
     "status": "Unexplored",
     "sources": [],
     "links": [],
@@ -144,6 +234,42 @@
     "updated": "2026-12-27T00:00:00Z"
   },
   {
+    "id": "epictetus",
+    "title": "Epictetus",
+    "type": "People",
+    "category": "Philosophy",
+    "summary": "Developed practical Stoic ethics centered on judgment and what lies within our control.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Philosophy"
+    ],
+    "year": 50,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "marcus-aurelius",
+    "title": "Marcus Aurelius",
+    "type": "People",
+    "category": "Philosophy",
+    "summary": "Roman emperor whose Meditations articulates Stoic reflections on duty and mortality.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Philosophy"
+    ],
+    "year": 121,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
     "id": "galen",
     "title": "Galen",
     "type": "People",
@@ -155,6 +281,24 @@
       "Medicine"
     ],
     "year": 129,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "augustine-of-hippo",
+    "title": "Augustine of Hippo",
+    "type": "People",
+    "category": "Theology",
+    "summary": "Shaped Western Christian theology and philosophy through writings on grace, time and human will.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Theology"
+    ],
+    "year": 354,
     "status": "Unexplored",
     "sources": [],
     "links": [],
@@ -263,6 +407,24 @@
       "Natural philosophy"
     ],
     "year": 1200,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "thomas-aquinas",
+    "title": "Thomas Aquinas",
+    "type": "People",
+    "category": "Theology",
+    "summary": "Synthesized Aristotelian philosophy with Christian theology and developed natural-law ethics.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Theology"
+    ],
+    "year": 1225,
     "status": "Unexplored",
     "sources": [],
     "links": [],
@@ -594,6 +756,24 @@
     "updated": "2026-12-27T00:00:00Z"
   },
   {
+    "id": "john-locke",
+    "title": "John Locke",
+    "type": "People",
+    "category": "Philosophy",
+    "summary": "Developed empiricism and influential theories of natural rights, consent and government.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Philosophy"
+    ],
+    "year": 1632,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
     "id": "robert-hooke",
     "title": "Robert Hooke",
     "type": "People",
@@ -666,6 +846,24 @@
     "updated": "2026-12-27T00:00:00Z"
   },
   {
+    "id": "voltaire",
+    "title": "Voltaire",
+    "type": "People",
+    "category": "Philosophy",
+    "summary": "Enlightenment writer who defended religious tolerance and criticized intolerance and arbitrary authority.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Philosophy"
+    ],
+    "year": 1694,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
     "id": "benjamin-franklin",
     "title": "Benjamin Franklin",
     "type": "People",
@@ -702,6 +900,24 @@
     "updated": "2026-12-27T00:00:00Z"
   },
   {
+    "id": "david-hume",
+    "title": "David Hume",
+    "type": "People",
+    "category": "Philosophy",
+    "summary": "Developed empiricism and skepticism about causation, induction and the self.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Philosophy"
+    ],
+    "year": 1711,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
     "id": "gilbert-white",
     "title": "Gilbert White",
     "type": "People",
@@ -713,6 +929,24 @@
       "Ecology"
     ],
     "year": 1720,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "immanuel-kant",
+    "title": "Immanuel Kant",
+    "type": "People",
+    "category": "Philosophy",
+    "summary": "Transformed epistemology and ethics through critical philosophy and the categorical imperative.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Philosophy"
+    ],
+    "year": 1724,
     "status": "Unexplored",
     "sources": [],
     "links": [],
@@ -810,6 +1044,24 @@
     "updated": "2026-12-27T00:00:00Z"
   },
   {
+    "id": "jeremy-bentham",
+    "title": "Jeremy Bentham",
+    "type": "People",
+    "category": "Philosophy",
+    "summary": "Systematized utilitarian ethics and advocated legal and institutional reform.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Philosophy"
+    ],
+    "year": 1748,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
     "id": "daniel-rutherford",
     "title": "Daniel Rutherford",
     "type": "People",
@@ -846,6 +1098,24 @@
     "updated": "2026-12-27T00:00:00Z"
   },
   {
+    "id": "georg-wilhelm-friedrich-hegel",
+    "title": "Georg Wilhelm Friedrich Hegel",
+    "type": "People",
+    "category": "Philosophy",
+    "summary": "Developed German idealism and a systematic account of history, freedom and dialectical development.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Philosophy"
+    ],
+    "year": 1770,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
     "id": "hans-christian-rsted",
     "title": "Hans Christian Ørsted",
     "type": "People",
@@ -875,6 +1145,24 @@
       "Chemistry"
     ],
     "year": 1778,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "arthur-schopenhauer",
+    "title": "Arthur Schopenhauer",
+    "type": "People",
+    "category": "Philosophy",
+    "summary": "Developed a philosophy of the will, suffering, aesthetic contemplation and compassion.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Philosophy"
+    ],
+    "year": 1788,
     "status": "Unexplored",
     "sources": [],
     "links": [],
@@ -929,6 +1217,42 @@
       "Geology"
     ],
     "year": 1797,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "victor-hugo",
+    "title": "Victor Hugo",
+    "type": "People",
+    "category": "Literature",
+    "summary": "French Romantic writer whose novels explored justice, poverty and human dignity.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Literature"
+    ],
+    "year": 1802,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "ralph-waldo-emerson",
+    "title": "Ralph Waldo Emerson",
+    "type": "People",
+    "category": "Philosophy",
+    "summary": "Led American transcendentalism and explored self-reliance, nature and individual judgment.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Philosophy"
+    ],
+    "year": 1803,
     "status": "Unexplored",
     "sources": [],
     "links": [],
@@ -1008,6 +1332,24 @@
     "updated": "2026-12-27T00:00:00Z"
   },
   {
+    "id": "charles-dickens",
+    "title": "Charles Dickens",
+    "type": "People",
+    "category": "Literature",
+    "summary": "Victorian novelist who exposed poverty, exploitation and social inequality.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Literature"
+    ],
+    "year": 1812,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
     "id": "john-snow",
     "title": "John Snow",
     "type": "People",
@@ -1037,6 +1379,24 @@
       "Mathematics"
     ],
     "year": 1815,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "henry-david-thoreau",
+    "title": "Henry David Thoreau",
+    "type": "People",
+    "category": "Philosophy",
+    "summary": "Explored nature, simplicity and civil disobedience in American transcendentalist writing.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Philosophy"
+    ],
+    "year": 1817,
     "status": "Unexplored",
     "sources": [],
     "links": [],
@@ -1080,6 +1440,60 @@
     "updated": "2026-12-27T00:00:00Z"
   },
   {
+    "id": "karl-marx",
+    "title": "Karl Marx",
+    "type": "People",
+    "category": "Political philosophy",
+    "summary": "Developed historical materialism and a critique of capitalism that shaped socialist movements.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Political philosophy"
+    ],
+    "year": 1818,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "friedrich-engels",
+    "title": "Friedrich Engels",
+    "type": "People",
+    "category": "Political philosophy",
+    "summary": "Collaborated with Marx and analyzed industrial capitalism, class and socialist theory.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Political philosophy"
+    ],
+    "year": 1820,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "fyodor-dostoevsky",
+    "title": "Fyodor Dostoevsky",
+    "type": "People",
+    "category": "Literature",
+    "summary": "Explored faith, freedom, guilt and moral psychology in major Russian novels.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Literature"
+    ],
+    "year": 1821,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
     "id": "gregor-mendel",
     "title": "Gregor Mendel",
     "type": "People",
@@ -1116,6 +1530,42 @@
     "updated": "2026-12-27T00:00:00Z"
   },
   {
+    "id": "mark-twain",
+    "title": "Mark Twain",
+    "type": "People",
+    "category": "Literature",
+    "summary": "American novelist and satirist whose writing examined race, hypocrisy and social life.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Literature"
+    ],
+    "year": 1835,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "peter-kropotkin",
+    "title": "Peter Kropotkin",
+    "type": "People",
+    "category": "Political philosophy",
+    "summary": "Developed anarchist communism and emphasized mutual aid in evolution and society.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Political philosophy"
+    ],
+    "year": 1842,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
     "id": "camillo-golgi",
     "title": "Camillo Golgi",
     "type": "People",
@@ -1127,6 +1577,60 @@
       "Neuroscience"
     ],
     "year": 1843,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "friedrich-nietzsche",
+    "title": "Friedrich Nietzsche",
+    "type": "People",
+    "category": "Philosophy",
+    "summary": "Critiqued conventional morality and explored nihilism, self-overcoming and the creation of values.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Philosophy"
+    ],
+    "year": 1844,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "gottlob-frege",
+    "title": "Gottlob Frege",
+    "type": "People",
+    "category": "Logic",
+    "summary": "Founded modern predicate logic and advanced the philosophy of language and foundations of arithmetic.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Logic"
+    ],
+    "year": 1848,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "oscar-wilde",
+    "title": "Oscar Wilde",
+    "type": "People",
+    "category": "Literature",
+    "summary": "Playwright and novelist known for wit, aestheticism and criticism of Victorian conventions.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Literature"
+    ],
+    "year": 1854,
     "status": "Unexplored",
     "sources": [],
     "links": [],
@@ -1260,6 +1764,24 @@
     "updated": "2026-12-27T00:00:00Z"
   },
   {
+    "id": "vladimir-lenin",
+    "title": "Vladimir Lenin",
+    "type": "People",
+    "category": "Politics",
+    "summary": "Led the Bolshevik Revolution and established the Soviet state, developing a revolutionary interpretation of Marxism.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Politics"
+    ],
+    "year": 1870,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
     "id": "ernest-rutherford",
     "title": "Ernest Rutherford",
     "type": "People",
@@ -1278,6 +1800,24 @@
     "updated": "2026-12-27T00:00:00Z"
   },
   {
+    "id": "bertrand-russell",
+    "title": "Bertrand Russell",
+    "type": "People",
+    "category": "Philosophy",
+    "summary": "Advanced mathematical logic, analytic philosophy and public advocacy for peace.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Philosophy"
+    ],
+    "year": 1872,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
     "id": "vesto-slipher",
     "title": "Vesto Slipher",
     "type": "People",
@@ -1289,6 +1829,24 @@
       "Astronomy"
     ],
     "year": 1875,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "joseph-stalin",
+    "title": "Joseph Stalin",
+    "type": "People",
+    "category": "Politics",
+    "summary": "Consolidated Soviet dictatorship through forced collectivization, industrialization, repression and mass terror.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Politics"
+    ],
+    "year": 1878,
     "status": "Unexplored",
     "sources": [],
     "links": [],
@@ -1325,6 +1883,42 @@
       "Astronautics"
     ],
     "year": 1882,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "franz-kafka",
+    "title": "Franz Kafka",
+    "type": "People",
+    "category": "Literature",
+    "summary": "Explored alienation, bureaucracy and absurdity through influential modernist fiction.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Literature"
+    ],
+    "year": 1883,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "karl-jaspers",
+    "title": "Karl Jaspers",
+    "type": "People",
+    "category": "Philosophy",
+    "summary": "Developed existential philosophy and influential approaches to psychopathology and historical consciousness.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Philosophy"
+    ],
+    "year": 1883,
     "status": "Unexplored",
     "sources": [],
     "links": [],
@@ -1386,6 +1980,114 @@
     "updated": "2026-12-27T00:00:00Z"
   },
   {
+    "id": "martin-heidegger",
+    "title": "Martin Heidegger",
+    "type": "People",
+    "category": "Philosophy",
+    "summary": "Developed influential analyses of being and human existence; his Nazi affiliation is central to critical assessment of his legacy.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Philosophy"
+    ],
+    "year": 1889,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "ludwig-wittgenstein",
+    "title": "Ludwig Wittgenstein",
+    "type": "People",
+    "category": "Philosophy",
+    "summary": "Transformed philosophy of language and logic through early and later accounts of meaning.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Philosophy"
+    ],
+    "year": 1889,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "ho-chi-minh",
+    "title": "Ho Chi Minh",
+    "type": "People",
+    "category": "Politics",
+    "summary": "Led Vietnamese independence and communist movements against colonial rule.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Politics"
+    ],
+    "year": 1890,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "mao-zedong",
+    "title": "Mao Zedong",
+    "type": "People",
+    "category": "Politics",
+    "summary": "Led the Chinese Communist revolution and founded the People's Republic of China; his campaigns caused widespread suffering.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Politics"
+    ],
+    "year": 1893,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "ernest-hemingway",
+    "title": "Ernest Hemingway",
+    "type": "People",
+    "category": "Literature",
+    "summary": "Influential modernist writer known for economical prose and themes of war, loss and courage.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Literature"
+    ],
+    "year": 1899,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "karl-popper",
+    "title": "Karl Popper",
+    "type": "People",
+    "category": "Philosophy",
+    "summary": "Developed falsifiability as a criterion of scientific inquiry and defended the open society.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Philosophy"
+    ],
+    "year": 1902,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
     "id": "louis-leakey",
     "title": "Louis Leakey",
     "type": "People",
@@ -1413,6 +2115,24 @@
     "notes": "",
     "tags": [
       "Mathematics"
+    ],
+    "year": 1903,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "george-orwell",
+    "title": "George Orwell",
+    "type": "People",
+    "category": "Literature",
+    "summary": "Examined authoritarianism, propaganda, class and political language through essays and fiction.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Literature"
     ],
     "year": 1903,
     "status": "Unexplored",
@@ -1458,6 +2178,42 @@
     "updated": "2026-12-27T00:00:00Z"
   },
   {
+    "id": "jean-paul-sartre",
+    "title": "Jean-Paul Sartre",
+    "type": "People",
+    "category": "Philosophy",
+    "summary": "Developed existentialist accounts of freedom, responsibility and human existence.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Philosophy"
+    ],
+    "year": 1905,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "hannah-arendt",
+    "title": "Hannah Arendt",
+    "type": "People",
+    "category": "Political philosophy",
+    "summary": "Analyzed totalitarianism, political action, responsibility and the banality of evil.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Political philosophy"
+    ],
+    "year": 1906,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
     "id": "rachel-carson",
     "title": "Rachel Carson",
     "type": "People",
@@ -1469,6 +2225,24 @@
       "Ecology"
     ],
     "year": 1907,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "simone-de-beauvoir",
+    "title": "Simone de Beauvoir",
+    "type": "People",
+    "category": "Philosophy",
+    "summary": "Developed existentialist ethics and foundational feminist analysis in The Second Sex.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Philosophy"
+    ],
+    "year": 1908,
     "status": "Unexplored",
     "sources": [],
     "links": [],
@@ -1566,6 +2340,24 @@
     "updated": "2026-12-27T00:00:00Z"
   },
   {
+    "id": "albert-camus",
+    "title": "Albert Camus",
+    "type": "People",
+    "category": "Philosophy",
+    "summary": "Explored absurdity, revolt and ethical responsibility in fiction and essays.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Philosophy"
+    ],
+    "year": 1913,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
     "id": "richard-feynman",
     "title": "Richard Feynman",
     "type": "People",
@@ -1620,6 +2412,24 @@
     "updated": "2026-12-27T00:00:00Z"
   },
   {
+    "id": "james-baldwin",
+    "title": "James Baldwin",
+    "type": "People",
+    "category": "Literature",
+    "summary": "Explored racism, sexuality, identity and American society through essays and fiction.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Literature"
+    ],
+    "year": 1924,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
     "id": "david-attenborough",
     "title": "David Attenborough",
     "type": "People",
@@ -1656,6 +2466,42 @@
     "updated": "2026-12-27T00:00:00Z"
   },
   {
+    "id": "fidel-castro",
+    "title": "Fidel Castro",
+    "type": "People",
+    "category": "Politics",
+    "summary": "Led the Cuban Revolution and established a one-party socialist state.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Politics"
+    ],
+    "year": 1926,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "michel-foucault",
+    "title": "Michel Foucault",
+    "type": "People",
+    "category": "Philosophy",
+    "summary": "Investigated relationships between knowledge, power, institutions and the formation of subjects.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Philosophy"
+    ],
+    "year": 1926,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
     "id": "vera-rubin",
     "title": "Vera Rubin",
     "type": "People",
@@ -1665,6 +2511,24 @@
     "notes": "",
     "tags": [
       "Astronomy"
+    ],
+    "year": 1928,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "noam-chomsky",
+    "title": "Noam Chomsky",
+    "type": "People",
+    "category": "Linguistics",
+    "summary": "Transformed theoretical linguistics through generative grammar and wrote extensively on politics and media.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Linguistics"
     ],
     "year": 1928,
     "status": "Unexplored",
@@ -1710,6 +2574,78 @@
     "updated": "2026-12-27T00:00:00Z"
   },
   {
+    "id": "anne-frank",
+    "title": "Anne Frank",
+    "type": "People",
+    "category": "History",
+    "summary": "Her diary documents Jewish life in hiding during the Holocaust and is a major testimony to persecution.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "History"
+    ],
+    "year": 1929,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "milan-kundera",
+    "title": "Milan Kundera",
+    "type": "People",
+    "category": "Literature",
+    "summary": "Explored memory, identity, exile and political power in philosophical novels.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Literature"
+    ],
+    "year": 1929,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "carl-sagan",
+    "title": "Carl Sagan",
+    "type": "People",
+    "category": "Astronomy",
+    "summary": "Advanced planetary science and popularized scientific skepticism and cosmic exploration.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Astronomy"
+    ],
+    "year": 1934,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "thomas-nagel",
+    "title": "Thomas Nagel",
+    "type": "People",
+    "category": "Philosophy",
+    "summary": "Explored consciousness, subjectivity, moral luck and the limits of objective explanation.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Philosophy"
+    ],
+    "year": 1937,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
     "id": "bob-kahn",
     "title": "Bob Kahn",
     "type": "People",
@@ -1721,6 +2657,24 @@
       "Computer science"
     ],
     "year": 1938,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "margaret-atwood",
+    "title": "Margaret Atwood",
+    "type": "People",
+    "category": "Literature",
+    "summary": "Canadian writer whose fiction explores power, gender, ecology and dystopian societies.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Literature"
+    ],
+    "year": 1939,
     "status": "Unexplored",
     "sources": [],
     "links": [],
@@ -1782,6 +2736,24 @@
     "updated": "2026-12-27T00:00:00Z"
   },
   {
+    "id": "slavoj-zizek",
+    "title": "Slavoj Žižek",
+    "type": "People",
+    "category": "Philosophy",
+    "summary": "Combines Hegelian philosophy, Lacanian psychoanalysis and cultural criticism.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Philosophy"
+    ],
+    "year": 1949,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
     "id": "edward-witten",
     "title": "Edward Witten",
     "type": "People",
@@ -1811,6 +2783,42 @@
       "Computer science"
     ],
     "year": 1955,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "judith-butler",
+    "title": "Judith Butler",
+    "type": "People",
+    "category": "Philosophy",
+    "summary": "Developed influential theories of gender performativity, identity and political vulnerability.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Philosophy"
+    ],
+    "year": 1956,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "jordan-b-peterson",
+    "title": "Jordan B. Peterson",
+    "type": "People",
+    "category": "Psychology",
+    "summary": "Clinical psychologist and public commentator known for work on personality, meaning and controversial cultural arguments.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Psychology"
+    ],
+    "year": 1962,
     "status": "Unexplored",
     "sources": [],
     "links": [],
@@ -1850,6 +2858,45 @@
     "status": "Unexplored",
     "sources": [],
     "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "john-green",
+    "title": "John Green",
+    "type": "People",
+    "category": "Literature",
+    "summary": "American novelist and educational creator known for young adult fiction and public learning projects.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Literature"
+    ],
+    "year": 1977,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "tao-te-ching",
+    "title": "Tao Te Ching",
+    "type": "Books",
+    "category": "Philosophy",
+    "summary": "Foundational Daoist text traditionally attributed to Laozi, exploring the Dao, virtue, simplicity and non-forcing.",
+    "body": "Composition and authorship are disputed.",
+    "notes": "",
+    "tags": [
+      "Daoism",
+      "Philosophy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "laozi"
+    ],
     "favorite": false,
     "updated": "2026-12-27T00:00:00Z"
   }
