@@ -17,7 +17,7 @@ dialog{width:min(760px,95vw);max-height:90vh;overflow:auto;border-radius:16px;ba
 a{color:var(--gold)}svg{width:100%;height:490px;background:#101b2b;border:1px solid var(--line);border-radius:14px}svg text{fill:var(--text);font-size:11px;pointer-events:none}svg circle{cursor:pointer}.pill{font-size:12px;border:1px solid var(--line);padding:3px 8px;border-radius:999px;display:inline-block;margin-right:6px}
 footer{margin:35px 0;color:var(--muted);font-size:12px}
 @media(max-width:740px){aside{position:static;width:100%;padding:18px}nav{display:flex;overflow:auto;margin-top:10px}nav button{width:auto;white-space:nowrap}main{margin:0;padding:20px}}
-</style></head><body>
+.knowledge-tree{margin-top:18px}.tree-branch{border:1px solid var(--line);border-radius:10px;margin:8px 0;background:#142034}.tree-branch summary{cursor:pointer;padding:12px;overflow-wrap:anywhere}.tree-branch summary strong{color:var(--gold);margin-right:10px}.tree-body{margin:0 10px 10px 16px;padding-left:12px;border-left:1px solid var(--line)}.tree-leaf{display:flex;align-items:center;justify-content:space-between;gap:10px;border-bottom:1px solid #30415a66;padding:3px 6px}.tree-topic{background:transparent;border-color:transparent;text-align:left;padding:6px;overflow-wrap:anywhere}.tree-leaf small{white-space:nowrap}@media(max-width:740px){.tree-body{margin-left:5px;padding-left:5px}.tree-leaf{flex-wrap:wrap}}</style></head><body>
 <aside><div class="brand">NOOSPHERE</div><div class="muted">Your personal intellectual atlas</div><nav id="nav" aria-label="Knowledge sections"></nav></aside>
 <main><div class="row"><span class="gold">PERSONAL KNOWLEDGE OBSERVATORY</span><span class="grow"></span><button id="new">＋ New entry</button></div>
 <h1 id="heading">Overview</h1><p class="muted" id="subtitle">Collect knowledge, discover connections and follow your curiosity.</p>
@@ -45,11 +45,11 @@ const title=document.createElement('h3');title.textContent=e.title;a.append(titl
 const summary=document.createElement('p');summary.textContent=e.summary||'No summary yet.';a.append(summary);
 const tag=document.createElement('small');tag.textContent=(e.status||'Unexplored')+' · '+arr(e.links).length+' connections';a.append(tag);
 const actions=document.createElement('div');actions.className='row';actions.style.marginTop='12px';actions.append(btn('Explore',()=>detail(e)),btn(e.favorite?'★ Saved':'☆ Save',()=>{e.favorite=!e.favorite;save()}));a.append(actions);return a}
-function render(){const nav=$('nav');nav.replaceChildren();const sections=['Overview','All entries',...TYPES,'Connections','Relationship diagram','Timeline','Favourites','Data & backup'];sections.forEach(s=>{const b=btn(s,()=>navigate(s));if(s===section)b.className='active';nav.append(b)});
+function render(){const nav=$('nav');nav.replaceChildren();const sections=['Overview','All entries',...TYPES,'Knowledge Tree','Connections','Relationship diagram','Timeline','Favourites','Data & backup'];sections.forEach(s=>{const b=btn(s,()=>navigate(s));if(s===section)b.className='active';nav.append(b)});
 $('heading').textContent=section;const c=$('content');c.replaceChildren();let list=entries.filter(matches);
 if(section==='Data & backup'){const wrap=document.createElement('div');wrap.className='card';wrap.innerHTML='<h2>Data management</h2><p>Your edits are stored in this browser. Export regularly. Importing replaces your current local database after confirmation.</p><p>To make exported entries appear on your public website, upload the exported <code>entries.json</code> to <code>data/entries.json</code> in GitHub.</p>';const actions=document.createElement('div');actions.className='row';actions.append(btn('Export database',exportJSON),btn('Import database',()=>$('upload').click()));wrap.append(actions);c.append(wrap);return}
 if(section==='Overview'){const stats=document.createElement('div');stats.className='grid';[['Entries',entries.length],['Disciplines',new Set(entries.map(x=>x.category).filter(Boolean)).size],['Connections',entries.reduce((n,x)=>n+arr(x.links).length,0)],['Mastered',entries.filter(x=>x.status==='Mastered').length]].forEach(([k,v])=>{const box=document.createElement('div');box.className='card';const number=document.createElement('div');number.className='stat';number.textContent=v;box.append(number,document.createTextNode(k));stats.append(box)});c.append(stats);const title=document.createElement('h2');title.textContent='Your knowledge library';c.append(title)}
-if(section==='Relationship diagram'){relationshipDiagram(c);return}if(section==='Connections'){graph(c,list);return}
+if(section==='Knowledge Tree'){knowledgeTree(c);return}if(section==='Relationship diagram'){relationshipDiagram(c);return}if(section==='Connections'){graph(c,list);return}
 if(section==='Timeline')list=list.filter(x=>x.year!==null&&x.year!==undefined&&x.year!=='').sort((a,b)=>Number(a.year)-Number(b.year));
 if(TYPES.includes(section))list=list.filter(x=>x.type===section);
 if(section==='Favourites')list=list.filter(x=>x.favorite);
@@ -109,6 +109,35 @@ function relationshipDiagram(parent){
  parent.append(detailBox);const list=document.createElement('div');list.className='grid';list.style.marginTop='15px';edges.forEach(r=>{const card=document.createElement('div');card.className='card';const title=document.createElement('h3');title.textContent=byId.get(r.from).title+' '+(['Teaching','Influence'].includes(r.type)?'→':'↔')+' '+byId.get(r.to).title;const label=document.createElement('small');label.textContent=r.type;label.style.color=relationshipColors[r.type];const p=document.createElement('p');p.textContent=r.note;card.append(label,title,p,btn('Focus '+byId.get(r.from).title,()=>{relationshipPerson=r.from;render()}));list.append(card)});if(!edges.length){const p=document.createElement('p');p.textContent='No recorded relationships match this selection yet.';list.append(p)}parent.append(list)
 }
 async function loadRelationships(){try{const r=await fetch('./data/relationships.json',{cache:'no-cache'});if(r.ok){const data=await r.json();if(Array.isArray(data))relationships=data}}catch(e){console.warn('Relationship data unavailable',e)}render()}
+
+
+const treeOpen=new Set(['Formal Science','Natural Science','Social Sciences','Philosophy']);
+function knowledgeTree(parent){
+ const roots=['Formal Science','Natural Science','Social Sciences','Philosophy'];
+ const slug=s=>s.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[’']/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+ const byId=new Map(entries.map(e=>[e.id,e]));
+ const make=(name,path)=>({name,path,children:new Map(),items:new Map(),entry:null});
+ const forest=new Map(roots.map(r=>[r,make(r,r)]));
+ function branch(root,parts){let n=forest.get(root);for(const part of parts){if(!n.children.has(part))n.children.set(part,make(part,n.path+'/'+part));n=n.children.get(part)}return n}
+ for(const e of entries){if(e.type!=='Concepts')continue;const tags=arr(e.tags);for(const root of roots){if(!tags.includes(root)&&e.title!==root)continue;
+ const parts=String(e.category||'').split(' / ').filter(Boolean).filter(x=>x!==root);
+ const n=branch(root,parts);if(e.title===root){forest.get(root).entry=e;continue}if(parts.length&&slug(parts[parts.length-1])===slug(e.title))n.entry=e;else n.items.set(e.id,e);
+ // Cross-disciplinary memberships are recovered from explicit parent links and tags.
+ for(const id of arr(e.links)){const p=byId.get(id);if(!p||p.type!=='Concepts'||p.title===root||!tags.includes(p.title)||!arr(p.tags).includes(root))continue;const pp=String(p.category||'').split(' / ').filter(Boolean).filter(x=>x!==root);if(pp.length&&slug(pp[pp.length-1])===slug(p.title)){const other=branch(root,pp);if(other!==n&&e.id!==p.id)other.items.set(e.id,e)}}
+ }}
+ const filtering=!!($('search').value.trim()||$('stage').value);
+ function collect(n){const all=new Map(n.items);if(n.entry)all.set(n.entry.id,n.entry);for(const c of n.children.values())for(const [id,e] of collect(c))all.set(id,e);n.all=all;n.visible=[...all.values()].filter(matches);return all}
+ forest.forEach(collect);
+ const intro=document.createElement('p');intro.className='muted';intro.textContent='Explore your academic library by discipline. Expand a branch, select a topic to read or edit it, and use the search and learning-stage filters above. Counts represent unique entries within each branch; shared topics can appear in multiple branches.';parent.append(intro);
+ const controls=document.createElement('div');controls.className='row';controls.append(btn('Expand all',()=>{function open(n){treeOpen.add(n.path);n.children.forEach(open)}forest.forEach(open);render()}),btn('Collapse all',()=>{treeOpen.clear();render()}));parent.append(controls);
+ const shell=document.createElement('div');shell.className='knowledge-tree';parent.append(shell);
+ function leaf(e){const row=document.createElement('div');row.className='tree-leaf';const b=btn(e.title,()=>detail(e));b.className='tree-topic';const status=document.createElement('small');status.textContent=e.status||'Unexplored';row.append(b,status);return row}
+ function draw(n,host){if(filtering&&!n.visible.length)return;const box=document.createElement('details');box.className='tree-branch';box.open=filtering||treeOpen.has(n.path);const summary=document.createElement('summary');const title=document.createElement('strong');title.textContent=n.name;const count=document.createElement('span');count.className='pill';count.textContent=(filtering?n.visible.length+' / ':'')+n.all.size+' topics';const mastered=[...n.all.values()].filter(e=>e.status==='Mastered').length;const progress=document.createElement('small');progress.textContent=mastered+' mastered';summary.append(title,count,progress);box.append(summary);const body=document.createElement('div');body.className='tree-body';box.append(body);let built=false;
+ function populate(){if(built)return;built=true;if(n.entry&&matches(n.entry))body.append(leaf(n.entry));[...n.children.values()].sort((a,b)=>a.name.localeCompare(b.name)).forEach(c=>draw(c,body));[...n.items.values()].filter(matches).sort((a,b)=>a.title.localeCompare(b.title)).forEach(e=>body.append(leaf(e)))}
+ if(box.open)populate();box.addEventListener('toggle',()=>{if(box.open){populate();if(!filtering)treeOpen.add(n.path)}else if(!filtering)treeOpen.delete(n.path)});host.append(box)}
+ forest.forEach(n=>draw(n,shell));if(![...forest.values()].some(n=>n.visible.length)){const p=document.createElement('p');p.textContent='No matching academic topics.';shell.append(p)}
+ const assigned=new Set([...forest.values()].flatMap(n=>[...n.all.keys()]));const other=entries.filter(e=>e.type==='Concepts'&&!assigned.has(e.id)&&matches(e));if(other.length){const b=document.createElement('details');b.className='tree-branch';const s=document.createElement('summary');s.textContent='Other concepts ('+other.length+')';b.append(s);other.sort((a,b)=>a.title.localeCompare(b.title)).forEach(e=>b.append(leaf(e)));shell.append(b)}
+}
 
 async function init(){let local=[];try{const parsed=JSON.parse(localStorage.getItem(KEY)||'[]');if(valid(parsed))local=parsed}catch(err){console.warn('Local database unavailable',err)}entries=local;try{const response=await fetch('./data/entries.json',{cache:'no-cache'});if(response.ok){const remote=await response.json();if(valid(remote)){const deleted=JSON.parse(localStorage.getItem(KEY+'-deleted')||'[]');const merged=new Map(remote.filter(e=>!deleted.includes(e.id)).map(e=>[e.id,e]));local.forEach(e=>merged.set(e.id,e));entries=[...merged.values()]}}}catch(err){console.warn('Published database unavailable',err)}render()}init();loadRelationships();
 </script></body></html>
