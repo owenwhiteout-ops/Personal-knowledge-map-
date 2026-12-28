@@ -774,6 +774,24 @@
     "updated": "2026-12-27T00:00:00Z"
   },
   {
+    "id": "antonie-van-leeuwenhoek",
+    "title": "Antonie van Leeuwenhoek",
+    "year": 1632,
+    "category": "Biology",
+    "summary": "Pioneered microscopy and was among the first to observe and describe bacteria, protozoa and sperm cells.",
+    "type": "People",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Biology"
+    ],
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
     "id": "robert-hooke",
     "title": "Robert Hooke",
     "type": "People",
@@ -839,6 +857,24 @@
       "Astronomy"
     ],
     "year": 1656,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "stephen-gray",
+    "title": "Stephen Gray",
+    "year": 1666,
+    "category": "Physics",
+    "summary": "Discovered electrical conduction over distances and distinguished materials that conduct electricity from those that insulate.",
+    "type": "People",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Physics"
+    ],
     "status": "Unexplored",
     "sources": [],
     "links": [],
@@ -983,6 +1019,24 @@
       "Chemistry"
     ],
     "year": 1728,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "jan-ingenhousz",
+    "title": "Jan Ingenhousz",
+    "year": 1730,
+    "category": "Biology",
+    "summary": "Demonstrated that green plants release oxygen in light, establishing a crucial foundation for understanding photosynthesis.",
+    "type": "People",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Biology"
+    ],
     "status": "Unexplored",
     "sources": [],
     "links": [],
