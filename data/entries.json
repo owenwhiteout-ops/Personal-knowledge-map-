@@ -3286,7 +3286,7 @@
     "title": "Formal Science",
     "type": "Concepts",
     "category": "Formal Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of abstract formal systems, including mathematics and logic, using definitions, axioms and deduction.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -3298,14 +3298,14 @@
     "sources": [],
     "links": [],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.237Z"
   },
   {
     "id": "mathematics",
     "title": "Mathematics",
     "type": "Concepts",
     "category": "Mathematics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of quantity, structure, space, change and abstract patterns through rigorous reasoning.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -3319,14 +3319,14 @@
       "formal-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "geometry",
     "title": "Geometry",
     "type": "Concepts",
     "category": "Mathematics / Geometry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of spatial forms, distances, transformations and their generalizations.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -3341,15 +3341,15 @@
       "mathematics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "euclidean-geometry",
     "title": "Euclidean Geometry",
     "type": "Concepts",
     "category": "Mathematics / Geometry",
-    "summary": "Imported study topic; definition and references pending.",
-    "body": "",
+    "summary": "Geometry based on Euclid's postulates, including the parallel postulate.",
+    "body": "Example: The angles of a Euclidean triangle sum to 180 degrees.",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
       "Formal Science",
@@ -3363,14 +3363,14 @@
       "geometry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "sylvester-gallai-theorem",
     "title": "Sylvester–Gallai theorem",
     "type": "Concepts",
     "category": "Mathematics / Geometry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Every finite noncollinear set of points in the real plane determines a line containing exactly two of those points.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -3385,15 +3385,15 @@
       "geometry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "cartesian-coordinate-system",
     "title": "Cartesian coordinate system",
     "type": "Concepts",
     "category": "Mathematics / Geometry",
-    "summary": "Imported study topic; definition and references pending.",
-    "body": "",
+    "summary": "A coordinate system identifying points by numerical coordinates along perpendicular axes.",
+    "body": "Example: The point (3,2) lies three units along the horizontal axis and two along the vertical.",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
       "Formal Science",
@@ -3407,14 +3407,14 @@
       "geometry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "euclidean-plane",
     "title": "Euclidean plane",
     "type": "Concepts",
     "category": "Mathematics / Geometry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The two-dimensional flat space of ordinary Euclidean geometry.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -3429,14 +3429,14 @@
       "geometry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "arc",
     "title": "Arc",
     "type": "Concepts",
     "category": "Mathematics / Geometry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A connected portion of a curve, often a portion of a circle.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -3451,15 +3451,15 @@
       "geometry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "non-euclidean-geometry",
     "title": "Non-Euclidean Geometry",
     "type": "Concepts",
     "category": "Mathematics / Geometry",
-    "summary": "Imported study topic; definition and references pending.",
-    "body": "",
+    "summary": "Geometry in which Euclid's parallel postulate does not hold.",
+    "body": "Example: Hyperbolic and elliptic geometry are standard examples.",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
       "Formal Science",
@@ -3473,14 +3473,14 @@
       "geometry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "point-group",
     "title": "Point group",
     "type": "Concepts",
     "category": "Mathematics / Geometry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A group of spatial symmetries that leave at least one point fixed.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -3495,14 +3495,14 @@
       "geometry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "non-archimedean-geometry",
     "title": "Non-Archimedean Geometry",
     "type": "Concepts",
     "category": "Mathematics / Geometry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Geometry over number systems or metrics that do not satisfy the usual Archimedean property.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -3517,14 +3517,14 @@
       "geometry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "differential-geometry",
     "title": "Differential geometry",
     "type": "Concepts",
     "category": "Mathematics / Geometry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of smooth geometric objects using calculus and related algebraic tools.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -3539,14 +3539,14 @@
       "geometry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "metric-tensor",
     "title": "Metric tensor",
     "type": "Concepts",
     "category": "Mathematics / Geometry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A tensor specifying inner products of tangent vectors and thus local lengths and angles.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -3561,7 +3561,7 @@
       "geometry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "general-relativity",
@@ -3590,7 +3590,7 @@
     "title": "Einstein field equations",
     "type": "Concepts",
     "category": "Mathematics / Geometry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Equations relating spacetime curvature to stress-energy and the cosmological constant.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -3605,14 +3605,14 @@
       "geometry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "curved-spacetime",
     "title": "Curved spacetime",
     "type": "Concepts",
     "category": "Mathematics / Geometry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Spacetime whose metric has nonzero curvature, as described in general relativity.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -3627,14 +3627,14 @@
       "geometry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "gravitational-waves",
     "title": "Gravitational waves",
     "type": "Concepts",
     "category": "Mathematics / Geometry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Propagating disturbances in spacetime curvature produced by changing mass-energy configurations.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -3649,14 +3649,14 @@
       "geometry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "aether-theory",
     "title": "Aether theory",
     "type": "Concepts",
     "category": "Mathematics / Geometry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Historical theories proposing a medium through which light or other physical effects propagate.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -3671,14 +3671,14 @@
       "geometry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "equivalence-principle",
     "title": "Equivalence principle",
     "type": "Concepts",
     "category": "Mathematics / Geometry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A family of principles relating gravitation to acceleration and the universality of free fall.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -3693,7 +3693,7 @@
       "geometry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "special-relativity",
@@ -3722,7 +3722,7 @@
     "title": "Observer",
     "type": "Concepts",
     "category": "Mathematics / Geometry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "In relativity, an idealized physical observer or reference system used to specify measurements of events.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -3737,14 +3737,14 @@
       "geometry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "inertial-frame-of-reference",
     "title": "Inertial frame of reference",
     "type": "Concepts",
     "category": "Mathematics / Geometry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A reference frame in which free particles move uniformly in straight lines.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -3759,14 +3759,14 @@
       "geometry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "projective-geometry",
     "title": "Projective Geometry",
     "type": "Concepts",
     "category": "Mathematics / Geometry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of properties preserved under projective transformations, particularly incidence.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -3781,14 +3781,14 @@
       "geometry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "affine-geometry",
     "title": "Affine Geometry",
     "type": "Concepts",
     "category": "Mathematics / Geometry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of properties preserved by affine transformations, including parallelism.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -3803,14 +3803,14 @@
       "geometry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "synthetic-geometry",
     "title": "Synthetic Geometry",
     "type": "Concepts",
     "category": "Mathematics / Geometry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Geometric reasoning using axioms and constructions rather than primarily coordinates.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -3825,14 +3825,14 @@
       "geometry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "analytic-geometry",
     "title": "Analytic Geometry",
     "type": "Concepts",
     "category": "Mathematics / Geometry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of geometric objects using coordinates and algebraic equations.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -3847,14 +3847,14 @@
       "geometry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "algebraic-geometry",
     "title": "Algebraic Geometry",
     "type": "Concepts",
     "category": "Mathematics / Geometry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of geometric objects defined by polynomial equations.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -3869,14 +3869,14 @@
       "geometry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "algebraic-variety",
     "title": "Algebraic variety",
     "type": "Concepts",
     "category": "Mathematics / Geometry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A geometric object defined locally by polynomial equations; precise conventions depend on the setting.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -3891,14 +3891,14 @@
       "geometry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "complex-geometry",
     "title": "Complex Geometry",
     "type": "Concepts",
     "category": "Mathematics / Geometry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of geometric spaces equipped with complex analytic structures.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -3913,14 +3913,14 @@
       "geometry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "finite-geometry",
     "title": "Finite Geometry",
     "type": "Concepts",
     "category": "Mathematics / Geometry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of geometric systems with finitely many points or other elements.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -3935,14 +3935,14 @@
       "geometry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "descriptive-geometry",
     "title": "Descriptive Geometry",
     "type": "Concepts",
     "category": "Mathematics / Geometry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Representation and analysis of three-dimensional objects using two-dimensional projections.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -3957,14 +3957,14 @@
       "geometry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "depiction",
     "title": "Depiction",
     "type": "Concepts",
     "category": "Mathematics / Geometry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Representation of objects or scenes through pictures, diagrams or projections.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -3979,14 +3979,14 @@
       "geometry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "computational-geometry",
     "title": "Computational Geometry",
     "type": "Concepts",
     "category": "Mathematics / Geometry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of algorithms for solving geometric problems.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -4001,14 +4001,14 @@
       "geometry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "fractal-geometry",
     "title": "Fractal Geometry",
     "type": "Concepts",
     "category": "Mathematics / Geometry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of irregular geometric structures, often exhibiting scale-dependent detail or self-similarity.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -4023,14 +4023,14 @@
       "geometry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "incidence-geometry",
     "title": "Incidence Geometry",
     "type": "Concepts",
     "category": "Mathematics / Geometry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of relations such as points lying on lines or planes.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -4045,14 +4045,14 @@
       "geometry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "noncommutative-geometry",
     "title": "Noncommutative Geometry",
     "type": "Concepts",
     "category": "Mathematics / Geometry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Generalization of geometry using noncommutative algebras in place of ordinary coordinate functions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -4067,14 +4067,14 @@
       "geometry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "triangle-geometry",
     "title": "Triangle Geometry",
     "type": "Concepts",
     "category": "Mathematics / Geometry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of triangles, their centers, lines, circles and related configurations.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -4089,7 +4089,7 @@
       "geometry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "sylvesters-triangle-problem",
@@ -4118,7 +4118,7 @@
     "title": "Algebra",
     "type": "Concepts",
     "category": "Mathematics / Algebra",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of symbolic operations, equations and algebraic structures.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -4133,7 +4133,7 @@
       "mathematics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "pfl",
@@ -4165,7 +4165,7 @@
     "title": "Abstract algebra",
     "type": "Concepts",
     "category": "Mathematics / Algebra",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of structures such as groups, rings and fields through their axioms.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -4180,14 +4180,14 @@
       "algebra"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "boolean-algebra",
     "title": "Boolean algebra",
     "type": "Concepts",
     "category": "Mathematics / Algebra",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Algebra of logical operations or sets with complement, meet and join.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -4202,7 +4202,7 @@
       "algebra"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "de-morgans-laws",
@@ -4234,8 +4234,8 @@
     "title": "Boolean function",
     "type": "Concepts",
     "category": "Mathematics / Algebra",
-    "summary": "Imported study topic; definition and references pending.",
-    "body": "",
+    "summary": "A function from Boolean inputs to a Boolean output.",
+    "body": "Example: AND returns true exactly when both inputs are true.",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
       "Formal Science",
@@ -4249,14 +4249,14 @@
       "algebra"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "logic-gate",
     "title": "Logic gate",
     "type": "Concepts",
     "category": "Mathematics / Algebra",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A circuit element implementing a Boolean operation.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -4271,7 +4271,7 @@
       "algebra"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "lewis-algebra",
@@ -4303,7 +4303,7 @@
     "title": "Relation algebra",
     "type": "Concepts",
     "category": "Mathematics / Algebra",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An algebraic framework for binary relations and operations such as composition and converse.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -4318,14 +4318,14 @@
       "algebra"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "differential-equation",
     "title": "Differential equation",
     "type": "Concepts",
     "category": "Mathematics / Algebra",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An equation involving an unknown function and its derivatives.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -4340,14 +4340,14 @@
       "algebra"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "boundary-value-problem",
     "title": "Boundary value problem",
     "type": "Concepts",
     "category": "Mathematics / Algebra",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A differential equation together with conditions imposed at the boundary of its domain.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -4362,14 +4362,14 @@
       "algebra"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "partial-differential-equation",
     "title": "Partial differential equation",
     "type": "Concepts",
     "category": "Mathematics / Algebra",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An equation involving partial derivatives of a function of multiple variables.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -4384,14 +4384,14 @@
       "algebra"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "universal-algebra",
     "title": "Universal algebra",
     "type": "Concepts",
     "category": "Mathematics / Algebra",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of general properties of algebraic structures defined by operations and identities.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -4406,14 +4406,14 @@
       "algebra"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "de-morgan-algebra",
     "title": "De Morgan algebra",
     "type": "Concepts",
     "category": "Mathematics / Algebra",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A bounded distributive lattice with an involutive negation satisfying De Morgan laws.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -4428,14 +4428,14 @@
       "algebra"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "hilberts-nullstellensatz",
     "title": "Hilbert's Nullstellensatz",
     "type": "Concepts",
     "category": "Mathematics / Algebra",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A theorem connecting polynomial ideals and their common zeros over algebraically closed fields.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -4450,14 +4450,14 @@
       "algebra"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "algebraic-structures",
     "title": "Algebraic structures",
     "type": "Concepts",
     "category": "Mathematics / Algebra",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Sets equipped with operations satisfying specified axioms.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -4472,14 +4472,14 @@
       "algebra"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "ring-theory",
     "title": "Ring theory",
     "type": "Concepts",
     "category": "Mathematics / Algebra",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of rings, which have addition and multiplication satisfying distributive laws.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -4494,7 +4494,7 @@
       "algebra"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "sylvester-domain",
@@ -4523,7 +4523,7 @@
     "title": "Dedekind domain",
     "type": "Concepts",
     "category": "Mathematics / Algebra",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A Noetherian integrally closed domain of Krull dimension one, with fields included under some conventions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -4538,15 +4538,15 @@
       "algebra"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "divisibility",
     "title": "Divisibility",
     "type": "Concepts",
     "category": "Mathematics / Algebra",
-    "summary": "Imported study topic; definition and references pending.",
-    "body": "",
+    "summary": "The relation in which one element is a multiple of another.",
+    "body": "Example: 3 divides 12 because 12 = 3 × 4.",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
       "Formal Science",
@@ -4560,14 +4560,14 @@
       "algebra"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "commutative-algebra",
     "title": "Commutative algebra",
     "type": "Concepts",
     "category": "Mathematics / Algebra",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of commutative rings, their ideals and modules.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -4582,14 +4582,14 @@
       "algebra"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "ideal-theory",
     "title": "Ideal theory",
     "type": "Concepts",
     "category": "Mathematics / Algebra",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of ideals and their role in ring structure and quotient constructions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -4604,7 +4604,7 @@
       "algebra"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "group-theory",
@@ -4633,7 +4633,7 @@
     "title": "Abelian group",
     "type": "Concepts",
     "category": "Mathematics / Algebra",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A group whose operation is commutative.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -4648,14 +4648,14 @@
       "algebra"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "algebraic-logic",
     "title": "Algebraic logic",
     "type": "Concepts",
     "category": "Mathematics / Algebra",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of logical systems through algebraic structures and methods.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -4670,14 +4670,14 @@
       "algebra"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "linear-algebra",
     "title": "Linear algebra",
     "type": "Concepts",
     "category": "Mathematics / Algebra",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of vector spaces, linear maps and matrices.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -4692,14 +4692,14 @@
       "algebra"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "scalar",
     "title": "Scalar",
     "type": "Concepts",
     "category": "Mathematics / Algebra",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An element of the field over which a vector space is defined.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -4714,14 +4714,14 @@
       "algebra"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "homomorphism",
     "title": "Homomorphism",
     "type": "Concepts",
     "category": "Mathematics / Algebra",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A map preserving the specified operations of algebraic structures.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -4736,14 +4736,14 @@
       "algebra"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "matrix-algebra",
     "title": "Matrix algebra",
     "type": "Concepts",
     "category": "Mathematics / Algebra",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of operations and algebraic properties of matrices.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -4758,14 +4758,14 @@
       "algebra"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "sylvesters-law-of-inertia",
     "title": "Sylvester’s law of inertia",
     "type": "Concepts",
     "category": "Mathematics / Algebra",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Real symmetric matrices related by invertible congruence have the same numbers of positive, negative and zero eigenvalues.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -4780,14 +4780,14 @@
       "algebra"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "calculus",
     "title": "Calculus",
     "type": "Concepts",
     "category": "Mathematics / Calculus",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of change and accumulation using limits, derivatives and integrals.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -4802,14 +4802,14 @@
       "mathematics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "differential-calculus",
     "title": "Differential calculus",
     "type": "Concepts",
     "category": "Mathematics / Calculus",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of derivatives and local rates of change.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -4824,14 +4824,14 @@
       "calculus"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "simply-typed-lambda-calculus",
     "title": "Simply typed lambda calculus",
     "type": "Concepts",
     "category": "Mathematics / Calculus",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A lambda calculus assigning simple types to terms and restricting applications accordingly.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -4846,14 +4846,14 @@
       "calculus"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "integral-calculus",
     "title": "Integral calculus",
     "type": "Concepts",
     "category": "Mathematics / Calculus",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of integration, including accumulated quantities and areas.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -4868,14 +4868,14 @@
       "calculus"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "series",
     "title": "Series",
     "type": "Concepts",
     "category": "Mathematics / Calculus",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A sum of terms of a sequence, interpreted through partial sums when infinite.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -4890,14 +4890,14 @@
       "calculus"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "vector-calculus",
     "title": "Vector calculus",
     "type": "Concepts",
     "category": "Mathematics / Calculus",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Calculus of scalar and vector fields, including gradient, divergence and curl.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -4912,14 +4912,14 @@
       "calculus"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "multivariable-calculus",
     "title": "Multivariable calculus",
     "type": "Concepts",
     "category": "Mathematics / Calculus",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Differential and integral calculus for functions of several variables.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -4934,7 +4934,7 @@
       "calculus"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "advanced-calculus",
@@ -5007,7 +5007,7 @@
     "title": "Lambda calculus",
     "type": "Concepts",
     "category": "Mathematics / Calculus",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A formal system of function abstraction and application used to study computation.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -5022,14 +5022,14 @@
       "calculus"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "system-f",
     "title": "System F",
     "type": "Concepts",
     "category": "Mathematics / Calculus",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A polymorphic typed lambda calculus allowing universal quantification over types.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -5044,14 +5044,14 @@
       "calculus"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "arithmetic",
     "title": "Arithmetic",
     "type": "Concepts",
     "category": "Mathematics / Arithmetic",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of numbers and basic numerical operations.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -5066,14 +5066,14 @@
       "mathematics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "integer-arithmetic",
     "title": "Integer arithmetic",
     "type": "Concepts",
     "category": "Mathematics / Arithmetic",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Arithmetic on whole numbers, including negative integers and zero.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -5088,14 +5088,14 @@
       "arithmetic"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "rational-numbers",
     "title": "Rational numbers",
     "type": "Concepts",
     "category": "Mathematics / Arithmetic",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Numbers expressible as a ratio of integers with nonzero denominator.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -5110,14 +5110,14 @@
       "arithmetic"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "real-numbers",
     "title": "Real numbers",
     "type": "Concepts",
     "category": "Mathematics / Arithmetic",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Numbers forming the complete ordered field used in ordinary analysis.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -5132,14 +5132,14 @@
       "arithmetic"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "computation",
     "title": "Computation",
     "type": "Concepts",
     "category": "Mathematics / Arithmetic",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Execution of a formally specified procedure to transform inputs or determine results.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -5154,14 +5154,14 @@
       "arithmetic"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "binary-arithmetic",
     "title": "Binary arithmetic",
     "type": "Concepts",
     "category": "Mathematics / Arithmetic",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Arithmetic using base-two representations.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -5176,14 +5176,14 @@
       "arithmetic"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "analysis",
     "title": "Analysis",
     "type": "Concepts",
     "category": "Mathematics / Analysis",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Branch of mathematics studying limits, continuity, differentiation, integration and related structures.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -5198,14 +5198,14 @@
       "mathematics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "real-analysis",
     "title": "Real analysis",
     "type": "Concepts",
     "category": "Mathematics / Analysis",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Rigorous study of real numbers, sequences and real-valued functions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -5220,14 +5220,14 @@
       "analysis"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "data-analysis",
     "title": "Data analysis",
     "type": "Concepts",
     "category": "Mathematics / Analysis",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Inspection, transformation and interpretation of data to answer questions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -5242,14 +5242,14 @@
       "analysis"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "statistical-inference",
     "title": "Statistical inference",
     "type": "Concepts",
     "category": "Mathematics / Analysis",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Drawing conclusions about populations or models from observed data under stated assumptions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -5264,14 +5264,14 @@
       "analysis"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "functions",
     "title": "Functions",
     "type": "Concepts",
     "category": "Mathematics / Analysis",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Mappings assigning exactly one output to each element of a domain.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -5286,14 +5286,14 @@
       "analysis"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "function-of-several-real-variables",
     "title": "Function of several real variables",
     "type": "Concepts",
     "category": "Mathematics / Analysis",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A function whose input consists of multiple real coordinates.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -5308,14 +5308,14 @@
       "analysis"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "polynomial",
     "title": "Polynomial",
     "type": "Concepts",
     "category": "Mathematics / Analysis",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A finite sum of monomials with nonnegative integer exponents.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -5332,14 +5332,14 @@
       "algorithms"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "smooth-function",
     "title": "Smooth function",
     "type": "Concepts",
     "category": "Mathematics / Analysis",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A function with continuous derivatives of all orders, unless a finite degree of smoothness is specified.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -5354,7 +5354,7 @@
       "analysis"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "bijective-function",
@@ -5383,7 +5383,7 @@
     "title": "Continuous function",
     "type": "Concepts",
     "category": "Mathematics / Analysis",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A function preserving limits locally, or equivalently having open preimages of open sets in topology.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -5398,14 +5398,14 @@
       "analysis"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "limits",
     "title": "Limits",
     "type": "Concepts",
     "category": "Mathematics / Analysis",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Values approached by functions or sequences under specified conditions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -5420,14 +5420,14 @@
       "analysis"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "boolean",
     "title": "Boolean",
     "type": "Concepts",
     "category": "Mathematics / Analysis",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A two-valued logical or computational quantity, typically true or false.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -5442,14 +5442,14 @@
       "analysis"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "periodic-function",
     "title": "Periodic function",
     "type": "Concepts",
     "category": "Mathematics / Analysis",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A function repeating its values after a fixed nonzero shift.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -5464,7 +5464,7 @@
       "analysis"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "surjective-function",
@@ -5493,7 +5493,7 @@
     "title": "Number Theory",
     "type": "Concepts",
     "category": "Mathematics / Number Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of integers and their arithmetic properties.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -5508,7 +5508,7 @@
       "mathematics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "fermats-last-theorem",
@@ -5537,7 +5537,7 @@
     "title": "Algebraic number theory",
     "type": "Concepts",
     "category": "Mathematics / Number Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of number fields and their arithmetic using algebraic methods.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -5552,14 +5552,14 @@
       "number-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "sequence",
     "title": "Sequence",
     "type": "Concepts",
     "category": "Mathematics / Number Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An ordered family of terms indexed by natural numbers or another specified ordered index set.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -5574,14 +5574,14 @@
       "number-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "peanos-axioms",
     "title": "Peano's axioms",
     "type": "Concepts",
     "category": "Mathematics / Number Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Axioms characterizing natural-number arithmetic using zero, successor and induction.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -5596,7 +5596,7 @@
       "number-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "goldbachs-conjecture",
@@ -5625,7 +5625,7 @@
     "title": "Diophantine equations",
     "type": "Concepts",
     "category": "Mathematics / Number Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Polynomial equations for which integer or rational solutions are sought.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -5640,14 +5640,14 @@
       "number-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "sylvesters-sequence",
     "title": "Sylvester's sequence",
     "type": "Concepts",
     "category": "Mathematics / Number Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The integer sequence starting 2, 3, 7, 43, with each next term one plus the product of preceding terms.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -5662,14 +5662,14 @@
       "number-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "analytic-number-theory",
     "title": "Analytic number theory",
     "type": "Concepts",
     "category": "Mathematics / Number Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Use of analytic methods to investigate arithmetic questions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -5684,14 +5684,14 @@
       "number-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "prime-number-theorem",
     "title": "Prime number theorem",
     "type": "Concepts",
     "category": "Mathematics / Number Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The number of primes not exceeding x is asymptotic to x/log x.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -5706,14 +5706,14 @@
       "number-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "discrete-mathematics",
     "title": "Discrete Mathematics",
     "type": "Concepts",
     "category": "Mathematics / Discrete Mathematics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of discrete structures such as graphs, finite sets and combinatorial configurations.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -5728,14 +5728,14 @@
       "mathematics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "combinatorics",
     "title": "Combinatorics",
     "type": "Concepts",
     "category": "Mathematics / Discrete Mathematics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of counting, arrangements and discrete structures.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -5750,14 +5750,14 @@
       "discrete-mathematics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "discrete-geometry",
     "title": "Discrete geometry",
     "type": "Concepts",
     "category": "Mathematics / Discrete Mathematics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of discrete geometric configurations and their properties.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -5772,14 +5772,14 @@
       "discrete-mathematics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "set-theory",
     "title": "Set Theory",
     "type": "Concepts",
     "category": "Mathematics / Set Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of sets, membership, infinity and mathematical foundations.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -5794,7 +5794,7 @@
       "mathematics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "foundations-and-axioms",
@@ -5823,7 +5823,7 @@
     "title": "Axiom of reducibility",
     "type": "Concepts",
     "category": "Mathematics / Set Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An axiom of ramified type theory asserting an appropriate predicative equivalent for propositional functions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -5838,14 +5838,14 @@
       "set-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "law-of-trichotomy",
     "title": "Law of trichotomy",
     "type": "Concepts",
     "category": "Mathematics / Set Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "For two elements of a strict total order, exactly one of less than, equal to or greater than holds.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -5860,15 +5860,15 @@
       "set-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "set-theoretic-definition-of-natural-numbers",
     "title": "Set-theoretic definition of natural numbers",
     "type": "Concepts",
     "category": "Mathematics / Set Theory",
-    "summary": "Imported study topic; definition and references pending.",
-    "body": "",
+    "summary": "Representation of natural numbers as sets, commonly using von Neumann ordinals.",
+    "body": "Example: 0 = ∅, 1 = {∅}, and n+1 = n ∪ {n}.",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
       "Formal Science",
@@ -5882,14 +5882,14 @@
       "set-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "naive-set-theory",
     "title": "Naive set theory",
     "type": "Concepts",
     "category": "Mathematics / Set Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Informal reasoning about sets without a fully specified axiomatic foundation.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -5904,7 +5904,7 @@
       "set-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "union",
@@ -5933,7 +5933,7 @@
     "title": "Zermelo–Fraenkel set theory",
     "type": "Concepts",
     "category": "Mathematics / Set Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An axiomatic set theory forming a standard foundation for mathematics; adding choice yields ZFC.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -5948,7 +5948,7 @@
       "set-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "continuum-hypothesis",
@@ -5977,7 +5977,7 @@
     "title": "Axiom of pairing",
     "type": "Concepts",
     "category": "Mathematics / Set Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "For any two sets there exists a set whose elements are exactly those two sets.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -5992,14 +5992,14 @@
       "set-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "class",
     "title": "Class",
     "type": "Concepts",
     "category": "Mathematics / Set Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A collection described by a property, which need not itself be a set in class theories.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -6014,14 +6014,14 @@
       "set-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "ordinal-number",
     "title": "Ordinal number",
     "type": "Concepts",
     "category": "Mathematics / Set Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An order type of a well-ordered set, represented canonically by a transitive set well-ordered by membership.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -6036,14 +6036,14 @@
       "set-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "infinite-set",
     "title": "Infinite set",
     "type": "Concepts",
     "category": "Mathematics / Set Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A set that is not finite.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -6058,14 +6058,14 @@
       "set-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "ackermann-coding",
     "title": "Ackermann coding",
     "type": "Concepts",
     "category": "Mathematics / Set Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Encoding hereditarily finite sets as natural numbers using sums of distinct powers of two.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -6080,14 +6080,14 @@
       "set-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "finitary-set-theory",
     "title": "Finitary set theory",
     "type": "Concepts",
     "category": "Mathematics / Set Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Set-theoretic approaches restricted to finite objects or finitary principles.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -6102,14 +6102,14 @@
       "set-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "axiom-of-adjunction",
     "title": "Axiom of adjunction",
     "type": "Concepts",
     "category": "Mathematics / Set Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An axiom asserting that an existing set can be extended by adjoining a given element.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -6124,14 +6124,14 @@
       "set-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "axiomatic-set-theory",
     "title": "Axiomatic set theory",
     "type": "Concepts",
     "category": "Mathematics / Set Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of sets through explicitly stated axioms.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -6146,7 +6146,7 @@
       "set-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "ackermann-set-theory",
@@ -6175,7 +6175,7 @@
     "title": "Axiom of dependent choice",
     "type": "Concepts",
     "category": "Mathematics / Set Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A choice principle allowing construction of a countable sequence along a serial relation.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -6190,7 +6190,7 @@
       "set-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "bernays-tarski-axiom-system",
@@ -6219,7 +6219,7 @@
     "title": "NBG set theory",
     "type": "Concepts",
     "category": "Mathematics / Set Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Von Neumann–Bernays–Gödel set theory, distinguishing sets from proper classes.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -6234,7 +6234,7 @@
       "set-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "power-set",
@@ -6307,7 +6307,7 @@
     "title": "Index set",
     "type": "Concepts",
     "category": "Mathematics / Set Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A set used to label members of a family of objects.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -6322,7 +6322,7 @@
       "set-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "bijection",
@@ -6373,7 +6373,7 @@
     "title": "Fitch proofs",
     "type": "Concepts",
     "category": "Mathematics / Set Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Natural deduction proofs using nested subproofs to track assumptions and their discharge.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -6388,7 +6388,7 @@
       "set-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "cardinal-and-ordinal-theory",
@@ -6417,7 +6417,7 @@
     "title": "Cardinal theory",
     "type": "Concepts",
     "category": "Mathematics / Set Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of sizes of sets, including infinite cardinalities.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -6432,14 +6432,14 @@
       "set-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "ancestral-relation",
     "title": "Ancestral relation",
     "type": "Concepts",
     "category": "Mathematics / Set Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The transitive closure of a relation, with reflexive variants depending on convention.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -6454,14 +6454,14 @@
       "set-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "cohen-forcing",
     "title": "Cohen forcing",
     "type": "Concepts",
     "category": "Mathematics / Set Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A method for constructing extensions of models of set theory, introduced in independence proofs.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -6476,14 +6476,14 @@
       "set-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "ordinal-theory",
     "title": "Ordinal theory",
     "type": "Concepts",
     "category": "Mathematics / Set Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of well-order types and ordinal arithmetic.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -6498,7 +6498,7 @@
       "set-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "descriptive-and-constructive-set-theory",
@@ -6527,7 +6527,7 @@
     "title": "Descriptive set theory",
     "type": "Concepts",
     "category": "Mathematics / Set Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of definable subsets of Polish spaces and their complexity.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -6542,14 +6542,14 @@
       "set-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "polish-space",
     "title": "Polish space",
     "type": "Concepts",
     "category": "Mathematics / Set Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A separable topological space admitting a compatible complete metric.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -6564,7 +6564,7 @@
       "set-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "infinity-borel-set",
@@ -6593,7 +6593,7 @@
     "title": "Large cardinal theory",
     "type": "Concepts",
     "category": "Mathematics / Set Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of strong axioms asserting the existence of infinite cardinals with special properties.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -6608,7 +6608,7 @@
       "set-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "bernays-class-theory",
@@ -6637,7 +6637,7 @@
     "title": "Constructive set theory",
     "type": "Concepts",
     "category": "Mathematics / Set Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Set theory formulated using constructive logical principles.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -6652,7 +6652,7 @@
       "set-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "named-set-theory",
@@ -6681,7 +6681,7 @@
     "title": "Kripke–Platek set theory",
     "type": "Concepts",
     "category": "Mathematics / Set Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A weak axiomatic set theory important in admissible set theory.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -6696,14 +6696,14 @@
       "set-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "mathematical-logic",
     "title": "Mathematical Logic",
     "type": "Concepts",
     "category": "Mathematics / Mathematical Logic",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Mathematical study of formal reasoning, models, proofs and computability.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -6722,14 +6722,14 @@
       "logic-and-language"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "automated-theorem-proving",
     "title": "Automated theorem proving",
     "type": "Concepts",
     "category": "Mathematics / Mathematical Logic",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Use of computational procedures to establish formal theorems.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -6746,14 +6746,14 @@
       "proof-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "provability-logic",
     "title": "Provability logic",
     "type": "Concepts",
     "category": "Mathematics / Mathematical Logic",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Modal logic interpreting necessity-like operators as formal provability.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -6770,14 +6770,14 @@
       "proof-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "hilbert-bernays-lob-provability-conditions",
     "title": "Hilbert–Bernays–Löb provability conditions",
     "type": "Concepts",
     "category": "Mathematics / Mathematical Logic",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Conditions on a formal provability predicate used in results such as Löb's theorem.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -6792,7 +6792,7 @@
       "mathematical-logic"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "peano-russell-notation",
@@ -6821,7 +6821,7 @@
     "title": "Second-order arithmetic",
     "type": "Concepts",
     "category": "Mathematics / Mathematical Logic",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A formal framework with quantification over natural numbers and sets of natural numbers.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -6836,7 +6836,7 @@
       "mathematical-logic"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "qo",
@@ -6865,7 +6865,7 @@
     "title": "Gödel logic",
     "type": "Concepts",
     "category": "Mathematics / Mathematical Logic",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A family of intermediate or many-valued logics associated with Gödel, typically using ordered truth values.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -6880,14 +6880,14 @@
       "mathematical-logic"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "type-theory",
     "title": "Type theory",
     "type": "Concepts",
     "category": "Mathematics / Mathematical Logic",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Formal systems organizing expressions into types and governing their construction.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -6902,14 +6902,14 @@
       "mathematical-logic"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "computability-theory",
     "title": "Computability theory",
     "type": "Concepts",
     "category": "Mathematics / Mathematical Logic",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of which problems can be solved by algorithms and the limits of computation.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -6924,7 +6924,7 @@
       "mathematical-logic"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.241Z"
   },
   {
     "id": "rms-theorem",
@@ -6953,7 +6953,7 @@
     "title": "Ackermann function",
     "type": "Concepts",
     "category": "Mathematics / Mathematical Logic",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A classic total computable function that grows faster than every primitive recursive function.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -6968,7 +6968,7 @@
       "mathematical-logic"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.242Z"
   },
   {
     "id": "category-theory",
@@ -11175,7 +11175,7 @@
     "title": "Astronomy",
     "type": "Concepts",
     "category": "Astronomy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Scientific study of celestial objects and phenomena.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11192,7 +11192,7 @@
       "classical-mechanics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.242Z"
   },
   {
     "id": "angular-diameter",
@@ -11307,7 +11307,7 @@
     "title": "Biology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Scientific study of living organisms and life processes.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11321,7 +11321,7 @@
       "natural-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.242Z"
   },
   {
     "id": "nuclear-biology",
@@ -12954,7 +12954,7 @@
     "title": "Cell biology",
     "type": "Concepts",
     "category": "Biology / Cell biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of cellular structure, function and organization.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12969,7 +12969,7 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.242Z"
   },
   {
     "id": "cytoplasm",
@@ -13530,7 +13530,7 @@
     "title": "Ecology",
     "type": "Concepts",
     "category": "Biology / Ecology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of interactions among organisms and their environments.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13545,7 +13545,7 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.242Z"
   },
   {
     "id": "biotic",
@@ -13706,7 +13706,7 @@
     "title": "Evolutionary biology",
     "type": "Concepts",
     "category": "Biology / Evolutionary biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of heritable change, diversification and common ancestry across generations.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13721,7 +13721,7 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.242Z"
   },
   {
     "id": "ancestry",
@@ -13882,7 +13882,7 @@
     "title": "Genetics",
     "type": "Concepts",
     "category": "Biology / Genetics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of heredity and genetic variation.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13897,7 +13897,7 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.242Z"
   },
   {
     "id": "single-nucleotide-polymorphism",
@@ -14894,7 +14894,7 @@
     "title": "Taxonomy",
     "type": "Concepts",
     "category": "Biology / Taxonomy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Science of naming and classifying organisms.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14909,7 +14909,7 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.242Z"
   },
   {
     "id": "biological-taxonomy",
@@ -15444,7 +15444,7 @@
     "title": "Chemistry",
     "type": "Concepts",
     "category": "Chemistry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of matter, its composition, properties and transformations.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15458,7 +15458,7 @@
       "natural-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.242Z"
   },
   {
     "id": "analytical-chemistry",
@@ -15985,7 +15985,7 @@
     "title": "Earth Science",
     "type": "Concepts",
     "category": "Earth Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of Earth and its physical systems.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15999,7 +15999,7 @@
       "natural-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.242Z"
   },
   {
     "id": "oceanography",
@@ -16179,7 +16179,7 @@
     "title": "Physics",
     "type": "Concepts",
     "category": "Physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of matter, energy, motion and fundamental interactions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16193,7 +16193,7 @@
       "natural-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.242Z"
   },
   {
     "id": "acoustics",
@@ -17920,7 +17920,7 @@
     "title": "Social Sciences",
     "type": "Concepts",
     "category": "Social Sciences",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Disciplines studying human behavior, societies and institutions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17931,14 +17931,14 @@
     "sources": [],
     "links": [],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.242Z"
   },
   {
     "id": "anthropology",
     "title": "Anthropology",
     "type": "Concepts",
     "category": "Anthropology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of humans, their cultures, biology and social practices across time and space.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17952,7 +17952,7 @@
       "social-sciences"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.242Z"
   },
   {
     "id": "ethnology",
@@ -18295,7 +18295,7 @@
     "title": "Economics",
     "type": "Concepts",
     "category": "Economics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of production, distribution, consumption and allocation of scarce resources.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18309,14 +18309,14 @@
       "social-sciences"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.242Z"
   },
   {
     "id": "macroeconomics",
     "title": "Macroeconomics",
     "type": "Concepts",
     "category": "Economics / Macroeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of aggregate economic phenomena such as output, inflation and unemployment.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18331,7 +18331,7 @@
       "economics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.242Z"
   },
   {
     "id": "economic-growth",
@@ -19042,7 +19042,7 @@
     "title": "Microeconomics",
     "type": "Concepts",
     "category": "Economics / Microeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of decisions and interactions of individual economic agents and markets.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19057,7 +19057,7 @@
       "economics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.242Z"
   },
   {
     "id": "behavioral-economics",
@@ -19995,7 +19995,7 @@
     "title": "Psychology",
     "type": "Concepts",
     "category": "Psychology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Scientific study of mind and behavior.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20009,7 +20009,7 @@
       "social-sciences"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.242Z"
   },
   {
     "id": "neuropsychology",
@@ -20878,7 +20878,7 @@
     "title": "Sociology",
     "type": "Concepts",
     "category": "Sociology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of social relations, institutions and collective behavior.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20892,7 +20892,7 @@
       "social-sciences"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.242Z"
   },
   {
     "id": "sociology-of-law",
@@ -21458,7 +21458,7 @@
     "title": "Political Science",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of political institutions, power, governance and political behavior.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21472,7 +21472,7 @@
       "social-sciences"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.242Z"
   },
   {
     "id": "utilitarianism",
@@ -22344,7 +22344,7 @@
     "title": "Democracy",
     "type": "Concepts",
     "category": "Political Science / Democracy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A family of political systems in which the people exercise political authority directly or through representatives.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22359,7 +22359,7 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.243Z"
   },
   {
     "id": "property-owning-democracy",
@@ -22630,7 +22630,7 @@
     "title": "Liberalism",
     "type": "Concepts",
     "category": "Political Science / Liberalism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A political tradition emphasizing individual liberty, rights and limits on arbitrary power.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22645,7 +22645,7 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.243Z"
   },
   {
     "id": "classical-liberalism",
@@ -23048,7 +23048,7 @@
     "title": "Marxism",
     "type": "Concepts",
     "category": "Political Science / Marxism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A tradition drawing on Marx's critique of capitalism, historical materialism and class analysis.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -23064,7 +23064,7 @@
       "karl-marx"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.243Z"
   },
   {
     "id": "leninism",
@@ -23734,7 +23734,7 @@
     "title": "Fascism",
     "type": "Concepts",
     "category": "Political Science / Fascism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An authoritarian ultranationalist political tradition historically associated with dictatorship, repression and rejection of liberal democracy.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -23749,7 +23749,7 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.243Z"
   },
   {
     "id": "italian-fascism",
@@ -24064,7 +24064,7 @@
     "title": "Conservatism",
     "type": "Concepts",
     "category": "Political Science / Conservatism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A diverse political tradition emphasizing continuity, inherited institutions or cautious change.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -24079,7 +24079,7 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.243Z"
   },
   {
     "id": "authoritarian-conservatism",
@@ -24460,7 +24460,7 @@
     "title": "Socialism",
     "type": "Concepts",
     "category": "Political Science / Socialism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A family of political and economic traditions emphasizing social ownership or control of productive resources.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -24475,7 +24475,7 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.243Z"
   },
   {
     "id": "phalanstere",
@@ -24834,7 +24834,7 @@
     "title": "Nationalism",
     "type": "Concepts",
     "category": "Political Science / Nationalism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A political principle or movement centering the nation and its collective identity or self-government.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -24849,7 +24849,7 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.243Z"
   },
   {
     "id": "anarchist-nationalism",
@@ -26053,7 +26053,7 @@
     "title": "Philosophy",
     "type": "Concepts",
     "category": "Philosophy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Critical inquiry into fundamental questions about reality, knowledge, value and reasoning.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26064,14 +26064,14 @@
     "sources": [],
     "links": [],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.242Z"
   },
   {
     "id": "metaphysics",
     "title": "Metaphysics",
     "type": "Concepts",
     "category": "Metaphysics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of fundamental features of reality, including existence, identity and causation.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26085,7 +26085,7 @@
       "philosophy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.242Z"
   },
   {
     "id": "anti-realism",
@@ -26701,7 +26701,7 @@
     "title": "Realism",
     "type": "Concepts",
     "category": "Metaphysics / Realism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A family of positions affirming the reality or mind-independence of entities or facts in a specified domain.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26716,7 +26716,7 @@
       "metaphysics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.242Z"
   },
   {
     "id": "aesthetic-realism-metaphysics",
@@ -28156,7 +28156,7 @@
     "title": "Ontology",
     "type": "Concepts",
     "category": "Metaphysics / Ontology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of being, existence and categories of entities.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -28172,7 +28172,7 @@
       "martin-heidegger"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.242Z"
   },
   {
     "id": "mereology",
@@ -28422,7 +28422,7 @@
     "title": "Idealism",
     "type": "Concepts",
     "category": "Metaphysics / Idealism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A family of philosophical positions giving mind, experience or ideas a fundamental role in reality or knowledge.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -28437,7 +28437,7 @@
       "metaphysics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.242Z"
   },
   {
     "id": "actual-idealism",
@@ -28819,7 +28819,7 @@
     "title": "Determinism",
     "type": "Concepts",
     "category": "Metaphysics / Determinism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The thesis that a specified prior state together with governing laws fixes subsequent states.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -28834,7 +28834,7 @@
       "metaphysics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.242Z"
   },
   {
     "id": "causal-determinism",
@@ -29281,7 +29281,7 @@
     "title": "Existentialism",
     "type": "Concepts",
     "category": "Metaphysics / Existentialism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A philosophical tradition emphasizing concrete existence, freedom, responsibility and meaning.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -29297,7 +29297,7 @@
       "jean-paul-sartre"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.242Z"
   },
   {
     "id": "absurdism",
@@ -29547,7 +29547,7 @@
     "title": "Epistemology",
     "type": "Concepts",
     "category": "Epistemology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of knowledge, justification and rational belief.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -29561,7 +29561,7 @@
       "philosophy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.242Z"
   },
   {
     "id": "propositional-knowledge",
@@ -30263,7 +30263,7 @@
     "title": "Gettier problem",
     "type": "Concepts",
     "category": "Epistemology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Cases challenging the view that justified true belief is sufficient for knowledge.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -30277,7 +30277,7 @@
       "epistemology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.242Z"
   },
   {
     "id": "rationalism",
@@ -30571,7 +30571,7 @@
     "title": "Philosophy of Religion",
     "type": "Concepts",
     "category": "Philosophy of Religion",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Philosophical inquiry into religious beliefs, practices and concepts.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -30585,7 +30585,7 @@
       "philosophy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.242Z"
   },
   {
     "id": "apophaticism",
@@ -31727,7 +31727,7 @@
     "title": "Four Noble Truths",
     "type": "Concepts",
     "category": "Philosophy of Religion / Buddhism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Buddhist teachings concerning suffering, its origin, its cessation and the path to cessation.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -31742,14 +31742,14 @@
       "buddhism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.243Z"
   },
   {
     "id": "dependent-origination",
     "title": "Dependent origination",
     "type": "Concepts",
     "category": "Philosophy of Religion / Buddhism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Buddhist teaching that phenomena arise in dependence on conditions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -31765,7 +31765,7 @@
       "gautama-buddha"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.242Z"
   },
   {
     "id": "noble-eightfold-path",
@@ -31816,7 +31816,7 @@
     "title": "Impermanence",
     "type": "Concepts",
     "category": "Philosophy of Religion / Buddhism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Buddhist teaching that conditioned phenomena are subject to change.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -31831,7 +31831,7 @@
       "buddhism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.243Z"
   },
   {
     "id": "middle-way",
@@ -33005,7 +33005,7 @@
     "title": "Philosophy of Language",
     "type": "Concepts",
     "category": "Philosophy of Language",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of meaning, reference, linguistic representation and communication.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -33019,7 +33019,7 @@
       "philosophy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.242Z"
   },
   {
     "id": "communication-theory",
@@ -35085,7 +35085,7 @@
     "title": "Ethics and Morality",
     "type": "Concepts",
     "category": "Ethics and Morality",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Inquiry into right action, character, value and moral obligations.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -35099,7 +35099,7 @@
       "philosophy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.242Z"
   },
   {
     "id": "mathematical-beauty",
@@ -35467,7 +35467,7 @@
     "title": "Categorical imperative",
     "type": "Concepts",
     "category": "Ethics and Morality / Deontology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Kant's unconditional principle of moral obligation, expressed in several formulations.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -35483,7 +35483,7 @@
       "immanuel-kant"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.242Z"
   },
   {
     "id": "kingdom-of-ends",
@@ -35556,7 +35556,7 @@
     "title": "Philosophy of Mind",
     "type": "Concepts",
     "category": "Philosophy of Mind",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of the nature of mind, consciousness and their relation to the physical world.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -35570,7 +35570,7 @@
       "philosophy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:36:06.242Z"
   },
   {
     "id": "logical-behaviorism",
