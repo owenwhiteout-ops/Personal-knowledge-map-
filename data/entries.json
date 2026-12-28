@@ -3151,5 +3151,133 @@
     ],
     "favorite": false,
     "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "nominalism",
+    "title": "Nominalism",
+    "type": "Concepts",
+    "category": "Metaphysics",
+    "summary": "The view that universals do not exist as independent entities.",
+    "body": "Nominalist theories differ in how they explain general terms, resemblance and classification. Contrast with realism about universals.",
+    "notes": "",
+    "tags": [
+      "Metaphysics",
+      "Philosophy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "plato",
+      "aristotle"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "abschattung",
+    "title": "Abschattung",
+    "type": "Concepts",
+    "category": "Phenomenology",
+    "summary": "The presentation of an object through partial perspectives or profiles.",
+    "body": "A cube is perceived through particular visible sides while its other sides are implicitly anticipated. The term is associated especially with Edmund Husserl.",
+    "notes": "",
+    "tags": [
+      "Phenomenology",
+      "Philosophy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "eidetic-reduction",
+    "title": "Eidetic Reduction",
+    "type": "Concepts",
+    "category": "Phenomenology",
+    "summary": "A method for identifying essential structures of experience through imaginative variation.",
+    "body": "Associated with Edmund Husserl. Vary features of an imagined phenomenon to investigate which features are essential rather than contingent.",
+    "notes": "",
+    "tags": [
+      "Phenomenology",
+      "Philosophy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "abschattung"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "ontico-ontological-distinction",
+    "title": "Ontico-Ontological Distinction",
+    "type": "Concepts",
+    "category": "Ontology",
+    "summary": "The distinction between particular beings and the question of their Being.",
+    "body": "In Heidegger, ontic inquiry concerns entities and their properties, whereas ontological inquiry concerns their modes or meaning of Being.",
+    "notes": "",
+    "tags": [
+      "Ontology",
+      "Philosophy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "martin-heidegger"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "surpassing-towards-the-ontological",
+    "title": "Surpassing Towards the Ontological",
+    "type": "Concepts",
+    "category": "Existential phenomenology",
+    "summary": "The movement from consideration of particular beings toward an understanding of Being.",
+    "body": "A conceptual formulation associated here with Heideggerian ontology; not a verified verbatim quotation.",
+    "notes": "",
+    "tags": [
+      "Existential phenomenology",
+      "Philosophy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "martin-heidegger",
+      "ontico-ontological-distinction"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "transphenomenal-foundation",
+    "title": "Transphenomenal Foundation",
+    "type": "Concepts",
+    "category": "Existential ontology",
+    "summary": "The ontological ground of phenomena that is not reducible to their appearing.",
+    "body": "In Sartre's Being and Nothingness, the being of the phenomenon is transphenomenal: it is not exhausted by the knowledge or appearance of it. This does not imply a hidden object behind appearances.",
+    "notes": "",
+    "tags": [
+      "Existential ontology",
+      "Philosophy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "jean-paul-sartre",
+      "ontico-ontological-distinction",
+      "abschattung"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
   }
 ]
