@@ -11123,5 +11123,6769 @@
     ],
     "favorite": false,
     "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "natural-science",
+    "title": "Natural Science",
+    "type": "Concepts",
+    "category": "Natural Science",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Natural Science"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "astronomy",
+    "title": "Astronomy",
+    "type": "Concepts",
+    "category": "Astronomy",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Astronomy",
+      "Physics",
+      "Classical mechanics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "natural-science",
+      "classical-mechanics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "angular-diameter",
+    "title": "Angular diameter",
+    "type": "Concepts",
+    "category": "Astronomy",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Astronomy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "astronomy"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "celestial-mechanics",
+    "title": "Celestial mechanics",
+    "type": "Concepts",
+    "category": "Astronomy",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Astronomy",
+      "Physics",
+      "Classical physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "astronomy",
+      "classical-physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "orbit",
+    "title": "Orbit",
+    "type": "Concepts",
+    "category": "Astronomy",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Astronomy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "astronomy"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "orbital-mechanics",
+    "title": "Orbital mechanics",
+    "type": "Concepts",
+    "category": "Astronomy",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Astronomy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "astronomy"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "n-body-problem",
+    "title": "N-body problem",
+    "type": "Concepts",
+    "category": "Astronomy",
+    "summary": "The problem of predicting the motion of interacting bodies under mutual forces.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Astronomy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "astronomy"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "biology",
+    "title": "Biology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "natural-science"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "nuclear-biology",
+    "title": "Nuclear biology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Original or normalized terminology retained; intended meaning needs confirmation.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Nuclear biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "abiogenesis",
+    "title": "Abiogenesis",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "The emergence of life from nonliving chemical systems.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "aerobiology",
+    "title": "Aerobiology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "agronomy",
+    "title": "Agronomy",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "agrostology",
+    "title": "Agrostology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "anthropogeny",
+    "title": "Anthropogeny",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "astrobiology",
+    "title": "Astrobiology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "bacteriology",
+    "title": "Bacteriology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "biogeography",
+    "title": "Biogeography",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "biogeology",
+    "title": "Biogeology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "bioinformatics",
+    "title": "Bioinformatics",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "biolinguistics",
+    "title": "Biolinguistics",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "biological-engineering",
+    "title": "Biological engineering",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "biosemiotics",
+    "title": "Biosemiotics",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "botany",
+    "title": "Botany",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "cellular-microbiology",
+    "title": "Cellular microbiology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "chemical-biology",
+    "title": "Chemical biology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "chronobiology",
+    "title": "Chronobiology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "cognitive-biology",
+    "title": "Cognitive biology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "comparative-biology",
+    "title": "Comparative biology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "computational-biology",
+    "title": "Computational biology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "conservation-biology",
+    "title": "Conservation biology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "cryobiology",
+    "title": "Cryobiology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "cytogenetics",
+    "title": "Cytogenetics",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "dendrology",
+    "title": "Dendrology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "embryology",
+    "title": "Embryology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "energeticism",
+    "title": "Energeticism",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Original or normalized terminology retained; intended meaning needs confirmation.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "epigenetics",
+    "title": "Epigenetics",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "freshwater-biology",
+    "title": "Freshwater biology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "generative-biology",
+    "title": "Generative biology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Original or normalized terminology retained; intended meaning needs confirmation.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "genomics",
+    "title": "Genomics",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "geobiology",
+    "title": "Geobiology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "gerontology",
+    "title": "Gerontology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "herpetology",
+    "title": "Herpetology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "histology",
+    "title": "Histology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "human-biology",
+    "title": "Human biology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "ichthyology",
+    "title": "Ichthyology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "immunology",
+    "title": "Immunology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "mammalogy",
+    "title": "Mammalogy",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "marine-biology",
+    "title": "Marine biology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "mycology",
+    "title": "Mycology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "lichenology",
+    "title": "Lichenology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "neontology",
+    "title": "Neontology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "nutrition",
+    "title": "Nutrition",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "ornithology",
+    "title": "Ornithology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "osteology",
+    "title": "Osteology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "parasitology",
+    "title": "Parasitology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "pathology",
+    "title": "Pathology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "pharmacology",
+    "title": "Pharmacology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "photobiology",
+    "title": "Photobiology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "phycology",
+    "title": "Phycology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "pomology",
+    "title": "Pomology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "primatology",
+    "title": "Primatology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "proteomics",
+    "title": "Proteomics",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "protistology",
+    "title": "Protistology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "quantum-biology",
+    "title": "Quantum biology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "relational-biology",
+    "title": "Relational biology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "sociobiology",
+    "title": "Sociobiology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "synthetic-biology",
+    "title": "Synthetic biology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "systematics",
+    "title": "Systematics",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "systems-biology",
+    "title": "Systems biology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "teratology",
+    "title": "Teratology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "toxicology",
+    "title": "Toxicology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "virology",
+    "title": "Virology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "virophysics",
+    "title": "Virophysics",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Original or normalized terminology retained; intended meaning needs confirmation.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "welfare-biology",
+    "title": "Welfare biology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "xenobiology",
+    "title": "Xenobiology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "zoology",
+    "title": "Zoology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "malacology",
+    "title": "Malacology",
+    "type": "Concepts",
+    "category": "Biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "nuclear-pore-complex",
+    "title": "Nuclear pore complex",
+    "type": "Concepts",
+    "category": "Biology / Nuclear biology",
+    "summary": "A protein assembly that regulates transport between the nucleus and cytoplasm.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Nuclear biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "nuclear-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "anatomy",
+    "title": "Anatomy",
+    "type": "Concepts",
+    "category": "Biology / Anatomy",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Anatomy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "core",
+    "title": "Core",
+    "type": "Concepts",
+    "category": "Biology / Anatomy",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Original or normalized terminology retained; intended meaning needs confirmation.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Anatomy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "anatomy"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "torso",
+    "title": "Torso",
+    "type": "Concepts",
+    "category": "Biology / Anatomy",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Anatomy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "anatomy"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "animal-anatomy",
+    "title": "Animal anatomy",
+    "type": "Concepts",
+    "category": "Biology / Anatomy",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Anatomy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "anatomy"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "bipedalism",
+    "title": "Bipedalism",
+    "type": "Concepts",
+    "category": "Biology / Anatomy",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Anatomy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "anatomy"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "biomechanics",
+    "title": "Biomechanics",
+    "type": "Concepts",
+    "category": "Biology / Biomechanics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Biomechanics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "balance",
+    "title": "Balance",
+    "type": "Concepts",
+    "category": "Biology / Biomechanics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Original or normalized terminology retained; intended meaning needs confirmation.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Biomechanics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biomechanics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "cell-biology",
+    "title": "Cell biology",
+    "type": "Concepts",
+    "category": "Biology / Cell biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Cell biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "cytoplasm",
+    "title": "Cytoplasm",
+    "type": "Concepts",
+    "category": "Biology / Cell biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Cell biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "cell-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "cell-anatomy",
+    "title": "Cell anatomy",
+    "type": "Concepts",
+    "category": "Biology / Cell biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Cell biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "cell-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "ribosomes",
+    "title": "Ribosomes",
+    "type": "Concepts",
+    "category": "Biology / Cell biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Cell biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "cell-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "cytosol",
+    "title": "Cytosol",
+    "type": "Concepts",
+    "category": "Biology / Cell biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Cell biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "cell-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "chromosomes",
+    "title": "Chromosomes",
+    "type": "Concepts",
+    "category": "Biology / Cell biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Cell biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "cell-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "centrosome",
+    "title": "Centrosome",
+    "type": "Concepts",
+    "category": "Biology / Cell biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Cell biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "cell-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "centriole",
+    "title": "Centriole",
+    "type": "Concepts",
+    "category": "Biology / Cell biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Cell biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "cell-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "microtubules",
+    "title": "Microtubules",
+    "type": "Concepts",
+    "category": "Biology / Cell biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Cell biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "cell-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "eukaryote",
+    "title": "Eukaryote",
+    "type": "Concepts",
+    "category": "Biology / Cell biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Cell biology",
+      "Taxonomy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "cell-biology",
+      "taxonomy"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "endoplasmic-reticulum",
+    "title": "Endoplasmic reticulum",
+    "type": "Concepts",
+    "category": "Biology / Cell biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Cell biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "cell-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "protein-folding",
+    "title": "Protein folding",
+    "type": "Concepts",
+    "category": "Biology / Cell biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Cell biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "cell-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "nuclear-envelope",
+    "title": "Nuclear envelope",
+    "type": "Concepts",
+    "category": "Biology / Cell biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Cell biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "cell-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "endosymbiont",
+    "title": "Endosymbiont",
+    "type": "Concepts",
+    "category": "Biology / Cell biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Cell biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "cell-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "prokaryote",
+    "title": "Prokaryote",
+    "type": "Concepts",
+    "category": "Biology / Cell biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Cell biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "cell-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "bacteria",
+    "title": "Bacteria",
+    "type": "Concepts",
+    "category": "Biology / Cell biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Cell biology",
+      "Taxonomy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "cell-biology",
+      "taxonomy"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "cyanobacteria",
+    "title": "Cyanobacteria",
+    "type": "Concepts",
+    "category": "Biology / Cell biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Cell biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "cell-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "two-empire-system",
+    "title": "Two-empire system",
+    "type": "Concepts",
+    "category": "Biology / Cell biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Cell biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "cell-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "two-domain-system",
+    "title": "Two-domain system",
+    "type": "Concepts",
+    "category": "Biology / Cell biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Cell biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "cell-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "cell-types",
+    "title": "Cell types",
+    "type": "Concepts",
+    "category": "Biology / Cell biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Cell biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "cell-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "prokaryotic-cell",
+    "title": "Prokaryotic cell",
+    "type": "Concepts",
+    "category": "Biology / Cell biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Cell biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "cell-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "eukaryotic-plant-cell",
+    "title": "Eukaryotic plant cell",
+    "type": "Concepts",
+    "category": "Biology / Cell biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Cell biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "cell-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "eukaryotic-animal-cell",
+    "title": "Eukaryotic animal cell",
+    "type": "Concepts",
+    "category": "Biology / Cell biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Cell biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "cell-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "malfunctioning-eukaryotic-cell-animal-cell-with-cancer",
+    "title": "Malfunctioning eukaryotic cell - animal cell with cancer",
+    "type": "Concepts",
+    "category": "Biology / Cell biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Cell biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "cell-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "developmental-biology",
+    "title": "Developmental biology",
+    "type": "Concepts",
+    "category": "Biology / Developmental biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Developmental biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "animal-embryonic-development",
+    "title": "Animal embryonic development",
+    "type": "Concepts",
+    "category": "Biology / Developmental biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Developmental biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "developmental-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "ecology",
+    "title": "Ecology",
+    "type": "Concepts",
+    "category": "Biology / Ecology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Ecology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "biotic",
+    "title": "Biotic",
+    "type": "Concepts",
+    "category": "Biology / Ecology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Ecology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "ecology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "abiotic",
+    "title": "Abiotic",
+    "type": "Concepts",
+    "category": "Biology / Ecology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Ecology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "ecology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "association",
+    "title": "Association",
+    "type": "Concepts",
+    "category": "Biology / Ecology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Original or normalized terminology retained; intended meaning needs confirmation.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Ecology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "ecology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "ecological-community",
+    "title": "Ecological community",
+    "type": "Concepts",
+    "category": "Biology / Ecology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Ecology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "ecology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "biocoenosis",
+    "title": "Biocoenosis",
+    "type": "Concepts",
+    "category": "Biology / Ecology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Ecology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "ecology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "phytosociology",
+    "title": "Phytosociology",
+    "type": "Concepts",
+    "category": "Biology / Ecology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Ecology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "ecology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "ecological-genetics",
+    "title": "Ecological genetics",
+    "type": "Concepts",
+    "category": "Biology / Ecology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Ecology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "ecology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "evolutionary-biology",
+    "title": "Evolutionary biology",
+    "type": "Concepts",
+    "category": "Biology / Evolutionary biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Evolutionary biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "ancestry",
+    "title": "Ancestry",
+    "type": "Concepts",
+    "category": "Biology / Evolutionary biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Evolutionary biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "evolutionary-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "genealogy",
+    "title": "Genealogy",
+    "type": "Concepts",
+    "category": "Biology / Evolutionary biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Evolutionary biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "evolutionary-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "consanguinity",
+    "title": "Consanguinity",
+    "type": "Concepts",
+    "category": "Biology / Evolutionary biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Evolutionary biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "evolutionary-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "genetic-variation",
+    "title": "Genetic variation",
+    "type": "Concepts",
+    "category": "Biology / Evolutionary biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Evolutionary biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "evolutionary-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "natural-selection",
+    "title": "Natural selection",
+    "type": "Concepts",
+    "category": "Biology / Evolutionary biology",
+    "summary": "Differential survival and reproduction associated with heritable variation.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Evolutionary biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "evolutionary-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "teleonomy",
+    "title": "Teleonomy",
+    "type": "Concepts",
+    "category": "Biology / Evolutionary biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Evolutionary biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "evolutionary-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "fitness",
+    "title": "Fitness",
+    "type": "Concepts",
+    "category": "Biology / Evolutionary biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Evolutionary biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "evolutionary-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "genetics",
+    "title": "Genetics",
+    "type": "Concepts",
+    "category": "Biology / Genetics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Genetics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "single-nucleotide-polymorphism",
+    "title": "Single-nucleotide polymorphism",
+    "type": "Concepts",
+    "category": "Biology / Genetics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Genetics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "genetics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "phenotypic-trait",
+    "title": "Phenotypic trait",
+    "type": "Concepts",
+    "category": "Biology / Genetics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Genetics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "genetics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "genome",
+    "title": "Genome",
+    "type": "Concepts",
+    "category": "Biology / Genetics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Genetics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "genetics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "nucleotide",
+    "title": "Nucleotide",
+    "type": "Concepts",
+    "category": "Biology / Genetics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Genetics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "genetics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "gene",
+    "title": "Gene",
+    "type": "Concepts",
+    "category": "Biology / Genetics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Genetics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "genetics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "founder-effect",
+    "title": "Founder effect",
+    "type": "Concepts",
+    "category": "Biology / Genetics",
+    "summary": "A change in genetic variation when a population is established by a small number of individuals.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Genetics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "genetics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "lipidology",
+    "title": "Lipidology",
+    "type": "Concepts",
+    "category": "Biology / Lipidology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Lipidology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "lipid-bilayer",
+    "title": "Lipid bilayer",
+    "type": "Concepts",
+    "category": "Biology / Lipidology",
+    "summary": "A double layer of amphipathic lipids forming the basis of cellular membranes.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Lipidology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "lipidology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "microbiology",
+    "title": "Microbiology",
+    "type": "Concepts",
+    "category": "Biology / Microbiology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Microbiology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "microfossils",
+    "title": "Microfossils",
+    "type": "Concepts",
+    "category": "Biology / Microbiology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Microbiology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "microbiology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "proteins",
+    "title": "Proteins",
+    "type": "Concepts",
+    "category": "Biology / Microbiology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Microbiology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "microbiology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "peptidoglycan",
+    "title": "Peptidoglycan",
+    "type": "Concepts",
+    "category": "Biology / Microbiology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Microbiology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "microbiology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "molecular-biology",
+    "title": "Molecular biology",
+    "type": "Concepts",
+    "category": "Biology / Molecular biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Molecular biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "rna-world",
+    "title": "RNA world",
+    "type": "Concepts",
+    "category": "Biology / Molecular biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Molecular biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "molecular-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "tubulin",
+    "title": "Tubulin",
+    "type": "Concepts",
+    "category": "Biology / Molecular biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Molecular biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "molecular-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "plasmid",
+    "title": "Plasmid",
+    "type": "Concepts",
+    "category": "Biology / Molecular biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Molecular biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "molecular-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "cancer-biology",
+    "title": "Cancer biology",
+    "type": "Concepts",
+    "category": "Biology / Cancer biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Cancer biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "prostate-specific-antigen",
+    "title": "Prostate-specific antigen",
+    "type": "Concepts",
+    "category": "Biology / Cancer biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Cancer biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "cancer-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "neurology",
+    "title": "Neurology",
+    "type": "Concepts",
+    "category": "Biology / Neurology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Neurology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "amaurosis-fugax",
+    "title": "Amaurosis fugax",
+    "type": "Concepts",
+    "category": "Biology / Neurology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Neurology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "neurology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "nervous-tissue",
+    "title": "Nervous tissue",
+    "type": "Concepts",
+    "category": "Biology / Neurology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Neurology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "neurology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "paleontology",
+    "title": "Paleontology",
+    "type": "Concepts",
+    "category": "Biology / Paleontology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Paleontology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "lazarus-taxon",
+    "title": "Lazarus taxon",
+    "type": "Concepts",
+    "category": "Biology / Paleontology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Paleontology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "paleontology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "phylogenetics",
+    "title": "Phylogenetics",
+    "type": "Concepts",
+    "category": "Biology / Phylogenetics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Phylogenetics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "homoplasy",
+    "title": "Homoplasy",
+    "type": "Concepts",
+    "category": "Biology / Phylogenetics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Phylogenetics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "phylogenetics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "physiology",
+    "title": "Physiology",
+    "type": "Concepts",
+    "category": "Biology / Physiology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Physiology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "hemoglobin",
+    "title": "Hemoglobin",
+    "type": "Concepts",
+    "category": "Biology / Physiology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Physiology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physiology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "stimulus",
+    "title": "Stimulus",
+    "type": "Concepts",
+    "category": "Biology / Physiology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Physiology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physiology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "exteroceptors",
+    "title": "Exteroceptors",
+    "type": "Concepts",
+    "category": "Biology / Physiology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Physiology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physiology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "chemoreceptor",
+    "title": "Chemoreceptor",
+    "type": "Concepts",
+    "category": "Biology / Physiology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Physiology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physiology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "sensory-neurons",
+    "title": "Sensory neurons",
+    "type": "Concepts",
+    "category": "Biology / Physiology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Physiology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physiology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "transduction",
+    "title": "Transduction",
+    "type": "Concepts",
+    "category": "Biology / Physiology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Physiology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physiology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "rod-cell",
+    "title": "Rod cell",
+    "type": "Concepts",
+    "category": "Biology / Physiology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Physiology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physiology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "synergy",
+    "title": "Synergy",
+    "type": "Concepts",
+    "category": "Biology / Physiology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Physiology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physiology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "brain",
+    "title": "Brain",
+    "type": "Concepts",
+    "category": "Biology / Physiology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Physiology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physiology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "temporal-lobe",
+    "title": "Temporal lobe",
+    "type": "Concepts",
+    "category": "Biology / Physiology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Physiology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physiology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "cerebral-cortex",
+    "title": "Cerebral cortex",
+    "type": "Concepts",
+    "category": "Biology / Physiology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Physiology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physiology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "reproductive-biology",
+    "title": "Reproductive biology",
+    "type": "Concepts",
+    "category": "Biology / Reproductive biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Reproductive biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "biological-sex",
+    "title": "Biological sex",
+    "type": "Concepts",
+    "category": "Biology / Reproductive biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Reproductive biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "reproductive-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "gamete",
+    "title": "Gamete",
+    "type": "Concepts",
+    "category": "Biology / Reproductive biology",
+    "summary": "A reproductive cell that can fuse with another gamete during fertilization.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Reproductive biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "reproductive-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "gestation",
+    "title": "Gestation",
+    "type": "Concepts",
+    "category": "Biology / Reproductive biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Reproductive biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "reproductive-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "prenatal-development",
+    "title": "Prenatal development",
+    "type": "Concepts",
+    "category": "Biology / Reproductive biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Reproductive biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "reproductive-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "sexual-reproduction",
+    "title": "Sexual reproduction",
+    "type": "Concepts",
+    "category": "Biology / Reproductive biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Reproductive biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "reproductive-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "anisogamy",
+    "title": "Anisogamy",
+    "type": "Concepts",
+    "category": "Biology / Reproductive biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Reproductive biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "reproductive-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "isogamy",
+    "title": "Isogamy",
+    "type": "Concepts",
+    "category": "Biology / Reproductive biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Reproductive biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "reproductive-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "taxonomy",
+    "title": "Taxonomy",
+    "type": "Concepts",
+    "category": "Biology / Taxonomy",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Taxonomy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "biological-taxonomy",
+    "title": "Biological taxonomy",
+    "type": "Concepts",
+    "category": "Biology / Taxonomy",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Taxonomy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "taxonomy"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "linnaean-taxonomy",
+    "title": "Linnaean taxonomy",
+    "type": "Concepts",
+    "category": "Biology / Taxonomy",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Taxonomy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "taxonomy"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "binomial-nomenclature",
+    "title": "Binomial nomenclature",
+    "type": "Concepts",
+    "category": "Biology / Taxonomy",
+    "summary": "The system of naming species using a genus name and specific epithet.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Taxonomy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "taxonomy"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "domain",
+    "title": "Domain",
+    "type": "Concepts",
+    "category": "Biology / Taxonomy",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Taxonomy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "taxonomy"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "three-domain-system",
+    "title": "Three-domain system",
+    "type": "Concepts",
+    "category": "Biology / Taxonomy",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Taxonomy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "taxonomy"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "archaea",
+    "title": "Archaea",
+    "type": "Concepts",
+    "category": "Biology / Taxonomy",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Taxonomy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "taxonomy"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "anaerobic-archaea",
+    "title": "Anaerobic archaea",
+    "type": "Concepts",
+    "category": "Biology / Taxonomy",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Taxonomy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "taxonomy"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "methanogens",
+    "title": "Methanogens",
+    "type": "Concepts",
+    "category": "Biology / Taxonomy",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Taxonomy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "taxonomy"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "kingdom",
+    "title": "Kingdom",
+    "type": "Concepts",
+    "category": "Biology / Taxonomy",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Taxonomy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "taxonomy"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "phylum",
+    "title": "Phylum",
+    "type": "Concepts",
+    "category": "Biology / Taxonomy",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Taxonomy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "taxonomy"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "taxonomic-class",
+    "title": "Class",
+    "type": "Concepts",
+    "category": "Biology / Taxonomy",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Taxonomy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "taxonomy"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "chondrichthyes",
+    "title": "Chondrichthyes",
+    "type": "Concepts",
+    "category": "Biology / Taxonomy",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Taxonomy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "taxonomy"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "elasmobranchii",
+    "title": "Elasmobranchii",
+    "type": "Concepts",
+    "category": "Biology / Taxonomy",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Taxonomy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "taxonomy"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "holocephali",
+    "title": "Holocephali",
+    "type": "Concepts",
+    "category": "Biology / Taxonomy",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Taxonomy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "taxonomy"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "family",
+    "title": "Family",
+    "type": "Concepts",
+    "category": "Biology / Taxonomy",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Taxonomy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "taxonomy"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "tribe",
+    "title": "Tribe",
+    "type": "Concepts",
+    "category": "Biology / Taxonomy",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Taxonomy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "taxonomy"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "polyphyly",
+    "title": "Polyphyly",
+    "type": "Concepts",
+    "category": "Biology / Taxonomy",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Taxonomy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "taxonomy"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "circumscription",
+    "title": "Circumscription",
+    "type": "Concepts",
+    "category": "Biology / Taxonomy",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Taxonomy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "taxonomy"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "taxon",
+    "title": "Taxon",
+    "type": "Concepts",
+    "category": "Biology / Taxonomy",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Taxonomy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "taxonomy"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "genus",
+    "title": "Genus",
+    "type": "Concepts",
+    "category": "Biology / Taxonomy",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Taxonomy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "taxonomy"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "species",
+    "title": "Species",
+    "type": "Concepts",
+    "category": "Biology / Taxonomy",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Taxonomy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "taxonomy"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "clade",
+    "title": "Clade",
+    "type": "Concepts",
+    "category": "Biology / Taxonomy",
+    "summary": "A common ancestor and all its descendants.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Taxonomy"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "taxonomy"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "tissue-biology",
+    "title": "Tissue biology",
+    "type": "Concepts",
+    "category": "Biology / Tissue biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Tissue biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "extracellular-matrix",
+    "title": "Extracellular matrix",
+    "type": "Concepts",
+    "category": "Biology / Tissue biology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Biology",
+      "Tissue biology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "tissue-biology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "chemistry",
+    "title": "Chemistry",
+    "type": "Concepts",
+    "category": "Chemistry",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Chemistry"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "natural-science"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "analytical-chemistry",
+    "title": "Analytical chemistry",
+    "type": "Concepts",
+    "category": "Chemistry",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Chemistry"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "chemistry"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "structural-chemistry",
+    "title": "Structural chemistry",
+    "type": "Concepts",
+    "category": "Chemistry",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Chemistry"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "chemistry"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "materials-science",
+    "title": "Materials science",
+    "type": "Concepts",
+    "category": "Chemistry",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Chemistry"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "chemistry"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "chemical-impurity",
+    "title": "Chemical impurity",
+    "type": "Concepts",
+    "category": "Chemistry",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Chemistry"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "chemistry"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "amorphous-solid",
+    "title": "Amorphous solid",
+    "type": "Concepts",
+    "category": "Chemistry",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Chemistry"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "chemistry"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "biochemistry",
+    "title": "Biochemistry",
+    "type": "Concepts",
+    "category": "Chemistry",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Chemistry"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "chemistry"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "atomic-chemistry",
+    "title": "Atomic chemistry",
+    "type": "Concepts",
+    "category": "Chemistry",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Original or normalized terminology retained; intended meaning needs confirmation.",
+    "tags": [
+      "Natural Science",
+      "Chemistry"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "chemistry"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "solvation",
+    "title": "Solvation",
+    "type": "Concepts",
+    "category": "Chemistry",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Chemistry"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "chemistry"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "crystallography",
+    "title": "Crystallography",
+    "type": "Concepts",
+    "category": "Chemistry / Crystallography",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Chemistry",
+      "Crystallography"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "chemistry"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "cubic-crystal-system",
+    "title": "Cubic crystal system",
+    "type": "Concepts",
+    "category": "Chemistry / Crystallography",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Chemistry",
+      "Crystallography"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "crystallography"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "crystal-system",
+    "title": "Crystal system",
+    "type": "Concepts",
+    "category": "Chemistry / Crystallography",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Chemistry",
+      "Crystallography"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "crystallography"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "crystallographic-point-group",
+    "title": "Crystallographic point group",
+    "type": "Concepts",
+    "category": "Chemistry / Crystallography",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Chemistry",
+      "Crystallography"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "crystallography"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "organic-chemistry",
+    "title": "Organic chemistry",
+    "type": "Concepts",
+    "category": "Chemistry / Organic chemistry",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Chemistry",
+      "Organic chemistry"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "chemistry"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "functional-group",
+    "title": "Functional group",
+    "type": "Concepts",
+    "category": "Chemistry / Organic chemistry",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Chemistry",
+      "Organic chemistry"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "organic-chemistry"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "substituent",
+    "title": "Substituent",
+    "type": "Concepts",
+    "category": "Chemistry / Organic chemistry",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Chemistry",
+      "Organic chemistry"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "organic-chemistry"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "moiety",
+    "title": "Moiety",
+    "type": "Concepts",
+    "category": "Chemistry / Organic chemistry",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Chemistry",
+      "Organic chemistry"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "organic-chemistry"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "hydrocarbon",
+    "title": "Hydrocarbon",
+    "type": "Concepts",
+    "category": "Chemistry / Organic chemistry",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Chemistry",
+      "Organic chemistry"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "organic-chemistry"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "inorganic-chemistry",
+    "title": "Inorganic chemistry",
+    "type": "Concepts",
+    "category": "Chemistry / Inorganic chemistry",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Chemistry",
+      "Inorganic chemistry"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "chemistry"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "biomineralization",
+    "title": "Biomineralization",
+    "type": "Concepts",
+    "category": "Chemistry / Inorganic chemistry",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Chemistry",
+      "Inorganic chemistry"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "inorganic-chemistry"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "silicate",
+    "title": "Silicate",
+    "type": "Concepts",
+    "category": "Chemistry / Inorganic chemistry",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Chemistry",
+      "Inorganic chemistry"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "inorganic-chemistry"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "physical-chemistry",
+    "title": "Physical chemistry",
+    "type": "Concepts",
+    "category": "Chemistry / Physical chemistry",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Chemistry",
+      "Physical chemistry"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "chemistry"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "supercritical-fluid",
+    "title": "Supercritical fluid",
+    "type": "Concepts",
+    "category": "Chemistry / Physical chemistry",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Chemistry",
+      "Physical chemistry"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physical-chemistry"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "quantum-chemistry",
+    "title": "Quantum chemistry",
+    "type": "Concepts",
+    "category": "Chemistry / Quantum chemistry",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Chemistry",
+      "Quantum chemistry"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "chemistry"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "photoelectric-effect",
+    "title": "Photoelectric effect",
+    "type": "Concepts",
+    "category": "Chemistry / Quantum chemistry",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Chemistry",
+      "Quantum chemistry"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "quantum-chemistry"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "earth-science",
+    "title": "Earth Science",
+    "type": "Concepts",
+    "category": "Earth Science",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Earth Science"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "natural-science"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "oceanography",
+    "title": "Oceanography",
+    "type": "Concepts",
+    "category": "Earth Science",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Earth Science"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "earth-science"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "atmosphere",
+    "title": "Atmosphere",
+    "type": "Concepts",
+    "category": "Earth Science",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Earth Science"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "earth-science"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "carbon-cycle",
+    "title": "Carbon cycle",
+    "type": "Concepts",
+    "category": "Earth Science",
+    "summary": "The movement of carbon among organisms, atmosphere, oceans and geological reservoirs.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Earth Science"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "earth-science"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "geology",
+    "title": "Geology",
+    "type": "Concepts",
+    "category": "Earth Science / Geology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Earth Science",
+      "Geology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "earth-science"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "bedrock",
+    "title": "Bedrock",
+    "type": "Concepts",
+    "category": "Earth Science / Geology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Earth Science",
+      "Geology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "geology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "weathering",
+    "title": "Weathering",
+    "type": "Concepts",
+    "category": "Earth Science / Geology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Earth Science",
+      "Geology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "geology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "soil-science",
+    "title": "Soil science",
+    "type": "Concepts",
+    "category": "Earth Science / Soil science",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Earth Science",
+      "Soil science"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "earth-science"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "pore-space-in-soil",
+    "title": "Pore space in soil",
+    "type": "Concepts",
+    "category": "Earth Science / Soil science",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Earth Science",
+      "Soil science"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "soil-science"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "physics",
+    "title": "Physics",
+    "type": "Concepts",
+    "category": "Physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "natural-science"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "acoustics",
+    "title": "Acoustics",
+    "type": "Concepts",
+    "category": "Physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "gravity",
+    "title": "Gravity",
+    "type": "Concepts",
+    "category": "Physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "self-gravitation",
+    "title": "Self-gravitation",
+    "type": "Concepts",
+    "category": "Physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "physics-analysis",
+    "title": "Analysis",
+    "type": "Concepts",
+    "category": "Physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Original or normalized terminology retained; intended meaning needs confirmation.",
+    "tags": [
+      "Natural Science",
+      "Physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "dimensional-analysis",
+    "title": "Dimensional analysis",
+    "type": "Concepts",
+    "category": "Physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "theoretical-physics",
+    "title": "Theoretical physics",
+    "type": "Concepts",
+    "category": "Physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "quantum-field-theory",
+    "title": "Quantum field theory",
+    "type": "Concepts",
+    "category": "Physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "astrophysics",
+    "title": "Astrophysics",
+    "type": "Concepts",
+    "category": "Physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "biophysics",
+    "title": "Biophysics",
+    "type": "Concepts",
+    "category": "Physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "field-theory",
+    "title": "Field theory",
+    "type": "Concepts",
+    "category": "Physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "unified-field-theory",
+    "title": "Unified field theory",
+    "type": "Concepts",
+    "category": "Physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "field",
+    "title": "Field",
+    "type": "Concepts",
+    "category": "Physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "kinematics",
+    "title": "Kinematics",
+    "type": "Concepts",
+    "category": "Physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "kinetics",
+    "title": "Kinetics",
+    "type": "Concepts",
+    "category": "Physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "statics",
+    "title": "Statics",
+    "type": "Concepts",
+    "category": "Physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "optics",
+    "title": "Optics",
+    "type": "Concepts",
+    "category": "Physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "modern-physics",
+    "title": "Modern physics",
+    "type": "Concepts",
+    "category": "Physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "computer",
+    "title": "Computer",
+    "type": "Concepts",
+    "category": "Physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Original or normalized terminology retained; intended meaning needs confirmation.",
+    "tags": [
+      "Natural Science",
+      "Physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "atomic-physics",
+    "title": "Atomic physics",
+    "type": "Concepts",
+    "category": "Physics / Atomic physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Atomic physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "fermion",
+    "title": "Fermion",
+    "type": "Concepts",
+    "category": "Physics / Atomic physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Atomic physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "atomic-physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "quark",
+    "title": "Quark",
+    "type": "Concepts",
+    "category": "Physics / Atomic physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Atomic physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "atomic-physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "down-quark",
+    "title": "Down quark",
+    "type": "Concepts",
+    "category": "Physics / Atomic physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Atomic physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "atomic-physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "hadrons",
+    "title": "Hadrons",
+    "type": "Concepts",
+    "category": "Physics / Atomic physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Atomic physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "atomic-physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "classical-physics",
+    "title": "Classical physics",
+    "type": "Concepts",
+    "category": "Physics / Classical physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Classical physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "applied-physics",
+    "title": "Applied physics",
+    "type": "Concepts",
+    "category": "Physics / Classical physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Classical physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "classical-physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "continuum-mechanics",
+    "title": "Continuum mechanics",
+    "type": "Concepts",
+    "category": "Physics / Classical physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Classical physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "classical-physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "solid-mechanics",
+    "title": "Solid mechanics",
+    "type": "Concepts",
+    "category": "Physics / Classical physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Classical physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "classical-physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "liquid-mechanics",
+    "title": "Liquid mechanics",
+    "type": "Concepts",
+    "category": "Physics / Classical physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Classical physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "classical-physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "hydrostatic-equilibrium",
+    "title": "Hydrostatic equilibrium",
+    "type": "Concepts",
+    "category": "Physics / Classical physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Classical physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "classical-physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "gases",
+    "title": "Gases",
+    "type": "Concepts",
+    "category": "Physics / Classical physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Classical physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "classical-physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "deformation",
+    "title": "Deformation",
+    "type": "Concepts",
+    "category": "Physics / Classical physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Classical physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "classical-physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "strain",
+    "title": "Strain",
+    "type": "Concepts",
+    "category": "Physics / Classical physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Classical physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "classical-physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "elasticity",
+    "title": "Elasticity",
+    "type": "Concepts",
+    "category": "Physics / Classical physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Classical physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "classical-physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "stiffness",
+    "title": "Stiffness",
+    "type": "Concepts",
+    "category": "Physics / Classical physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Classical physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "classical-physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "dynamics",
+    "title": "Dynamics",
+    "type": "Concepts",
+    "category": "Physics / Classical physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Classical physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "classical-physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "statistical-mechanics",
+    "title": "Statistical mechanics",
+    "type": "Concepts",
+    "category": "Physics / Statistical mechanics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Statistical mechanics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "brownian-motion",
+    "title": "Brownian motion",
+    "type": "Concepts",
+    "category": "Physics / Statistical mechanics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Statistical mechanics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "statistical-mechanics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "boltzmann-machine",
+    "title": "Boltzmann machine",
+    "type": "Concepts",
+    "category": "Physics / Statistical mechanics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Statistical mechanics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "statistical-mechanics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "fermi-dirac-statistics",
+    "title": "Fermi–Dirac statistics",
+    "type": "Concepts",
+    "category": "Physics / Statistical mechanics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Statistical mechanics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "statistical-mechanics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "electromagnetism",
+    "title": "Electromagnetism",
+    "type": "Concepts",
+    "category": "Physics / Electromagnetism",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Electromagnetism"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "electromagnetic-field",
+    "title": "Electromagnetic field",
+    "type": "Concepts",
+    "category": "Physics / Electromagnetism",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Electromagnetism"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "electromagnetism"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "radio-waves",
+    "title": "Radio waves",
+    "type": "Concepts",
+    "category": "Physics / Electromagnetism",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Electromagnetism"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "electromagnetism"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "electromagnetic-radiation",
+    "title": "Electromagnetic radiation",
+    "type": "Concepts",
+    "category": "Physics / Electromagnetism",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Electromagnetism"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "electromagnetism"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "transmission-medium",
+    "title": "Transmission medium",
+    "type": "Concepts",
+    "category": "Physics / Electromagnetism",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Electromagnetism"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "electromagnetism"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "condensed-matter-physics",
+    "title": "Condensed matter physics",
+    "type": "Concepts",
+    "category": "Physics / Condensed matter physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Condensed matter physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "bose-einstein-condensate",
+    "title": "Bose–Einstein condensate",
+    "type": "Concepts",
+    "category": "Physics / Condensed matter physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Condensed matter physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "condensed-matter-physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "order-and-disorder",
+    "title": "Order and disorder",
+    "type": "Concepts",
+    "category": "Physics / Condensed matter physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Condensed matter physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "condensed-matter-physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "geophysics",
+    "title": "Geophysics",
+    "type": "Concepts",
+    "category": "Physics / Geophysics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Geophysics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "plate-tectonics",
+    "title": "Plate tectonics",
+    "type": "Concepts",
+    "category": "Physics / Geophysics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Geophysics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "geophysics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "seismic-wave",
+    "title": "Seismic wave",
+    "type": "Concepts",
+    "category": "Physics / Geophysics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Geophysics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "geophysics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "seismology",
+    "title": "Seismology",
+    "type": "Concepts",
+    "category": "Physics / Geophysics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Geophysics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "geophysics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "classical-mechanics",
+    "title": "Classical mechanics",
+    "type": "Concepts",
+    "category": "Physics / Classical mechanics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Classical mechanics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "stretch-rule",
+    "title": "Stretch rule",
+    "type": "Concepts",
+    "category": "Physics / Classical mechanics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Original or normalized terminology retained; intended meaning needs confirmation.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Classical mechanics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "classical-mechanics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "oscillation",
+    "title": "Oscillation",
+    "type": "Concepts",
+    "category": "Physics / Classical mechanics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Classical mechanics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "classical-mechanics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "displacement",
+    "title": "Displacement",
+    "type": "Concepts",
+    "category": "Physics / Classical mechanics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Classical mechanics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "classical-mechanics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "vibration",
+    "title": "Vibration",
+    "type": "Concepts",
+    "category": "Physics / Classical mechanics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Classical mechanics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "classical-mechanics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "mechanical-wave",
+    "title": "Mechanical wave",
+    "type": "Concepts",
+    "category": "Physics / Classical mechanics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Classical mechanics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "classical-mechanics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "wave-equation",
+    "title": "Wave equation",
+    "type": "Concepts",
+    "category": "Physics / Classical mechanics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Classical mechanics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "classical-mechanics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "routhian-mechanics",
+    "title": "Routhian mechanics",
+    "type": "Concepts",
+    "category": "Physics / Classical mechanics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Classical mechanics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "classical-mechanics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "newtons-laws-of-motion",
+    "title": "Newton's laws of motion",
+    "type": "Concepts",
+    "category": "Physics / Classical mechanics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Classical mechanics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "classical-mechanics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "momentum",
+    "title": "Momentum",
+    "type": "Concepts",
+    "category": "Physics / Classical mechanics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Classical mechanics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "classical-mechanics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "bose-einstein-correlations",
+    "title": "Bose–Einstein correlations",
+    "type": "Concepts",
+    "category": "Physics / Classical mechanics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Classical mechanics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "classical-mechanics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "nuclear-physics",
+    "title": "Nuclear physics",
+    "type": "Concepts",
+    "category": "Physics / Nuclear physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Nuclear physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "weak-interaction",
+    "title": "Weak interaction",
+    "type": "Concepts",
+    "category": "Physics / Nuclear physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Nuclear physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "nuclear-physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "strong-interaction",
+    "title": "Strong interaction",
+    "type": "Concepts",
+    "category": "Physics / Nuclear physics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Nuclear physics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "nuclear-physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "thermodynamics",
+    "title": "Thermodynamics",
+    "type": "Concepts",
+    "category": "Physics / Thermodynamics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Thermodynamics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "intensive-and-extensive-properties",
+    "title": "Intensive and extensive properties",
+    "type": "Concepts",
+    "category": "Physics / Thermodynamics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Thermodynamics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "thermodynamics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "gibbs-free-energy",
+    "title": "Gibbs free energy",
+    "type": "Concepts",
+    "category": "Physics / Thermodynamics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Thermodynamics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "thermodynamics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "thermodynamic-potential",
+    "title": "Thermodynamic potential",
+    "type": "Concepts",
+    "category": "Physics / Thermodynamics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Thermodynamics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "thermodynamics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "thermodynamic-system",
+    "title": "Thermodynamic system",
+    "type": "Concepts",
+    "category": "Physics / Thermodynamics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Thermodynamics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "thermodynamics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "physical-cosmology",
+    "title": "Physical cosmology",
+    "type": "Concepts",
+    "category": "Physics / Physical cosmology",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Physical cosmology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "cosmological-constant",
+    "title": "Cosmological constant",
+    "type": "Concepts",
+    "category": "Physics / Physical cosmology",
+    "summary": "A constant term in Einstein's field equations associated with the energy density of empty space.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Physical cosmology"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physical-cosmology"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "quantum-mechanics",
+    "title": "Quantum mechanics",
+    "type": "Concepts",
+    "category": "Physics / Quantum mechanics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Quantum mechanics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "physics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "planck-relation",
+    "title": "Planck relation",
+    "type": "Concepts",
+    "category": "Physics / Quantum mechanics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Quantum mechanics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "quantum-mechanics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "ensemble-interpretation",
+    "title": "Ensemble interpretation",
+    "type": "Concepts",
+    "category": "Physics / Quantum mechanics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Quantum mechanics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "quantum-mechanics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "bound-state",
+    "title": "Bound state",
+    "type": "Concepts",
+    "category": "Physics / Quantum mechanics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Quantum mechanics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "quantum-mechanics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "matter-wave",
+    "title": "Matter wave",
+    "type": "Concepts",
+    "category": "Physics / Quantum mechanics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Quantum mechanics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "quantum-mechanics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "quantization",
+    "title": "Quantization",
+    "type": "Concepts",
+    "category": "Physics / Quantum mechanics",
+    "summary": "The construction of a quantum description of a physical system.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Quantum mechanics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "quantum-mechanics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "second-quantization",
+    "title": "Second quantization",
+    "type": "Concepts",
+    "category": "Physics / Quantum mechanics",
+    "summary": "Imported study topic; definition and references pending.",
+    "body": "",
+    "notes": "Imported from personal master knowledge map.",
+    "tags": [
+      "Natural Science",
+      "Physics",
+      "Quantum mechanics"
+    ],
+    "year": null,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [
+      "quantum-mechanics"
+    ],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
   }
 ]
