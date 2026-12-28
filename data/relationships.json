@@ -1216,5 +1216,47 @@
     "type": "Influence",
     "note": "CRISPR-Cas9 genome editing co-developed by Doudna has been used in Jaenisch's research on genetic modification.",
     "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "antonie-van-leeuwenhoek",
+    "to": "robert-hooke",
+    "type": "Association",
+    "note": "Hooke confirmed Leeuwenhoek's observations of microorganisms for the Royal Society.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "antonie-van-leeuwenhoek",
+    "to": "robert-boyle",
+    "type": "Correspondence",
+    "note": "Leeuwenhoek addressed scientific letters to Boyle, including observations of microorganisms.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "stephen-gray",
+    "to": "benjamin-franklin",
+    "type": "Influence",
+    "note": "Gray's discoveries of conduction preceded and informed the experimental tradition of Franklin's electrical research.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "joseph-priestley",
+    "to": "jan-ingenhousz",
+    "type": "Influence",
+    "note": "Ingenhousz extended Priestley's experiments on plants restoring air by identifying the role of light.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "benjamin-franklin",
+    "to": "jan-ingenhousz",
+    "type": "Correspondence",
+    "note": "They exchanged letters on scientific and medical matters.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "jan-ingenhousz",
+    "to": "antoine-lavoisier",
+    "type": "Correspondence",
+    "note": "Ingenhousz corresponded with Lavoisier about scientific matters.",
+    "verification": "Historical starter; individual references pending"
   }
 ]
