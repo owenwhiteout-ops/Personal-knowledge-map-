@@ -198,6 +198,24 @@
     "updated": "2026-12-27T00:00:00Z"
   },
   {
+    "id": "alexander-the-great",
+    "title": "Alexander the Great",
+    "year": -356,
+    "category": "History",
+    "summary": "Macedonian king whose conquests spread Hellenistic culture across a vast empire.",
+    "type": "People",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "History"
+    ],
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
     "id": "archimedes",
     "title": "Archimedes",
     "type": "People",
@@ -227,6 +245,42 @@
       "Geography"
     ],
     "year": -276,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "julius-caesar",
+    "title": "Julius Caesar",
+    "year": -100,
+    "category": "Politics",
+    "summary": "Roman general and statesman whose rise and dictatorship transformed the Roman Republic.",
+    "type": "People",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Politics"
+    ],
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "seneca",
+    "title": "Seneca the Younger",
+    "year": -4,
+    "category": "Philosophy",
+    "summary": "Roman Stoic philosopher who explored virtue, mortality and emotional discipline.",
+    "type": "People",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Philosophy"
+    ],
     "status": "Unexplored",
     "sources": [],
     "links": [],
@@ -623,6 +677,24 @@
       "Medicine"
     ],
     "year": 1578,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "miyamoto-musashi",
+    "title": "Miyamoto Musashi",
+    "year": 1584,
+    "category": "Philosophy",
+    "summary": "Japanese swordsman and author of The Book of Five Rings, a classic of strategy; birth year is approximate.",
+    "type": "People",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Philosophy"
+    ],
     "status": "Unexplored",
     "sources": [],
     "links": [],
@@ -1044,6 +1116,24 @@
     "updated": "2026-12-27T00:00:00Z"
   },
   {
+    "id": "george-washington",
+    "title": "George Washington",
+    "year": 1732,
+    "category": "Politics",
+    "summary": "Commanded the Continental Army and became the first US president.",
+    "type": "People",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Politics"
+    ],
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
     "id": "joseph-priestley",
     "title": "Joseph Priestley",
     "type": "People",
@@ -1073,6 +1163,24 @@
       "Chemistry"
     ],
     "year": 1743,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "thomas-jefferson",
+    "title": "Thomas Jefferson",
+    "year": 1743,
+    "category": "Political philosophy",
+    "summary": "Principal author of the US Declaration of Independence and third president; his ideals of liberty contrasted with his slaveholding.",
+    "type": "People",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Political philosophy"
+    ],
     "status": "Unexplored",
     "sources": [],
     "links": [],
@@ -1368,6 +1476,24 @@
     "updated": "2026-12-27T00:00:00Z"
   },
   {
+    "id": "abraham-lincoln",
+    "title": "Abraham Lincoln",
+    "year": 1809,
+    "category": "Politics",
+    "summary": "Led the United States through the Civil War and advanced the abolition of slavery.",
+    "type": "People",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Politics"
+    ],
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
     "id": "theodor-schwann",
     "title": "Theodor Schwann",
     "type": "People",
@@ -1577,6 +1703,24 @@
       "Physics"
     ],
     "year": 1824,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "leo-tolstoy",
+    "title": "Leo Tolstoy",
+    "year": 1828,
+    "category": "Literature",
+    "summary": "Russian novelist and moral thinker whose writings explored human existence, faith and nonviolence.",
+    "type": "People",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Literature"
+    ],
     "status": "Unexplored",
     "sources": [],
     "links": [],
@@ -1919,6 +2063,24 @@
       "Physics"
     ],
     "year": 1879,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "leon-trotsky",
+    "title": "Leon Trotsky",
+    "year": 1879,
+    "category": "Political philosophy",
+    "summary": "Bolshevik revolutionary, Red Army organizer and theorist of permanent revolution.",
+    "type": "People",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Political philosophy"
+    ],
     "status": "Unexplored",
     "sources": [],
     "links": [],
@@ -2862,6 +3024,24 @@
     "updated": "2026-12-27T00:00:00Z"
   },
   {
+    "id": "barack-obama",
+    "title": "Barack Obama",
+    "year": 1961,
+    "category": "Politics",
+    "summary": "44th US president and first African American to hold the office.",
+    "type": "People",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Politics"
+    ],
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
     "id": "jordan-b-peterson",
     "title": "Jordan B. Peterson",
     "type": "People",
@@ -2891,6 +3071,24 @@
       "Genetics"
     ],
     "year": 1964,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "mark-carney",
+    "title": "Mark Carney",
+    "year": 1965,
+    "category": "Economics",
+    "summary": "Canadian economist and political leader who served as governor of the Bank of Canada and Bank of England and became prime minister in 2025.",
+    "type": "People",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Economics"
+    ],
     "status": "Unexplored",
     "sources": [],
     "links": [],
