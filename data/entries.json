@@ -9010,7 +9010,7 @@
     "title": "Foundations",
     "type": "Concepts",
     "category": "Logic / Foundations",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of the assumptions, concepts and methods underlying a discipline.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -9025,7 +9025,7 @@
       "logic"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.441Z"
   },
   {
     "id": "formal-logic",
@@ -9366,7 +9366,7 @@
     "title": "Theories of deduction",
     "type": "Concepts",
     "category": "Logic / Foundations",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Accounts of how conclusions follow necessarily from premises, including formal proof systems and semantic consequence.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -9381,7 +9381,7 @@
       "foundations"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.444Z"
   },
   {
     "id": "anti-psychologism",
@@ -9454,7 +9454,7 @@
     "title": "Aristotelianism",
     "type": "Concepts",
     "category": "Logic / Foundations",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Philosophical tradition drawing on Aristotle's accounts of logic, nature, substance, knowledge and ethics.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -9469,14 +9469,14 @@
       "foundations"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.444Z"
   },
   {
     "id": "hylomorphism",
     "title": "Hylomorphism",
     "type": "Concepts",
     "category": "Logic / Foundations",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Aristotle's account of concrete substances as composites of matter and form.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -9491,14 +9491,14 @@
       "foundations"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.444Z"
   },
   {
     "id": "validity",
     "title": "Validity",
     "type": "Concepts",
     "category": "Logic / Foundations",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A deductive argument is valid when there is no interpretation in which all premises are true and its conclusion false.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -9513,14 +9513,14 @@
       "foundations"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.444Z"
   },
   {
     "id": "consistency",
     "title": "Consistency",
     "type": "Concepts",
     "category": "Logic / Foundations",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A property of a theory that does not entail a contradiction in classical logic.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -9535,14 +9535,14 @@
       "foundations"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.444Z"
   },
   {
     "id": "syllogism",
     "title": "Syllogism",
     "type": "Concepts",
     "category": "Logic / Foundations",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A deductive argument with two premises and a conclusion, traditionally involving categorical propositions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -9557,14 +9557,14 @@
       "foundations"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.444Z"
   },
   {
     "id": "statistics",
     "title": "Statistics",
     "type": "Concepts",
     "category": "Statistics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Science of collecting, analyzing and interpreting data under uncertainty.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -9578,14 +9578,14 @@
       "formal-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.444Z"
   },
   {
     "id": "descriptive-statistics",
     "title": "Descriptive statistics",
     "type": "Concepts",
     "category": "Statistics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Methods for summarizing observed data using measures, tables and graphical displays.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -9599,14 +9599,14 @@
       "statistics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.444Z"
   },
   {
     "id": "methodology",
     "title": "Methodology",
     "type": "Concepts",
     "category": "Statistics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The systematic study or justification of methods used in an investigation.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -9620,14 +9620,14 @@
       "statistics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.444Z"
   },
   {
     "id": "sampling",
     "title": "Sampling",
     "type": "Concepts",
     "category": "Statistics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Selecting observations from a population to obtain information about it.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -9641,14 +9641,14 @@
       "statistics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.444Z"
   },
   {
     "id": "experiments",
     "title": "Experiments",
     "type": "Concepts",
     "category": "Statistics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Investigations involving deliberate manipulation of conditions to evaluate their effects.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -9662,14 +9662,14 @@
       "statistics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.444Z"
   },
   {
     "id": "randomized-controlled-trial",
     "title": "Randomized controlled trial",
     "type": "Concepts",
     "category": "Statistics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An experiment assigning participants randomly to intervention and comparison groups to estimate effects.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -9683,14 +9683,14 @@
       "statistics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.444Z"
   },
   {
     "id": "inferential-statistics",
     "title": "Inferential statistics",
     "type": "Concepts",
     "category": "Statistics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Methods for drawing conclusions about populations or models from sample data.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -9704,14 +9704,14 @@
       "statistics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.444Z"
   },
   {
     "id": "bayesian-statistics",
     "title": "Bayesian statistics",
     "type": "Concepts",
     "category": "Statistics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Statistical inference using probability distributions to represent uncertainty and update beliefs through Bayes' theorem.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -9725,14 +9725,14 @@
       "statistics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.444Z"
   },
   {
     "id": "frequentist-statistics",
     "title": "Frequentist statistics",
     "type": "Concepts",
     "category": "Statistics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Statistical methods evaluating procedures through their behavior under hypothetical repeated sampling.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -9746,14 +9746,14 @@
       "statistics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.444Z"
   },
   {
     "id": "unit-of-observation",
     "title": "Unit of observation",
     "type": "Concepts",
     "category": "Statistics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The individual entity on which a measurement or observation is made.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -9767,14 +9767,14 @@
       "statistics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.444Z"
   },
   {
     "id": "mathematical-statistics",
     "title": "Mathematical statistics",
     "type": "Concepts",
     "category": "Statistics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of statistical methods and their properties using probability and mathematical reasoning.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -9788,14 +9788,14 @@
       "statistics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.444Z"
   },
   {
     "id": "regression-analysis",
     "title": "Regression analysis",
     "type": "Concepts",
     "category": "Statistics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Methods for modeling relationships between a response variable and explanatory variables.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -9809,14 +9809,14 @@
       "statistics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.445Z"
   },
   {
     "id": "machine-learning",
     "title": "Machine learning",
     "type": "Concepts",
     "category": "Statistics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Computational methods that learn patterns from data to improve predictions or decisions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -9833,14 +9833,14 @@
       "artificial-intelligence"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.445Z"
   },
   {
     "id": "experimental-design",
     "title": "Experimental design",
     "type": "Concepts",
     "category": "Statistics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Planning interventions, measurements, allocation and replication to support reliable inference.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -9854,14 +9854,14 @@
       "statistics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.445Z"
   },
   {
     "id": "cohort",
     "title": "Cohort",
     "type": "Concepts",
     "category": "Statistics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A group sharing a defined characteristic or exposure, often followed over time.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -9875,14 +9875,14 @@
       "statistics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.445Z"
   },
   {
     "id": "latent-variables",
     "title": "Latent variables",
     "type": "Concepts",
     "category": "Statistics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Unobserved variables inferred from observed measurements or model structure.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -9896,14 +9896,14 @@
       "statistics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.445Z"
   },
   {
     "id": "biostatistics",
     "title": "Biostatistics",
     "type": "Concepts",
     "category": "Statistics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Application of statistical methods to biological, medical and public health questions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -9917,14 +9917,14 @@
       "statistics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.445Z"
   },
   {
     "id": "rao-blackwell-theorem",
     "title": "Rao–Blackwell theorem",
     "type": "Concepts",
     "category": "Statistics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Under suitable conditions, conditioning an estimator on a sufficient statistic yields an estimator with no greater mean squared error.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -9938,14 +9938,14 @@
       "statistics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.445Z"
   },
   {
     "id": "estimation-theory",
     "title": "Estimation theory",
     "type": "Concepts",
     "category": "Statistics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of procedures for inferring unknown parameters from observations.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -9959,14 +9959,14 @@
       "statistics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.445Z"
   },
   {
     "id": "detection-theory",
     "title": "Detection theory",
     "type": "Concepts",
     "category": "Statistics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of decisions about whether a signal is present in noisy observations, including tradeoffs between hits and false alarms.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -9983,14 +9983,14 @@
       "psychology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.445Z"
   },
   {
     "id": "quantum-statistics",
     "title": "Quantum statistics",
     "type": "Concepts",
     "category": "Statistics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Statistical description of systems of quantum particles, accounting for indistinguishability and quantum states.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10004,14 +10004,14 @@
       "statistics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.445Z"
   },
   {
     "id": "bose-einstein-statistics",
     "title": "Bose–Einstein statistics",
     "type": "Concepts",
     "category": "Statistics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Statistics governing indistinguishable bosons, which can occupy the same quantum state.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10025,14 +10025,14 @@
       "statistics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.445Z"
   },
   {
     "id": "computer-science",
     "title": "Computer Science",
     "type": "Concepts",
     "category": "Computer Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of computation, algorithms, information processing and computational systems.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10048,14 +10048,14 @@
       "theory-of-computation"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.445Z"
   },
   {
     "id": "artificial-intelligence",
     "title": "Artificial Intelligence",
     "type": "Concepts",
     "category": "Computer Science / Artificial Intelligence",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study and development of computational systems performing tasks associated with intelligent behavior.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10070,14 +10070,14 @@
       "computer-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.445Z"
   },
   {
     "id": "theoretical-computer-science",
     "title": "Theoretical computer science",
     "type": "Concepts",
     "category": "Computer Science / Artificial Intelligence",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Mathematical study of computation, algorithms, complexity and formal languages.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10094,14 +10094,14 @@
       "theory-of-computation"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.445Z"
   },
   {
     "id": "backpropagation",
     "title": "Backpropagation",
     "type": "Concepts",
     "category": "Computer Science / Artificial Intelligence",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An algorithm applying the chain rule to compute gradients through a computational network.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10116,14 +10116,14 @@
       "artificial-intelligence"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.445Z"
   },
   {
     "id": "restricted-boltzmann-machine",
     "title": "Restricted Boltzmann machine",
     "type": "Concepts",
     "category": "Computer Science / Artificial Intelligence",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A probabilistic energy-based neural model with visible and hidden layers and no within-layer connections.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10138,14 +10138,14 @@
       "artificial-intelligence"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.445Z"
   },
   {
     "id": "deep-learning",
     "title": "Deep learning",
     "type": "Concepts",
     "category": "Computer Science / Artificial Intelligence",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Machine learning using neural networks with multiple layers of learned representations.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10160,14 +10160,14 @@
       "artificial-intelligence"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.445Z"
   },
   {
     "id": "mixture-of-experts",
     "title": "Mixture of experts",
     "type": "Concepts",
     "category": "Computer Science / Artificial Intelligence",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A model combining specialized predictors using a gating mechanism that selects or weights their outputs.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10182,14 +10182,14 @@
       "artificial-intelligence"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.445Z"
   },
   {
     "id": "product-of-experts",
     "title": "Product of experts",
     "type": "Concepts",
     "category": "Computer Science / Artificial Intelligence",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A probabilistic model combining component distributions by multiplying and normalizing them.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10204,14 +10204,14 @@
       "artificial-intelligence"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.445Z"
   },
   {
     "id": "deep-belief-network",
     "title": "Deep belief network",
     "type": "Concepts",
     "category": "Computer Science / Artificial Intelligence",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A multilayer generative model historically trained by stacking restricted Boltzmann machines.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10226,14 +10226,14 @@
       "artificial-intelligence"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.445Z"
   },
   {
     "id": "stochastic-parrot",
     "title": "Stochastic parrot",
     "type": "Concepts",
     "category": "Computer Science / Artificial Intelligence",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A critical metaphor for language models that reproduce linguistic patterns without necessarily possessing grounded understanding.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10248,14 +10248,14 @@
       "artificial-intelligence"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.445Z"
   },
   {
     "id": "knowledge-distillation",
     "title": "Knowledge distillation",
     "type": "Concepts",
     "category": "Computer Science / Artificial Intelligence",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Training a model to reproduce useful predictions or representations of another model.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10270,14 +10270,14 @@
       "artificial-intelligence"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.445Z"
   },
   {
     "id": "neural-network",
     "title": "Neural network",
     "type": "Concepts",
     "category": "Computer Science / Artificial Intelligence",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A computational model composed of interconnected units with adjustable parameters.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10292,14 +10292,14 @@
       "artificial-intelligence"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.445Z"
   },
   {
     "id": "connectionism",
     "title": "Connectionism",
     "type": "Concepts",
     "category": "Computer Science / Artificial Intelligence",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An approach to cognition and computation based on networks of interacting units and distributed representations.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10314,14 +10314,14 @@
       "artificial-intelligence"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.445Z"
   },
   {
     "id": "capsule-neural-network",
     "title": "Capsule neural network",
     "type": "Concepts",
     "category": "Computer Science / Artificial Intelligence",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A neural architecture grouping units into capsules intended to represent entities and their properties.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10336,14 +10336,14 @@
       "artificial-intelligence"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.445Z"
   },
   {
     "id": "time-delay-neural-network",
     "title": "Time delay neural network",
     "type": "Concepts",
     "category": "Computer Science / Artificial Intelligence",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A neural network using temporally shifted inputs to recognize patterns across time.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10358,14 +10358,14 @@
       "artificial-intelligence"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.445Z"
   },
   {
     "id": "alexnet",
     "title": "AlexNet",
     "type": "Concepts",
     "category": "Computer Science / Artificial Intelligence",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An influential convolutional neural network that won the 2012 ImageNet classification competition.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10380,14 +10380,14 @@
       "artificial-intelligence"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "dropout",
     "title": "Dropout",
     "type": "Concepts",
     "category": "Computer Science / Artificial Intelligence",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A regularization technique randomly disabling units during training to reduce overfitting.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10402,14 +10402,14 @@
       "artificial-intelligence"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "cluster-analysis",
     "title": "Cluster analysis",
     "type": "Concepts",
     "category": "Computer Science / Artificial Intelligence",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Methods for grouping observations according to similarity without predefined class labels.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10424,14 +10424,14 @@
       "artificial-intelligence"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "game-theory",
     "title": "Game Theory",
     "type": "Concepts",
     "category": "Game Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Mathematical study of strategic interactions among decision-makers whose outcomes depend on one another's choices.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10449,14 +10449,14 @@
       "macroeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "dynamic-inconsistency",
     "title": "Dynamic inconsistency",
     "type": "Concepts",
     "category": "Game Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A situation in which preferences over future choices change as the time of decision approaches.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10470,14 +10470,14 @@
       "game-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "porter-hypothesis",
     "title": "Porter hypothesis",
     "type": "Concepts",
     "category": "Game Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The hypothesis that appropriately designed environmental regulation can stimulate innovation and potentially improve competitiveness.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10491,14 +10491,14 @@
       "game-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "porters-five-forces",
     "title": "Porter's Five Forces",
     "type": "Concepts",
     "category": "Game Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A framework analyzing industry competition through rivalry, entrants, substitutes, supplier power and buyer power.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10512,14 +10512,14 @@
       "game-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "porters-four-corners-model",
     "title": "Porter's Four Corners Model",
     "type": "Concepts",
     "category": "Game Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A competitor-analysis framework examining motivation, assumptions, strategy and capabilities.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10533,14 +10533,14 @@
       "game-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "decision-theory",
     "title": "Decision theory",
     "type": "Concepts",
     "category": "Game Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of rational choices under certainty, risk or uncertainty.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10558,14 +10558,14 @@
       "microeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "systems-science",
     "title": "Systems Science",
     "type": "Concepts",
     "category": "Systems Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Interdisciplinary study of systems, their components, interactions and collective behavior.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10579,14 +10579,14 @@
       "formal-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "systems-theory",
     "title": "Systems theory",
     "type": "Concepts",
     "category": "Systems Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A framework for understanding organized wholes through relationships, feedback and boundaries.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10600,14 +10600,14 @@
       "systems-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "complex-system",
     "title": "Complex system",
     "type": "Concepts",
     "category": "Systems Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A system of interacting components whose collective behavior can be difficult to predict from individual components.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10621,14 +10621,14 @@
       "systems-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "emergence",
     "title": "Emergence",
     "type": "Concepts",
     "category": "Systems Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Appearance of higher-level patterns or properties through interactions among lower-level components.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10642,14 +10642,14 @@
       "systems-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "data-science",
     "title": "Data Science",
     "type": "Concepts",
     "category": "Data Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Interdisciplinary practice combining statistics, computation and domain knowledge to extract insights from data.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10665,14 +10665,14 @@
       "information-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "information-theory",
     "title": "Information Theory",
     "type": "Concepts",
     "category": "Data Science / Information Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Mathematical study of information, uncertainty, compression and communication.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10687,14 +10687,14 @@
       "data-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "data-transmission",
     "title": "Data transmission",
     "type": "Concepts",
     "category": "Data Science / Information Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Transfer of encoded information between devices or locations through a communication medium.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10709,14 +10709,14 @@
       "information-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "parallel-communication",
     "title": "Parallel communication",
     "type": "Concepts",
     "category": "Data Science / Information Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Transmission of multiple bits or signals simultaneously over separate channels.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10731,14 +10731,14 @@
       "information-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "receiver",
     "title": "Receiver",
     "type": "Concepts",
     "category": "Data Science / Information Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A component that detects and interprets signals sent through a communication channel.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10753,14 +10753,14 @@
       "information-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "communication-channel",
     "title": "Communication channel",
     "type": "Concepts",
     "category": "Data Science / Information Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A physical or abstract medium through which information passes from sender to receiver.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10775,14 +10775,14 @@
       "information-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "connection-oriented-communication",
     "title": "Connection-oriented communication",
     "type": "Concepts",
     "category": "Data Science / Information Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Communication that establishes a logical connection before exchanging data.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10797,14 +10797,14 @@
       "information-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "theory-of-computation",
     "title": "Theory of Computation",
     "type": "Concepts",
     "category": "Computer Science / Theory of Computation",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of formal computational models, computability and computational complexity.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10819,14 +10819,14 @@
       "computer-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "model-of-computation",
     "title": "Model of computation",
     "type": "Concepts",
     "category": "Computer Science / Theory of Computation",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An abstract framework specifying permitted computational operations and resources.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10841,14 +10841,14 @@
       "theory-of-computation"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "circuit",
     "title": "Circuit",
     "type": "Concepts",
     "category": "Computer Science / Theory of Computation",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An interconnected system of components through which electrical signals or logical values propagate.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10863,14 +10863,14 @@
       "theory-of-computation"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "computational-complexity-theory",
     "title": "Computational complexity theory",
     "type": "Concepts",
     "category": "Computer Science / Theory of Computation",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of computational resources required to solve problems, such as time and memory.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10885,14 +10885,14 @@
       "theory-of-computation"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "boolean-circuit",
     "title": "Boolean circuit",
     "type": "Concepts",
     "category": "Computer Science / Theory of Computation",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An acyclic network of Boolean gates computing a function of binary inputs.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10907,14 +10907,14 @@
       "theory-of-computation"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "circuit-complexity",
     "title": "Circuit complexity",
     "type": "Concepts",
     "category": "Computer Science / Theory of Computation",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of the size, depth and other resources of circuits needed to compute functions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10929,14 +10929,14 @@
       "theory-of-computation"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "switching-circuit-theory",
     "title": "Switching circuit theory",
     "type": "Concepts",
     "category": "Computer Science / Theory of Computation",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of circuits implementing logical functions using switching elements.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10951,14 +10951,14 @@
       "theory-of-computation"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "big-o-notation",
     "title": "Big O notation",
     "type": "Concepts",
     "category": "Computer Science / Theory of Computation",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Asymptotic notation expressing an eventual upper bound on growth up to a constant factor.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10973,14 +10973,14 @@
       "theory-of-computation"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "automata-theory",
     "title": "Automata theory",
     "type": "Concepts",
     "category": "Computer Science / Theory of Computation",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of abstract machines and the formal languages they recognize.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -10995,14 +10995,14 @@
       "theory-of-computation"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "combinational-logic",
     "title": "Combinational logic",
     "type": "Concepts",
     "category": "Computer Science / Theory of Computation",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Digital logic whose outputs depend only on current inputs, not stored state.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11017,14 +11017,14 @@
       "theory-of-computation"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "computing",
     "title": "Computing",
     "type": "Concepts",
     "category": "Computer Science / Theory of Computation",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Use and study of computational processes for representing and transforming information.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11039,14 +11039,14 @@
       "theory-of-computation"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "processor",
     "title": "Processor",
     "type": "Concepts",
     "category": "Computer Science / Theory of Computation",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A hardware component that executes instructions or performs specified computational operations.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11061,14 +11061,14 @@
       "theory-of-computation"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "computer-engineering",
     "title": "Computer engineering",
     "type": "Concepts",
     "category": "Computer Science / Theory of Computation",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Engineering discipline integrating computer hardware, digital systems and software.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11083,14 +11083,14 @@
       "theory-of-computation"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "computer-network",
     "title": "Computer network",
     "type": "Concepts",
     "category": "Computer Science / Theory of Computation",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A collection of connected computing devices exchanging information through communication protocols.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11105,14 +11105,14 @@
       "theory-of-computation"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "cryptography",
     "title": "Cryptography",
     "type": "Concepts",
     "category": "Computer Science / Theory of Computation",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of mathematical techniques for protecting information and verifying authenticity.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11127,7 +11127,7 @@
       "theory-of-computation"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "carl-friedrich-gauss",
@@ -11156,7 +11156,7 @@
     "title": "Natural Science",
     "type": "Concepts",
     "category": "Natural Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Empirical study of the natural world through observation, experimentation and explanatory models.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11168,7 +11168,7 @@
     "sources": [],
     "links": [],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "astronomy",
@@ -11199,7 +11199,7 @@
     "title": "Angular diameter",
     "type": "Concepts",
     "category": "Astronomy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The angle subtended by an object's apparent diameter at an observer.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11213,14 +11213,14 @@
       "astronomy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "celestial-mechanics",
     "title": "Celestial mechanics",
     "type": "Concepts",
     "category": "Astronomy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of the motion of celestial bodies under gravitational and other forces.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11237,14 +11237,14 @@
       "classical-physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "orbit",
     "title": "Orbit",
     "type": "Concepts",
     "category": "Astronomy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The trajectory of an object moving under the influence of forces, commonly gravity around another body.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11258,14 +11258,14 @@
       "astronomy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "orbital-mechanics",
     "title": "Orbital mechanics",
     "type": "Concepts",
     "category": "Astronomy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Application of mechanics to the prediction and control of orbital trajectories.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11279,7 +11279,7 @@
       "astronomy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "n-body-problem",
@@ -11328,7 +11328,7 @@
     "title": "Nuclear biology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of the structure, organization and functions of the cell nucleus.",
     "body": "",
     "notes": "Original or normalized terminology retained; intended meaning needs confirmation.",
     "tags": [
@@ -11343,7 +11343,7 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "abiogenesis",
@@ -11371,7 +11371,7 @@
     "title": "Aerobiology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of airborne biological particles, organisms and their dispersal.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11385,14 +11385,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "agronomy",
     "title": "Agronomy",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Science of crop production and soil management.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11406,14 +11406,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "agrostology",
     "title": "Agrostology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Scientific study of grasses.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11427,14 +11427,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "anthropogeny",
     "title": "Anthropogeny",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of the origins and development of humans.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11448,14 +11448,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "astrobiology",
     "title": "Astrobiology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of the origin, evolution, distribution and possibility of life in the universe.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11469,14 +11469,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "bacteriology",
     "title": "Bacteriology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Scientific study of bacteria.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11490,14 +11490,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "biogeography",
     "title": "Biogeography",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of the geographic distribution of organisms across space and time.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11511,14 +11511,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "biogeology",
     "title": "Biogeology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of interactions between biological and geological processes.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11532,14 +11532,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "bioinformatics",
     "title": "Bioinformatics",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Use of computational and statistical methods to analyze biological information.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11553,14 +11553,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "biolinguistics",
     "title": "Biolinguistics",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of the biological foundations and evolution of human language.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11574,14 +11574,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "biological-engineering",
     "title": "Biological engineering",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Application of engineering principles to biological systems and processes.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11595,14 +11595,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "biosemiotics",
     "title": "Biosemiotics",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of signs, signaling and interpretation in living systems.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11616,14 +11616,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "botany",
     "title": "Botany",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Scientific study of plants.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11637,14 +11637,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "cellular-microbiology",
     "title": "Cellular microbiology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of interactions between microorganisms and host cells at the cellular level.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11658,14 +11658,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "chemical-biology",
     "title": "Chemical biology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Use of chemical tools and principles to investigate biological systems.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11679,14 +11679,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "chronobiology",
     "title": "Chronobiology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of biological rhythms and their regulation.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11700,14 +11700,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "cognitive-biology",
     "title": "Cognitive biology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of cognition and information processing as biological phenomena.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11721,14 +11721,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "comparative-biology",
     "title": "Comparative biology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of similarities and differences among organisms to understand biological processes and evolution.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11742,14 +11742,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "computational-biology",
     "title": "Computational biology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Use of computational models and methods to investigate biological questions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11763,14 +11763,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "conservation-biology",
     "title": "Conservation biology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study and practice of protecting biodiversity and ecological processes.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11784,14 +11784,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "cryobiology",
     "title": "Cryobiology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of the effects of low temperatures on living systems.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11805,14 +11805,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "cytogenetics",
     "title": "Cytogenetics",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of chromosomes and their relationship to inheritance and cellular function.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11826,14 +11826,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "dendrology",
     "title": "Dendrology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of trees and other woody plants.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11847,14 +11847,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.446Z"
   },
   {
     "id": "embryology",
     "title": "Embryology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of embryonic development from fertilization through early formation of organisms.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11868,7 +11868,7 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "energeticism",
@@ -11896,7 +11896,7 @@
     "title": "Epigenetics",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of changes in gene regulation or chromatin states that do not require changes to DNA sequence.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11910,14 +11910,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "freshwater-biology",
     "title": "Freshwater biology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of organisms and ecosystems in inland fresh waters.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11931,7 +11931,7 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "generative-biology",
@@ -11959,7 +11959,7 @@
     "title": "Genomics",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of entire genomes, including their organization, function and evolution.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11973,14 +11973,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "geobiology",
     "title": "Geobiology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of interactions between life and Earth's physical and chemical systems.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -11994,14 +11994,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "gerontology",
     "title": "Gerontology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of aging and its biological, psychological and social dimensions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12015,14 +12015,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "herpetology",
     "title": "Herpetology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of amphibians and reptiles.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12036,14 +12036,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "histology",
     "title": "Histology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Microscopic study of tissues.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12057,14 +12057,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "human-biology",
     "title": "Human biology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of human biological structure, function, variation and evolution.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12078,14 +12078,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "ichthyology",
     "title": "Ichthyology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Scientific study of fishes.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12099,14 +12099,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "immunology",
     "title": "Immunology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of immune systems and their responses to threats and other stimuli.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12120,14 +12120,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "mammalogy",
     "title": "Mammalogy",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Scientific study of mammals.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12141,14 +12141,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "marine-biology",
     "title": "Marine biology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of organisms living in marine environments.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12162,14 +12162,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "mycology",
     "title": "Mycology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Scientific study of fungi.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12183,14 +12183,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "lichenology",
     "title": "Lichenology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of lichens, symbiotic systems involving fungi and photosynthetic partners.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12204,14 +12204,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "neontology",
     "title": "Neontology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of living or recently existing organisms, contrasted with paleontology.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12225,14 +12225,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "nutrition",
     "title": "Nutrition",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of nutrients, their intake and their effects on biological function.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12246,14 +12246,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "ornithology",
     "title": "Ornithology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Scientific study of birds.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12267,14 +12267,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "osteology",
     "title": "Osteology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of bones and skeletal structures.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12288,14 +12288,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "parasitology",
     "title": "Parasitology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of parasites, their hosts and their interactions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12309,14 +12309,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "pathology",
     "title": "Pathology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of disease processes, causes and associated structural or functional changes.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12330,14 +12330,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "pharmacology",
     "title": "Pharmacology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of drugs and their interactions with living systems.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12351,14 +12351,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "photobiology",
     "title": "Photobiology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of the effects of light on living organisms.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12372,14 +12372,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "phycology",
     "title": "Phycology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Scientific study of algae.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12393,14 +12393,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "pomology",
     "title": "Pomology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study and cultivation of fruit crops.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12414,14 +12414,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "primatology",
     "title": "Primatology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Scientific study of primates.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12435,14 +12435,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "proteomics",
     "title": "Proteomics",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Large-scale study of proteins, including their abundance, modifications and interactions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12456,14 +12456,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "protistology",
     "title": "Protistology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of diverse eukaryotic organisms traditionally grouped as protists.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12477,14 +12477,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "quantum-biology",
     "title": "Quantum biology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of quantum phenomena that may contribute to biological processes.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12498,14 +12498,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "relational-biology",
     "title": "Relational biology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An approach emphasizing relations and organizational patterns in biological systems.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12519,14 +12519,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "sociobiology",
     "title": "Sociobiology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of the evolutionary and biological bases of social behavior.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12540,14 +12540,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "synthetic-biology",
     "title": "Synthetic biology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Design and engineering of biological components, systems and functions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12561,14 +12561,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "systematics",
     "title": "Systematics",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of biological diversity and evolutionary relationships, including classification.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12582,14 +12582,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "systems-biology",
     "title": "Systems biology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of biological systems through integrated measurements and models of interacting components.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12603,14 +12603,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "teratology",
     "title": "Teratology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of abnormal development and congenital anomalies.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12624,14 +12624,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "toxicology",
     "title": "Toxicology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of harmful effects of substances on living organisms and the conditions producing them.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12645,14 +12645,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "virology",
     "title": "Virology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of viruses and their interactions with hosts.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12666,14 +12666,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "virophysics",
     "title": "Virophysics",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Application of physical principles and methods to viruses and viral processes.",
     "body": "",
     "notes": "Original or normalized terminology retained; intended meaning needs confirmation.",
     "tags": [
@@ -12687,14 +12687,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "welfare-biology",
     "title": "Welfare biology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of the welfare of sentient animals, particularly in relation to ecological conditions and interventions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12708,14 +12708,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "xenobiology",
     "title": "Xenobiology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study and engineering of biological systems with alternative biochemical components or architectures.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12729,14 +12729,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "zoology",
     "title": "Zoology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Scientific study of animals.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12750,14 +12750,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "malacology",
     "title": "Malacology",
     "type": "Concepts",
     "category": "Biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Scientific study of mollusks.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12771,7 +12771,7 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "nuclear-pore-complex",
@@ -12800,7 +12800,7 @@
     "title": "Anatomy",
     "type": "Concepts",
     "category": "Biology / Anatomy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of the structure of organisms and their parts.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12815,14 +12815,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "core",
     "title": "Core",
     "type": "Concepts",
     "category": "Biology / Anatomy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "In human anatomy, the central body region and muscles contributing to trunk stability.",
     "body": "",
     "notes": "Original or normalized terminology retained; intended meaning needs confirmation.",
     "tags": [
@@ -12837,14 +12837,14 @@
       "anatomy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "torso",
     "title": "Torso",
     "type": "Concepts",
     "category": "Biology / Anatomy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The main body trunk excluding the head and limbs.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12859,14 +12859,14 @@
       "anatomy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "animal-anatomy",
     "title": "Animal anatomy",
     "type": "Concepts",
     "category": "Biology / Anatomy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of the internal and external structures of animals.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12881,7 +12881,7 @@
       "anatomy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:40:04.447Z"
   },
   {
     "id": "bipedalism",
