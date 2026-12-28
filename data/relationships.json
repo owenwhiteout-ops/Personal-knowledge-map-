@@ -1,0 +1,387 @@
+[
+  {
+    "from": "socrates",
+    "to": "plato",
+    "type": "Teaching",
+    "note": "Plato was a student and follower of Socrates.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "plato",
+    "to": "aristotle",
+    "type": "Teaching",
+    "note": "Aristotle studied at Plato's Academy for about twenty years.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "eudoxus-of-cnidus",
+    "to": "plato",
+    "type": "Association",
+    "note": "Eudoxus was associated with Plato's Academy; the precise relationship is uncertain.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "galileo-galilei",
+    "to": "johannes-kepler",
+    "type": "Correspondence",
+    "note": "They exchanged letters about astronomy and heliocentrism.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "marin-mersenne",
+    "to": "rene-descartes",
+    "type": "Correspondence",
+    "note": "Mersenne was a close correspondent and circulated Descartes' philosophical work.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "marin-mersenne",
+    "to": "galileo-galilei",
+    "type": "Influence",
+    "note": "Mersenne disseminated Galileo's mechanics in France.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "marin-mersenne",
+    "to": "blaise-pascal",
+    "type": "Association",
+    "note": "Pascal participated in the scientific circle organized by Mersenne.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "robert-boyle",
+    "to": "robert-hooke",
+    "type": "Collaboration",
+    "note": "Hooke assisted Boyle with air-pump experiments.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "robert-hooke",
+    "to": "isaac-newton",
+    "type": "Correspondence",
+    "note": "They corresponded about orbital motion and disputed priority in optics and gravitation.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "edmond-halley",
+    "to": "isaac-newton",
+    "type": "Collaboration",
+    "note": "Halley encouraged Newton to write the Principia and arranged its publication.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "christiaan-huygens",
+    "to": "isaac-newton",
+    "type": "Correspondence",
+    "note": "They exchanged scientific ideas and disagreed about the nature of light.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "joseph-black",
+    "to": "james-hutton",
+    "type": "Association",
+    "note": "Black and Hutton were friends in the Scottish Enlightenment scientific community.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "joseph-black",
+    "to": "daniel-rutherford",
+    "type": "Teaching",
+    "note": "Rutherford studied under Black at Edinburgh.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "benjamin-franklin",
+    "to": "joseph-priestley",
+    "type": "Association",
+    "note": "They were friends; Franklin encouraged Priestley's work on the history of electricity.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "joseph-priestley",
+    "to": "antoine-lavoisier",
+    "type": "Association",
+    "note": "Priestley discussed his gas experiments with Lavoisier in Paris in 1774.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "alessandro-volta",
+    "to": "humphry-davy",
+    "type": "Influence",
+    "note": "Volta's battery enabled Davy's electrochemical experiments.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "humphry-davy",
+    "to": "michael-faraday",
+    "type": "Teaching",
+    "note": "Davy employed Faraday as a laboratory assistant and mentored his early scientific career.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "hans-christian-rsted",
+    "to": "michael-faraday",
+    "type": "Influence",
+    "note": "Ørsted's discovery of electromagnetism inspired Faraday's electrical experiments.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "sadi-carnot",
+    "to": "lord-kelvin",
+    "type": "Influence",
+    "note": "Kelvin built on Carnot's heat-engine theory in developing thermodynamics.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "james-prescott-joule",
+    "to": "lord-kelvin",
+    "type": "Collaboration",
+    "note": "Joule and Kelvin collaborated on the thermal behavior of gases.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "alexander-von-humboldt",
+    "to": "charles-darwin",
+    "type": "Influence",
+    "note": "Humboldt's travel writings inspired Darwin's scientific exploration.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "charles-lyell",
+    "to": "charles-darwin",
+    "type": "Association",
+    "note": "Lyell was Darwin's close friend and influential geological mentor.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "james-hutton",
+    "to": "charles-lyell",
+    "type": "Influence",
+    "note": "Hutton's geological ideas influenced Lyell's account of gradual geological change.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "matthias-schleiden",
+    "to": "theodor-schwann",
+    "type": "Association",
+    "note": "Their discussions and research helped establish cell theory.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "gregor-mendel",
+    "to": "william-bateson",
+    "type": "Influence",
+    "note": "Bateson championed Mendel's work after its rediscovery.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "charles-darwin",
+    "to": "julian-huxley",
+    "type": "Influence",
+    "note": "Huxley integrated Darwinian natural selection with modern genetics.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "j-j-thomson",
+    "to": "ernest-rutherford",
+    "type": "Teaching",
+    "note": "Rutherford conducted research under Thomson at the Cavendish Laboratory.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "ernest-rutherford",
+    "to": "niels-bohr",
+    "type": "Teaching",
+    "note": "Bohr worked with Rutherford in Manchester and developed his atomic model there.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "max-planck",
+    "to": "albert-einstein",
+    "type": "Association",
+    "note": "Planck supported Einstein's work and helped recruit him to Berlin.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "albert-einstein",
+    "to": "niels-bohr",
+    "type": "Debate",
+    "note": "Their famous debates concerned the interpretation of quantum mechanics.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "henrietta-swan-leavitt",
+    "to": "edwin-hubble",
+    "type": "Influence",
+    "note": "Leavitt's Cepheid relation enabled Hubble's extragalactic distance measurements.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "vesto-slipher",
+    "to": "edwin-hubble",
+    "type": "Influence",
+    "note": "Slipher's galaxy redshift measurements contributed to Hubble's distance-redshift work.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "niels-bohr",
+    "to": "j-robert-oppenheimer",
+    "type": "Association",
+    "note": "Bohr and Oppenheimer interacted during the Manhattan Project.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "j-robert-oppenheimer",
+    "to": "richard-feynman",
+    "type": "Collaboration",
+    "note": "Both worked at Los Alamos during the Manhattan Project.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "john-von-neumann",
+    "to": "alan-turing",
+    "type": "Association",
+    "note": "They interacted at Princeton, where Turing completed his doctorate.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "george-boole",
+    "to": "alan-turing",
+    "type": "Influence",
+    "note": "Boolean logic helped establish the formal foundations of digital computation.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "louis-leakey",
+    "to": "mary-leakey",
+    "type": "Family",
+    "note": "They were married and collaborated in paleoanthropological research.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "louis-leakey",
+    "to": "richard-leakey",
+    "type": "Family",
+    "note": "Louis was Richard's father.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "mary-leakey",
+    "to": "richard-leakey",
+    "type": "Family",
+    "note": "Mary was Richard's mother.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "donald-hebb",
+    "to": "eric-kandel",
+    "type": "Influence",
+    "note": "Hebb's theory of synaptic plasticity influenced research into learning and memory.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "bob-kahn",
+    "to": "vint-cerf",
+    "type": "Collaboration",
+    "note": "They jointly developed TCP/IP.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "paul-baran",
+    "to": "bob-kahn",
+    "type": "Influence",
+    "note": "Baran's distributed networking research was part of the intellectual background to packet-switched networks.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "vint-cerf",
+    "to": "tim-berners-lee",
+    "type": "Influence",
+    "note": "TCP/IP provided internet infrastructure on which the Web was built.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "bob-kahn",
+    "to": "tim-berners-lee",
+    "type": "Influence",
+    "note": "TCP/IP provided internet infrastructure on which the Web was built.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "peter-scott",
+    "to": "julian-huxley",
+    "type": "Collaboration",
+    "note": "Both were involved in founding the World Wildlife Fund.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "peter-scott",
+    "to": "david-attenborough",
+    "type": "Association",
+    "note": "Both were prominent figures in British natural history broadcasting and conservation, including Scott's appearances on television.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "konstantin-tsiolkovsky",
+    "to": "wernher-von-braun",
+    "type": "Influence",
+    "note": "Tsiolkovsky's theoretical rocket work formed part of the intellectual foundations of astronautics.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "robert-goddard",
+    "to": "wernher-von-braun",
+    "type": "Influence",
+    "note": "Goddard's pioneering rocket experiments preceded and influenced later rocket engineering.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "ibn-al-haytham",
+    "to": "theodoric-of-freiberg",
+    "type": "Influence",
+    "note": "Theodoric drew on the medieval optical tradition that transmitted Ibn al-Haytham's work.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "aristotle",
+    "to": "albertus-magnus",
+    "type": "Influence",
+    "note": "Albertus wrote extensive commentaries on Aristotle's natural philosophy.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "galen",
+    "to": "avicenna",
+    "type": "Influence",
+    "note": "Galenic medicine was a major foundation of Avicenna's Canon.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "nicolaus-copernicus",
+    "to": "johannes-kepler",
+    "type": "Influence",
+    "note": "Kepler developed the heliocentric framework introduced by Copernicus.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "nicolaus-copernicus",
+    "to": "galileo-galilei",
+    "type": "Influence",
+    "note": "Galileo defended Copernican heliocentrism.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "johannes-kepler",
+    "to": "isaac-newton",
+    "type": "Influence",
+    "note": "Newton explained Kepler's planetary laws through gravitation.",
+    "verification": "starter; references pending"
+  },
+  {
+    "from": "isaac-newton",
+    "to": "albert-einstein",
+    "type": "Influence",
+    "note": "Einstein's relativity extended and revised Newtonian mechanics and gravity.",
+    "verification": "starter; references pending"
+  }
+]
