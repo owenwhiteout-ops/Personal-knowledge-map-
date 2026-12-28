@@ -1258,5 +1258,103 @@
     "type": "Correspondence",
     "note": "Ingenhousz corresponded with Lavoisier about scientific matters.",
     "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "aristotle",
+    "to": "alexander-the-great",
+    "type": "Teaching",
+    "note": "Aristotle tutored Alexander during his youth.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "alexander-the-great",
+    "to": "diogenes",
+    "type": "Association",
+    "note": "Ancient accounts describe a meeting at Corinth; the famous exchange is anecdotal.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "alexander-the-great",
+    "to": "julius-caesar",
+    "type": "Influence",
+    "note": "Ancient biographers portray Alexander as a model of military achievement for Caesar.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "george-washington",
+    "to": "thomas-jefferson",
+    "type": "Association",
+    "note": "Jefferson served as secretary of state in Washington's administration.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "benjamin-franklin",
+    "to": "thomas-jefferson",
+    "type": "Collaboration",
+    "note": "Both served on the committee appointed to draft the Declaration of Independence.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "benjamin-franklin",
+    "to": "george-washington",
+    "type": "Collaboration",
+    "note": "Both participated in the Constitutional Convention of 1787.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "john-locke",
+    "to": "thomas-jefferson",
+    "type": "Influence",
+    "note": "Lockean natural-rights theory influenced Jefferson's political thought.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "thomas-jefferson",
+    "to": "abraham-lincoln",
+    "type": "Influence",
+    "note": "Lincoln invoked the Declaration's equality principle in his speeches.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "abraham-lincoln",
+    "to": "barack-obama",
+    "type": "Influence",
+    "note": "Obama publicly invoked Lincoln as a political model and used Lincoln's Bible at his inauguration.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "vladimir-lenin",
+    "to": "leon-trotsky",
+    "type": "Collaboration",
+    "note": "They worked together in the Bolshevik Revolution and early Soviet government.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "joseph-stalin",
+    "to": "leon-trotsky",
+    "type": "Association",
+    "note": "They were rivals in the Soviet leadership; Trotsky was expelled and exiled.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "karl-marx",
+    "to": "leon-trotsky",
+    "type": "Influence",
+    "note": "Trotsky developed his revolutionary theory within the Marxist tradition.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "leo-tolstoy",
+    "to": "vladimir-lenin",
+    "type": "Influence",
+    "note": "Lenin critically analyzed Tolstoy's writings as reflecting contradictions in Russian society.",
+    "verification": "Historical starter; individual references pending"
+  },
+  {
+    "from": "henry-david-thoreau",
+    "to": "leo-tolstoy",
+    "type": "Influence",
+    "note": "Tolstoy read and promoted Thoreau's writings on civil disobedience.",
+    "verification": "Historical starter; individual references pending"
   }
 ]
