@@ -12888,7 +12888,7 @@
     "title": "Bipedalism",
     "type": "Concepts",
     "category": "Biology / Anatomy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Locomotion using two limbs, typically the hind limbs in terrestrial vertebrates.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12903,14 +12903,14 @@
       "anatomy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.395Z"
   },
   {
     "id": "biomechanics",
     "title": "Biomechanics",
     "type": "Concepts",
     "category": "Biology / Biomechanics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Application of mechanical principles to the structure, movement and forces of living organisms.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12925,14 +12925,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.401Z"
   },
   {
     "id": "balance",
     "title": "Balance",
     "type": "Concepts",
     "category": "Biology / Biomechanics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Maintenance of bodily stability through sensory feedback, muscular control and positioning of the center of mass.",
     "body": "",
     "notes": "Original or normalized terminology retained; intended meaning needs confirmation.",
     "tags": [
@@ -12947,7 +12947,7 @@
       "biomechanics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.401Z"
   },
   {
     "id": "cell-biology",
@@ -12976,7 +12976,7 @@
     "title": "Cytoplasm",
     "type": "Concepts",
     "category": "Biology / Cell biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The contents of a cell outside its nucleus, including cytosol and suspended cellular structures.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -12991,14 +12991,14 @@
       "cell-biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.402Z"
   },
   {
     "id": "cell-anatomy",
     "title": "Cell anatomy",
     "type": "Concepts",
     "category": "Biology / Cell biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of the structural components and organization of cells.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13013,14 +13013,14 @@
       "cell-biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.402Z"
   },
   {
     "id": "ribosomes",
     "title": "Ribosomes",
     "type": "Concepts",
     "category": "Biology / Cell biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "RNA-protein complexes that translate messenger RNA into polypeptides.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13035,14 +13035,14 @@
       "cell-biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.403Z"
   },
   {
     "id": "cytosol",
     "title": "Cytosol",
     "type": "Concepts",
     "category": "Biology / Cell biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The aqueous intracellular fluid in which many cellular reactions occur.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13057,14 +13057,14 @@
       "cell-biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.403Z"
   },
   {
     "id": "chromosomes",
     "title": "Chromosomes",
     "type": "Concepts",
     "category": "Biology / Cell biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "DNA-containing structures that organize and transmit genetic information.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13079,14 +13079,14 @@
       "cell-biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.403Z"
   },
   {
     "id": "centrosome",
     "title": "Centrosome",
     "type": "Concepts",
     "category": "Biology / Cell biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A major microtubule-organizing center in animal cells, typically containing two centrioles.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13101,14 +13101,14 @@
       "cell-biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.403Z"
   },
   {
     "id": "centriole",
     "title": "Centriole",
     "type": "Concepts",
     "category": "Biology / Cell biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A cylindrical microtubule-based structure involved in centrosome organization and formation of basal bodies.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13123,14 +13123,14 @@
       "cell-biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.403Z"
   },
   {
     "id": "microtubules",
     "title": "Microtubules",
     "type": "Concepts",
     "category": "Biology / Cell biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Hollow polymers of tubulin involved in intracellular transport, cell shape and chromosome segregation.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13145,14 +13145,14 @@
       "cell-biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.403Z"
   },
   {
     "id": "eukaryote",
     "title": "Eukaryote",
     "type": "Concepts",
     "category": "Biology / Cell biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An organism whose cells possess a membrane-bound nucleus and typically other membrane-bound organelles.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13169,14 +13169,14 @@
       "taxonomy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.403Z"
   },
   {
     "id": "endoplasmic-reticulum",
     "title": "Endoplasmic reticulum",
     "type": "Concepts",
     "category": "Biology / Cell biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An interconnected membrane system involved in protein synthesis, lipid metabolism and intracellular calcium regulation.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13191,14 +13191,14 @@
       "cell-biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.403Z"
   },
   {
     "id": "protein-folding",
     "title": "Protein folding",
     "type": "Concepts",
     "category": "Biology / Cell biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The process by which a polypeptide adopts its functional three-dimensional conformation.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13213,14 +13213,14 @@
       "cell-biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.403Z"
   },
   {
     "id": "nuclear-envelope",
     "title": "Nuclear envelope",
     "type": "Concepts",
     "category": "Biology / Cell biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A double membrane surrounding the eukaryotic nucleus, containing pores that regulate molecular transport.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13235,14 +13235,14 @@
       "cell-biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.403Z"
   },
   {
     "id": "endosymbiont",
     "title": "Endosymbiont",
     "type": "Concepts",
     "category": "Biology / Cell biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An organism living within the body or cells of another organism in a symbiotic association.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13257,14 +13257,14 @@
       "cell-biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.403Z"
   },
   {
     "id": "prokaryote",
     "title": "Prokaryote",
     "type": "Concepts",
     "category": "Biology / Cell biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An organism whose cells lack a membrane-bound nucleus, belonging to Bacteria or Archaea.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13279,14 +13279,14 @@
       "cell-biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.403Z"
   },
   {
     "id": "bacteria",
     "title": "Bacteria",
     "type": "Concepts",
     "category": "Biology / Cell biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A domain of predominantly unicellular prokaryotic organisms with diverse metabolic and ecological roles.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13303,14 +13303,14 @@
       "taxonomy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.403Z"
   },
   {
     "id": "cyanobacteria",
     "title": "Cyanobacteria",
     "type": "Concepts",
     "category": "Biology / Cell biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Bacteria capable of oxygenic photosynthesis, historically called blue-green algae.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13325,14 +13325,14 @@
       "cell-biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.403Z"
   },
   {
     "id": "two-empire-system",
     "title": "Two-empire system",
     "type": "Concepts",
     "category": "Biology / Cell biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A historical classification dividing cellular organisms into prokaryotes and eukaryotes.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13347,14 +13347,14 @@
       "cell-biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.403Z"
   },
   {
     "id": "two-domain-system",
     "title": "Two-domain system",
     "type": "Concepts",
     "category": "Biology / Cell biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A phylogenetic framework recognizing Bacteria and Archaea as primary domains, with eukaryotes emerging within the archaeal lineage.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13369,14 +13369,14 @@
       "cell-biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.403Z"
   },
   {
     "id": "cell-types",
     "title": "Cell types",
     "type": "Concepts",
     "category": "Biology / Cell biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Categories of cells distinguished by their structure, function, developmental origin or molecular characteristics.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13391,14 +13391,14 @@
       "cell-biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.403Z"
   },
   {
     "id": "prokaryotic-cell",
     "title": "Prokaryotic cell",
     "type": "Concepts",
     "category": "Biology / Cell biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A cell lacking a membrane-bound nucleus, with genetic material generally located in a nucleoid.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13413,14 +13413,14 @@
       "cell-biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.403Z"
   },
   {
     "id": "eukaryotic-plant-cell",
     "title": "Eukaryotic plant cell",
     "type": "Concepts",
     "category": "Biology / Cell biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A plant cell possessing a nucleus and organelles, typically including a cellulose cell wall, plastids and a large vacuole.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13435,14 +13435,14 @@
       "cell-biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.403Z"
   },
   {
     "id": "eukaryotic-animal-cell",
     "title": "Eukaryotic animal cell",
     "type": "Concepts",
     "category": "Biology / Cell biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An animal cell possessing a nucleus and membrane-bound organelles but lacking a rigid cell wall.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13457,14 +13457,14 @@
       "cell-biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.403Z"
   },
   {
     "id": "malfunctioning-eukaryotic-cell-animal-cell-with-cancer",
     "title": "Malfunctioning eukaryotic cell - animal cell with cancer",
     "type": "Concepts",
     "category": "Biology / Cell biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An animal cell with acquired alterations that disrupt normal growth regulation and may enable uncontrolled proliferation and invasion.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13479,14 +13479,14 @@
       "cell-biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.403Z"
   },
   {
     "id": "developmental-biology",
     "title": "Developmental biology",
     "type": "Concepts",
     "category": "Biology / Developmental biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of the processes through which organisms grow, differentiate and acquire their form.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13501,14 +13501,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.403Z"
   },
   {
     "id": "animal-embryonic-development",
     "title": "Animal embryonic development",
     "type": "Concepts",
     "category": "Biology / Developmental biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The sequence of developmental processes by which an animal embryo forms tissues, organs and its body plan.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13523,7 +13523,7 @@
       "developmental-biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.403Z"
   },
   {
     "id": "ecology",
@@ -13552,7 +13552,7 @@
     "title": "Biotic",
     "type": "Concepts",
     "category": "Biology / Ecology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Relating to living organisms or biological influences in an environment.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13567,14 +13567,14 @@
       "ecology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.403Z"
   },
   {
     "id": "abiotic",
     "title": "Abiotic",
     "type": "Concepts",
     "category": "Biology / Ecology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Relating to nonliving environmental factors such as temperature, light, water and mineral availability.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13589,14 +13589,14 @@
       "ecology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.403Z"
   },
   {
     "id": "association",
     "title": "Association",
     "type": "Concepts",
     "category": "Biology / Ecology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "In ecology, a recurring grouping of organisms, particularly a recognizable plant community.",
     "body": "",
     "notes": "Original or normalized terminology retained; intended meaning needs confirmation.",
     "tags": [
@@ -13611,14 +13611,14 @@
       "ecology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.403Z"
   },
   {
     "id": "ecological-community",
     "title": "Ecological community",
     "type": "Concepts",
     "category": "Biology / Ecology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Populations of different species occurring and potentially interacting within a particular area.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13633,14 +13633,14 @@
       "ecology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.403Z"
   },
   {
     "id": "biocoenosis",
     "title": "Biocoenosis",
     "type": "Concepts",
     "category": "Biology / Ecology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The assemblage of living organisms inhabiting a shared biotope.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13655,14 +13655,14 @@
       "ecology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.403Z"
   },
   {
     "id": "phytosociology",
     "title": "Phytosociology",
     "type": "Concepts",
     "category": "Biology / Ecology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study and classification of plant communities based on their composition and ecological relationships.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13677,14 +13677,14 @@
       "ecology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.403Z"
   },
   {
     "id": "ecological-genetics",
     "title": "Ecological genetics",
     "type": "Concepts",
     "category": "Biology / Ecology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of genetic variation and evolutionary processes in populations within their natural environments.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13699,7 +13699,7 @@
       "ecology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.403Z"
   },
   {
     "id": "evolutionary-biology",
@@ -13728,7 +13728,7 @@
     "title": "Ancestry",
     "type": "Concepts",
     "category": "Biology / Evolutionary biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Descent from earlier individuals, populations or evolutionary lineages.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13743,14 +13743,14 @@
       "evolutionary-biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.403Z"
   },
   {
     "id": "genealogy",
     "title": "Genealogy",
     "type": "Concepts",
     "category": "Biology / Evolutionary biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study and reconstruction of relationships among ancestors and descendants.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13765,14 +13765,14 @@
       "evolutionary-biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.404Z"
   },
   {
     "id": "consanguinity",
     "title": "Consanguinity",
     "type": "Concepts",
     "category": "Biology / Evolutionary biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Biological relatedness through shared ancestry.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13787,14 +13787,14 @@
       "evolutionary-biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.404Z"
   },
   {
     "id": "genetic-variation",
     "title": "Genetic variation",
     "type": "Concepts",
     "category": "Biology / Evolutionary biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Differences in DNA sequences or genetic composition among individuals or populations.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13809,7 +13809,7 @@
       "evolutionary-biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.404Z"
   },
   {
     "id": "natural-selection",
@@ -13838,7 +13838,7 @@
     "title": "Teleonomy",
     "type": "Concepts",
     "category": "Biology / Evolutionary biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The apparent goal-directed organization of biological processes explained through evolved mechanisms rather than foresight.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13853,14 +13853,14 @@
       "evolutionary-biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.404Z"
   },
   {
     "id": "fitness",
     "title": "Fitness",
     "type": "Concepts",
     "category": "Biology / Evolutionary biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An organism's relative contribution of heritable genetic material to subsequent generations in a specified environment.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13875,7 +13875,7 @@
       "evolutionary-biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.404Z"
   },
   {
     "id": "genetics",
@@ -13904,7 +13904,7 @@
     "title": "Single-nucleotide polymorphism",
     "type": "Concepts",
     "category": "Biology / Genetics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A variation at a single nucleotide position in a genome occurring among individuals in a population.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13919,14 +13919,14 @@
       "genetics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.404Z"
   },
   {
     "id": "phenotypic-trait",
     "title": "Phenotypic trait",
     "type": "Concepts",
     "category": "Biology / Genetics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An observable or measurable characteristic arising from genetic, environmental and developmental influences.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13941,14 +13941,14 @@
       "genetics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.404Z"
   },
   {
     "id": "genome",
     "title": "Genome",
     "type": "Concepts",
     "category": "Biology / Genetics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The complete genetic material of an organism, cell or virus.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13963,14 +13963,14 @@
       "genetics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.404Z"
   },
   {
     "id": "nucleotide",
     "title": "Nucleotide",
     "type": "Concepts",
     "category": "Biology / Genetics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A molecular unit consisting of a nitrogenous base, sugar and one or more phosphate groups.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -13985,14 +13985,14 @@
       "genetics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.404Z"
   },
   {
     "id": "gene",
     "title": "Gene",
     "type": "Concepts",
     "category": "Biology / Genetics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A DNA sequence that contributes to production of a functional RNA or protein product, or an RNA sequence in certain viruses.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14007,7 +14007,7 @@
       "genetics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.404Z"
   },
   {
     "id": "founder-effect",
@@ -14036,7 +14036,7 @@
     "title": "Lipidology",
     "type": "Concepts",
     "category": "Biology / Lipidology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of lipids, their metabolism, biological functions and associated disorders.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14051,7 +14051,7 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.404Z"
   },
   {
     "id": "lipid-bilayer",
@@ -14080,7 +14080,7 @@
     "title": "Microbiology",
     "type": "Concepts",
     "category": "Biology / Microbiology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of microscopic organisms and acellular infectious agents.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14095,14 +14095,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.404Z"
   },
   {
     "id": "microfossils",
     "title": "Microfossils",
     "type": "Concepts",
     "category": "Biology / Microbiology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Fossil remains or traces generally requiring microscopy for detailed examination.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14117,14 +14117,14 @@
       "microbiology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.404Z"
   },
   {
     "id": "proteins",
     "title": "Proteins",
     "type": "Concepts",
     "category": "Biology / Microbiology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Polymers of amino acids that perform structural, catalytic, signaling and other biological functions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14139,14 +14139,14 @@
       "microbiology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.404Z"
   },
   {
     "id": "peptidoglycan",
     "title": "Peptidoglycan",
     "type": "Concepts",
     "category": "Biology / Microbiology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A mesh-like polymer of sugars and peptides forming the cell wall of most bacteria.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14161,14 +14161,14 @@
       "microbiology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.404Z"
   },
   {
     "id": "molecular-biology",
     "title": "Molecular biology",
     "type": "Concepts",
     "category": "Biology / Molecular biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of biological processes at the molecular level, particularly nucleic acids and proteins.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14183,14 +14183,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.404Z"
   },
   {
     "id": "rna-world",
     "title": "RNA world",
     "type": "Concepts",
     "category": "Biology / Molecular biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A hypothesis proposing that early life relied on RNA for both genetic information storage and catalysis.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14205,14 +14205,14 @@
       "molecular-biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.404Z"
   },
   {
     "id": "tubulin",
     "title": "Tubulin",
     "type": "Concepts",
     "category": "Biology / Molecular biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A family of proteins whose alpha and beta forms assemble into microtubules.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14227,14 +14227,14 @@
       "molecular-biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.404Z"
   },
   {
     "id": "plasmid",
     "title": "Plasmid",
     "type": "Concepts",
     "category": "Biology / Molecular biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An independently replicating genetic element, commonly circular DNA in bacteria.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14249,14 +14249,14 @@
       "molecular-biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.404Z"
   },
   {
     "id": "cancer-biology",
     "title": "Cancer biology",
     "type": "Concepts",
     "category": "Biology / Cancer biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of the molecular, cellular and ecological processes underlying cancer development and progression.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14271,14 +14271,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.404Z"
   },
   {
     "id": "prostate-specific-antigen",
     "title": "Prostate-specific antigen",
     "type": "Concepts",
     "category": "Biology / Cancer biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A protein produced mainly by prostate epithelial cells, measured clinically as a biomarker of prostate conditions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14293,14 +14293,14 @@
       "cancer-biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.404Z"
   },
   {
     "id": "neurology",
     "title": "Neurology",
     "type": "Concepts",
     "category": "Biology / Neurology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Medical specialty concerned with disorders of the nervous system.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14315,14 +14315,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.404Z"
   },
   {
     "id": "amaurosis-fugax",
     "title": "Amaurosis fugax",
     "type": "Concepts",
     "category": "Biology / Neurology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Transient loss of vision, usually in one eye, often associated with temporary retinal ischemia.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14337,14 +14337,14 @@
       "neurology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.404Z"
   },
   {
     "id": "nervous-tissue",
     "title": "Nervous tissue",
     "type": "Concepts",
     "category": "Biology / Neurology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Tissue composed primarily of neurons and supporting glial cells that enables communication and information processing.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14359,14 +14359,14 @@
       "neurology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.404Z"
   },
   {
     "id": "paleontology",
     "title": "Paleontology",
     "type": "Concepts",
     "category": "Biology / Paleontology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of past life through fossils and other evidence preserved in geological materials.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14381,14 +14381,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.404Z"
   },
   {
     "id": "lazarus-taxon",
     "title": "Lazarus taxon",
     "type": "Concepts",
     "category": "Biology / Paleontology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A taxon that disappears from the fossil record for an interval and subsequently reappears.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14403,14 +14403,14 @@
       "paleontology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.404Z"
   },
   {
     "id": "phylogenetics",
     "title": "Phylogenetics",
     "type": "Concepts",
     "category": "Biology / Phylogenetics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study and reconstruction of evolutionary relationships among organisms or genetic sequences.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14425,14 +14425,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.404Z"
   },
   {
     "id": "homoplasy",
     "title": "Homoplasy",
     "type": "Concepts",
     "category": "Biology / Phylogenetics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Similarity in a character that arose independently rather than through inheritance from a common ancestor bearing that character.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14447,14 +14447,14 @@
       "phylogenetics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.404Z"
   },
   {
     "id": "physiology",
     "title": "Physiology",
     "type": "Concepts",
     "category": "Biology / Physiology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of the functions and mechanisms of living organisms and their parts.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14469,14 +14469,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.404Z"
   },
   {
     "id": "hemoglobin",
     "title": "Hemoglobin",
     "type": "Concepts",
     "category": "Biology / Physiology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An iron-containing protein that transports oxygen in red blood cells of vertebrates and in various other organisms.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14491,14 +14491,14 @@
       "physiology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.405Z"
   },
   {
     "id": "stimulus",
     "title": "Stimulus",
     "type": "Concepts",
     "category": "Biology / Physiology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A detectable change in internal or external conditions capable of eliciting a biological response.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14513,14 +14513,14 @@
       "physiology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.405Z"
   },
   {
     "id": "exteroceptors",
     "title": "Exteroceptors",
     "type": "Concepts",
     "category": "Biology / Physiology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Sensory receptors that detect stimuli originating outside the body.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14535,14 +14535,14 @@
       "physiology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.405Z"
   },
   {
     "id": "chemoreceptor",
     "title": "Chemoreceptor",
     "type": "Concepts",
     "category": "Biology / Physiology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A receptor that detects chemical substances or changes in chemical composition.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14557,14 +14557,14 @@
       "physiology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.405Z"
   },
   {
     "id": "sensory-neurons",
     "title": "Sensory neurons",
     "type": "Concepts",
     "category": "Biology / Physiology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Neurons that convey information about stimuli toward the central nervous system or other processing circuits.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14579,14 +14579,14 @@
       "physiology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.405Z"
   },
   {
     "id": "transduction",
     "title": "Transduction",
     "type": "Concepts",
     "category": "Biology / Physiology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "In sensory physiology, conversion of a stimulus into an electrical or biochemical signal.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14601,14 +14601,14 @@
       "physiology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.405Z"
   },
   {
     "id": "rod-cell",
     "title": "Rod cell",
     "type": "Concepts",
     "category": "Biology / Physiology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A retinal photoreceptor specialized for vision under low-light conditions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14623,14 +14623,14 @@
       "physiology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.405Z"
   },
   {
     "id": "synergy",
     "title": "Synergy",
     "type": "Concepts",
     "category": "Biology / Physiology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An interaction in which combined effects exceed those expected from individual effects under a specified additive model.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14645,14 +14645,14 @@
       "physiology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.405Z"
   },
   {
     "id": "brain",
     "title": "Brain",
     "type": "Concepts",
     "category": "Biology / Physiology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The central organ of nervous-system integration in many animals, coordinating sensory processing, behavior and physiological regulation.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14667,14 +14667,14 @@
       "physiology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.405Z"
   },
   {
     "id": "temporal-lobe",
     "title": "Temporal lobe",
     "type": "Concepts",
     "category": "Biology / Physiology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A region of the cerebral hemisphere involved in auditory processing, memory and aspects of language and perception.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14689,14 +14689,14 @@
       "physiology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.405Z"
   },
   {
     "id": "cerebral-cortex",
     "title": "Cerebral cortex",
     "type": "Concepts",
     "category": "Biology / Physiology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The outer layer of cerebral gray matter involved in perception, cognition and voluntary movement.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14711,14 +14711,14 @@
       "physiology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.405Z"
   },
   {
     "id": "reproductive-biology",
     "title": "Reproductive biology",
     "type": "Concepts",
     "category": "Biology / Reproductive biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of biological mechanisms that enable organisms to produce offspring.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14733,14 +14733,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.405Z"
   },
   {
     "id": "biological-sex",
     "title": "Biological sex",
     "type": "Concepts",
     "category": "Biology / Reproductive biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A classification related to reproductive organization, including gamete type and associated developmental traits, which can vary among organisms.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14755,7 +14755,7 @@
       "reproductive-biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.405Z"
   },
   {
     "id": "gamete",
@@ -14784,7 +14784,7 @@
     "title": "Gestation",
     "type": "Concepts",
     "category": "Biology / Reproductive biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The period of development of an embryo or fetus within a parent before birth.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14799,14 +14799,14 @@
       "reproductive-biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.405Z"
   },
   {
     "id": "prenatal-development",
     "title": "Prenatal development",
     "type": "Concepts",
     "category": "Biology / Reproductive biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Development occurring before birth, including embryonic and fetal stages.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14821,14 +14821,14 @@
       "reproductive-biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.405Z"
   },
   {
     "id": "sexual-reproduction",
     "title": "Sexual reproduction",
     "type": "Concepts",
     "category": "Biology / Reproductive biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Reproduction involving genetic contributions from gametes or compatible reproductive cells, generally involving recombination.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14843,14 +14843,14 @@
       "reproductive-biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.405Z"
   },
   {
     "id": "anisogamy",
     "title": "Anisogamy",
     "type": "Concepts",
     "category": "Biology / Reproductive biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Sexual reproduction involving gametes of different sizes or forms.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14865,14 +14865,14 @@
       "reproductive-biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.405Z"
   },
   {
     "id": "isogamy",
     "title": "Isogamy",
     "type": "Concepts",
     "category": "Biology / Reproductive biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Sexual reproduction involving gametes of similar size and morphology.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14887,7 +14887,7 @@
       "reproductive-biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.405Z"
   },
   {
     "id": "taxonomy",
@@ -14916,7 +14916,7 @@
     "title": "Biological taxonomy",
     "type": "Concepts",
     "category": "Biology / Taxonomy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Science of identifying, naming and classifying organisms.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14931,14 +14931,14 @@
       "taxonomy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.405Z"
   },
   {
     "id": "linnaean-taxonomy",
     "title": "Linnaean taxonomy",
     "type": "Concepts",
     "category": "Biology / Taxonomy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A hierarchical classification tradition associated with Linnaeus, including binomial species nomenclature.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14953,7 +14953,7 @@
       "taxonomy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.405Z"
   },
   {
     "id": "binomial-nomenclature",
@@ -14982,7 +14982,7 @@
     "title": "Domain",
     "type": "Concepts",
     "category": "Biology / Taxonomy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A high-level taxonomic rank above kingdom in widely used biological classification systems.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -14997,14 +14997,14 @@
       "taxonomy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.405Z"
   },
   {
     "id": "three-domain-system",
     "title": "Three-domain system",
     "type": "Concepts",
     "category": "Biology / Taxonomy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A classification recognizing Bacteria, Archaea and Eukarya as three domains of cellular life.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15019,14 +15019,14 @@
       "taxonomy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.405Z"
   },
   {
     "id": "archaea",
     "title": "Archaea",
     "type": "Concepts",
     "category": "Biology / Taxonomy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A domain of prokaryotic organisms distinct from bacteria in molecular biology and evolutionary history.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15041,14 +15041,14 @@
       "taxonomy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.405Z"
   },
   {
     "id": "anaerobic-archaea",
     "title": "Anaerobic archaea",
     "type": "Concepts",
     "category": "Biology / Taxonomy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Archaea that grow without oxygen, including organisms for which oxygen is toxic.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15063,14 +15063,14 @@
       "taxonomy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.405Z"
   },
   {
     "id": "methanogens",
     "title": "Methanogens",
     "type": "Concepts",
     "category": "Biology / Taxonomy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Archaea that produce methane through metabolic pathways, typically under anaerobic conditions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15085,14 +15085,14 @@
       "taxonomy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.405Z"
   },
   {
     "id": "kingdom",
     "title": "Kingdom",
     "type": "Concepts",
     "category": "Biology / Taxonomy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A major taxonomic rank traditionally positioned below domain and above phylum.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15107,14 +15107,14 @@
       "taxonomy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.405Z"
   },
   {
     "id": "phylum",
     "title": "Phylum",
     "type": "Concepts",
     "category": "Biology / Taxonomy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A taxonomic rank below kingdom and above class, grouping related evolutionary lineages.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15129,14 +15129,14 @@
       "taxonomy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.405Z"
   },
   {
     "id": "taxonomic-class",
     "title": "Class",
     "type": "Concepts",
     "category": "Biology / Taxonomy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A taxonomic rank conventionally positioned below phylum and above order.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15151,14 +15151,14 @@
       "taxonomy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.405Z"
   },
   {
     "id": "chondrichthyes",
     "title": "Chondrichthyes",
     "type": "Concepts",
     "category": "Biology / Taxonomy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A vertebrate class comprising cartilaginous fishes, including sharks, rays and chimaeras.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15173,14 +15173,14 @@
       "taxonomy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.405Z"
   },
   {
     "id": "elasmobranchii",
     "title": "Elasmobranchii",
     "type": "Concepts",
     "category": "Biology / Taxonomy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A group of cartilaginous fishes comprising sharks and rays, including skates.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15195,14 +15195,14 @@
       "taxonomy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.405Z"
   },
   {
     "id": "holocephali",
     "title": "Holocephali",
     "type": "Concepts",
     "category": "Biology / Taxonomy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A group of cartilaginous fishes represented today by chimaeras.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15217,14 +15217,14 @@
       "taxonomy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.405Z"
   },
   {
     "id": "family",
     "title": "Family",
     "type": "Concepts",
     "category": "Biology / Taxonomy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A taxonomic rank conventionally positioned between order and genus.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15239,14 +15239,14 @@
       "taxonomy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.405Z"
   },
   {
     "id": "tribe",
     "title": "Tribe",
     "type": "Concepts",
     "category": "Biology / Taxonomy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An intermediate taxonomic rank commonly positioned between family or subfamily and genus.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15261,14 +15261,14 @@
       "taxonomy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.406Z"
   },
   {
     "id": "polyphyly",
     "title": "Polyphyly",
     "type": "Concepts",
     "category": "Biology / Taxonomy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Grouping organisms from separate evolutionary lineages without including their relevant most recent common ancestor.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15283,14 +15283,14 @@
       "taxonomy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.406Z"
   },
   {
     "id": "circumscription",
     "title": "Circumscription",
     "type": "Concepts",
     "category": "Biology / Taxonomy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Definition of the membership and boundaries of a taxonomic group.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15305,14 +15305,14 @@
       "taxonomy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.406Z"
   },
   {
     "id": "taxon",
     "title": "Taxon",
     "type": "Concepts",
     "category": "Biology / Taxonomy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A named or recognized group of organisms treated as a unit in biological classification.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15327,14 +15327,14 @@
       "taxonomy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.406Z"
   },
   {
     "id": "genus",
     "title": "Genus",
     "type": "Concepts",
     "category": "Biology / Taxonomy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A taxonomic rank above species, grouping one or more related species.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15349,14 +15349,14 @@
       "taxonomy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.406Z"
   },
   {
     "id": "species",
     "title": "Species",
     "type": "Concepts",
     "category": "Biology / Taxonomy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A fundamental unit of biological classification, delimited using criteria such as reproductive isolation, lineage independence or diagnosability.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15371,7 +15371,7 @@
       "taxonomy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.406Z"
   },
   {
     "id": "clade",
@@ -15400,7 +15400,7 @@
     "title": "Tissue biology",
     "type": "Concepts",
     "category": "Biology / Tissue biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of organized groups of cells and extracellular components that perform biological functions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15415,14 +15415,14 @@
       "biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.406Z"
   },
   {
     "id": "extracellular-matrix",
     "title": "Extracellular matrix",
     "type": "Concepts",
     "category": "Biology / Tissue biology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A network of molecules outside cells that provides structural support and regulates cellular behavior.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15437,7 +15437,7 @@
       "tissue-biology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.406Z"
   },
   {
     "id": "chemistry",
@@ -15465,7 +15465,7 @@
     "title": "Analytical chemistry",
     "type": "Concepts",
     "category": "Chemistry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of methods for identifying and quantifying chemical substances.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15479,14 +15479,14 @@
       "chemistry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.406Z"
   },
   {
     "id": "structural-chemistry",
     "title": "Structural chemistry",
     "type": "Concepts",
     "category": "Chemistry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of the spatial arrangement of atoms and its relationship to chemical properties.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15500,14 +15500,14 @@
       "chemistry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.406Z"
   },
   {
     "id": "materials-science",
     "title": "Materials science",
     "type": "Concepts",
     "category": "Chemistry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of relationships among material composition, structure, processing, properties and performance.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15521,14 +15521,14 @@
       "chemistry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.406Z"
   },
   {
     "id": "chemical-impurity",
     "title": "Chemical impurity",
     "type": "Concepts",
     "category": "Chemistry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A substance present in a material other than its intended principal chemical components.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15542,14 +15542,14 @@
       "chemistry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.406Z"
   },
   {
     "id": "amorphous-solid",
     "title": "Amorphous solid",
     "type": "Concepts",
     "category": "Chemistry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A solid lacking long-range periodic atomic or molecular order.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15563,14 +15563,14 @@
       "chemistry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.406Z"
   },
   {
     "id": "biochemistry",
     "title": "Biochemistry",
     "type": "Concepts",
     "category": "Chemistry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of the chemical substances and reactions underlying living systems.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15584,14 +15584,14 @@
       "chemistry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.406Z"
   },
   {
     "id": "atomic-chemistry",
     "title": "Atomic chemistry",
     "type": "Concepts",
     "category": "Chemistry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of atomic structure and properties as they relate to chemical behavior.",
     "body": "",
     "notes": "Original or normalized terminology retained; intended meaning needs confirmation.",
     "tags": [
@@ -15605,14 +15605,14 @@
       "chemistry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.406Z"
   },
   {
     "id": "solvation",
     "title": "Solvation",
     "type": "Concepts",
     "category": "Chemistry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Interaction and stabilization of dissolved particles by surrounding solvent molecules.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15626,14 +15626,14 @@
       "chemistry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.406Z"
   },
   {
     "id": "crystallography",
     "title": "Crystallography",
     "type": "Concepts",
     "category": "Chemistry / Crystallography",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of crystalline structures and their atomic arrangements.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15648,14 +15648,14 @@
       "chemistry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.406Z"
   },
   {
     "id": "cubic-crystal-system",
     "title": "Cubic crystal system",
     "type": "Concepts",
     "category": "Chemistry / Crystallography",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A crystal system characterized by cubic symmetry and conventional unit-cell axes of equal length at right angles.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15670,14 +15670,14 @@
       "crystallography"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.406Z"
   },
   {
     "id": "crystal-system",
     "title": "Crystal system",
     "type": "Concepts",
     "category": "Chemistry / Crystallography",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A category of crystalline symmetry based on characteristic rotational symmetry and related geometric properties.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15692,14 +15692,14 @@
       "crystallography"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.406Z"
   },
   {
     "id": "crystallographic-point-group",
     "title": "Crystallographic point group",
     "type": "Concepts",
     "category": "Chemistry / Crystallography",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A group of symmetry operations fixing a point and compatible with a periodic crystal lattice.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15714,14 +15714,14 @@
       "crystallography"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.406Z"
   },
   {
     "id": "organic-chemistry",
     "title": "Organic chemistry",
     "type": "Concepts",
     "category": "Chemistry / Organic chemistry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of carbon-containing compounds, especially their structures, reactions and synthesis.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15736,14 +15736,14 @@
       "chemistry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.406Z"
   },
   {
     "id": "functional-group",
     "title": "Functional group",
     "type": "Concepts",
     "category": "Chemistry / Organic chemistry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A characteristic atom or group of atoms responsible for recurring chemical properties of molecules.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15758,14 +15758,14 @@
       "organic-chemistry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.406Z"
   },
   {
     "id": "substituent",
     "title": "Substituent",
     "type": "Concepts",
     "category": "Chemistry / Organic chemistry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An atom or group replacing a hydrogen atom or another group in a parent molecular structure.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15780,14 +15780,14 @@
       "organic-chemistry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.406Z"
   },
   {
     "id": "moiety",
     "title": "Moiety",
     "type": "Concepts",
     "category": "Chemistry / Organic chemistry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A distinct structural portion of a molecule, not necessarily an independently existing substance.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15802,14 +15802,14 @@
       "organic-chemistry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.406Z"
   },
   {
     "id": "hydrocarbon",
     "title": "Hydrocarbon",
     "type": "Concepts",
     "category": "Chemistry / Organic chemistry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A compound consisting exclusively of carbon and hydrogen.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15824,14 +15824,14 @@
       "organic-chemistry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.406Z"
   },
   {
     "id": "inorganic-chemistry",
     "title": "Inorganic chemistry",
     "type": "Concepts",
     "category": "Chemistry / Inorganic chemistry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of inorganic substances, including metals, salts, minerals and coordination compounds.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15846,14 +15846,14 @@
       "chemistry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.406Z"
   },
   {
     "id": "biomineralization",
     "title": "Biomineralization",
     "type": "Concepts",
     "category": "Chemistry / Inorganic chemistry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Formation of mineral structures through biological processes, such as bone or shell production.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15868,14 +15868,14 @@
       "inorganic-chemistry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.406Z"
   },
   {
     "id": "silicate",
     "title": "Silicate",
     "type": "Concepts",
     "category": "Chemistry / Inorganic chemistry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A compound or structural unit containing silicon and oxygen, commonly based on silicon-oxygen tetrahedra.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15890,14 +15890,14 @@
       "inorganic-chemistry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.406Z"
   },
   {
     "id": "physical-chemistry",
     "title": "Physical chemistry",
     "type": "Concepts",
     "category": "Chemistry / Physical chemistry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Application of physical principles to chemical systems, including thermodynamics, kinetics and molecular structure.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15912,14 +15912,14 @@
       "chemistry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.406Z"
   },
   {
     "id": "supercritical-fluid",
     "title": "Supercritical fluid",
     "type": "Concepts",
     "category": "Chemistry / Physical chemistry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A substance above its critical temperature and pressure, where distinct liquid and gas phases no longer exist.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15934,14 +15934,14 @@
       "physical-chemistry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.407Z"
   },
   {
     "id": "quantum-chemistry",
     "title": "Quantum chemistry",
     "type": "Concepts",
     "category": "Chemistry / Quantum chemistry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Application of quantum mechanics to chemical structure, bonding and reactions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15956,14 +15956,14 @@
       "chemistry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.407Z"
   },
   {
     "id": "photoelectric-effect",
     "title": "Photoelectric effect",
     "type": "Concepts",
     "category": "Chemistry / Quantum chemistry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Emission of electrons from a material following absorption of electromagnetic radiation of sufficient photon energy.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -15978,7 +15978,7 @@
       "quantum-chemistry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.407Z"
   },
   {
     "id": "earth-science",
@@ -16006,7 +16006,7 @@
     "title": "Oceanography",
     "type": "Concepts",
     "category": "Earth Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Scientific study of oceans, including their physical, chemical, geological and biological processes.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16020,14 +16020,14 @@
       "earth-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.407Z"
   },
   {
     "id": "atmosphere",
     "title": "Atmosphere",
     "type": "Concepts",
     "category": "Earth Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The gaseous envelope surrounding a celestial body, retained principally by gravity.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16041,7 +16041,7 @@
       "earth-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.407Z"
   },
   {
     "id": "carbon-cycle",
@@ -16069,7 +16069,7 @@
     "title": "Geology",
     "type": "Concepts",
     "category": "Earth Science / Geology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of Earth's materials, structure, history and physical processes.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16084,14 +16084,14 @@
       "earth-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.407Z"
   },
   {
     "id": "bedrock",
     "title": "Bedrock",
     "type": "Concepts",
     "category": "Earth Science / Geology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Consolidated rock underlying soil, sediment or other unconsolidated surface materials.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16106,14 +16106,14 @@
       "geology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.407Z"
   },
   {
     "id": "weathering",
     "title": "Weathering",
     "type": "Concepts",
     "category": "Earth Science / Geology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Physical, chemical or biological breakdown and alteration of materials at or near Earth's surface.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16128,14 +16128,14 @@
       "geology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.407Z"
   },
   {
     "id": "soil-science",
     "title": "Soil science",
     "type": "Concepts",
     "category": "Earth Science / Soil science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of soil formation, classification, properties and ecological functions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16150,14 +16150,14 @@
       "earth-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.407Z"
   },
   {
     "id": "pore-space-in-soil",
     "title": "Pore space in soil",
     "type": "Concepts",
     "category": "Earth Science / Soil science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The volume between soil particles and aggregates occupied by air, water or other fluids.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16172,7 +16172,7 @@
       "soil-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.407Z"
   },
   {
     "id": "physics",
@@ -16200,7 +16200,7 @@
     "title": "Acoustics",
     "type": "Concepts",
     "category": "Physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of sound, mechanical waves and their generation, transmission and detection.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16214,14 +16214,14 @@
       "physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.407Z"
   },
   {
     "id": "gravity",
     "title": "Gravity",
     "type": "Concepts",
     "category": "Physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The interaction associated with mass and energy, described in general relativity through spacetime curvature.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16235,14 +16235,14 @@
       "physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.407Z"
   },
   {
     "id": "self-gravitation",
     "title": "Self-gravitation",
     "type": "Concepts",
     "category": "Physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Gravitational attraction among the constituent parts of a physical system.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16256,14 +16256,14 @@
       "physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.407Z"
   },
   {
     "id": "physics-analysis",
     "title": "Analysis",
     "type": "Concepts",
     "category": "Physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Application of mathematical models and empirical reasoning to understand physical systems.",
     "body": "",
     "notes": "Original or normalized terminology retained; intended meaning needs confirmation.",
     "tags": [
@@ -16277,14 +16277,14 @@
       "physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.407Z"
   },
   {
     "id": "dimensional-analysis",
     "title": "Dimensional analysis",
     "type": "Concepts",
     "category": "Physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Use of physical dimensions and units to check equations and derive relationships among quantities.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16298,14 +16298,14 @@
       "physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.407Z"
   },
   {
     "id": "theoretical-physics",
     "title": "Theoretical physics",
     "type": "Concepts",
     "category": "Physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Development of mathematical models and principles explaining and predicting physical phenomena.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16319,14 +16319,14 @@
       "physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.407Z"
   },
   {
     "id": "quantum-field-theory",
     "title": "Quantum field theory",
     "type": "Concepts",
     "category": "Physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A framework combining quantum mechanics and field theory in which particles arise as excitations of quantum fields.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16340,14 +16340,14 @@
       "physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.407Z"
   },
   {
     "id": "astrophysics",
     "title": "Astrophysics",
     "type": "Concepts",
     "category": "Physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Application of physical principles to celestial objects and cosmic phenomena.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16361,7 +16361,7 @@
       "physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T01:42:27.407Z"
   },
   {
     "id": "biophysics",
