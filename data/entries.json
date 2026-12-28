@@ -1,1 +1,1856 @@
-[]
+[
+  {
+    "id": "thales",
+    "title": "Thales",
+    "type": "People",
+    "category": "Philosophy",
+    "summary": "Early Greek natural philosopher who sought natural explanations and contributed to geometry.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Philosophy"
+    ],
+    "year": -624,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "socrates",
+    "title": "Socrates",
+    "type": "People",
+    "category": "Philosophy",
+    "summary": "Developed questioning as a method of ethical and philosophical inquiry.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Philosophy"
+    ],
+    "year": -470,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "hippocrates",
+    "title": "Hippocrates",
+    "type": "People",
+    "category": "Medicine",
+    "summary": "Associated with the Hippocratic tradition of systematic clinical observation and natural explanations of disease.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Medicine"
+    ],
+    "year": -460,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "plato",
+    "title": "Plato",
+    "type": "People",
+    "category": "Philosophy",
+    "summary": "Founded the Academy and developed influential theories of knowledge, justice and Forms.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Philosophy"
+    ],
+    "year": -428,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "eudoxus-of-cnidus",
+    "title": "Eudoxus of Cnidus",
+    "type": "People",
+    "category": "Mathematics",
+    "summary": "Developed a theory of proportions and geometric models of planetary motion.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Mathematics"
+    ],
+    "year": -408,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "aristotle",
+    "title": "Aristotle",
+    "type": "People",
+    "category": "Philosophy",
+    "summary": "Systematized logic, biology, ethics and natural philosophy.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Philosophy"
+    ],
+    "year": -384,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "archimedes",
+    "title": "Archimedes",
+    "type": "People",
+    "category": "Mathematics",
+    "summary": "Advanced geometry, mechanics, hydrostatics and the mathematics of levers.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Mathematics"
+    ],
+    "year": -287,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "eratosthenes",
+    "title": "Eratosthenes",
+    "type": "People",
+    "category": "Geography",
+    "summary": "Estimated Earth's circumference using geometry and differences in solar angles.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Geography"
+    ],
+    "year": -276,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "galen",
+    "title": "Galen",
+    "type": "People",
+    "category": "Medicine",
+    "summary": "Systematized ancient anatomy and physiology, shaping medicine for centuries.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Medicine"
+    ],
+    "year": 129,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "jabir-ibn-hayyan",
+    "title": "Jabir ibn Hayyan",
+    "type": "People",
+    "category": "Chemistry",
+    "summary": "Associated with an influential Arabic alchemical corpus emphasizing substances and laboratory procedures; authorship and dates are disputed.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Chemistry"
+    ],
+    "year": 721,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "al-razi",
+    "title": "Al-Razi",
+    "type": "People",
+    "category": "Medicine",
+    "summary": "Persian physician and chemist who distinguished smallpox from measles and emphasized clinical observation.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Medicine"
+    ],
+    "year": 865,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "ibn-al-haytham",
+    "title": "Ibn al-Haytham",
+    "type": "People",
+    "category": "Physics",
+    "summary": "Advanced experimental optics and explained vision through light entering the eye.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Physics"
+    ],
+    "year": 965,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "al-biruni",
+    "title": "Al-Biruni",
+    "type": "People",
+    "category": "Astronomy",
+    "summary": "Advanced geodesy, astronomy and comparative study of cultures.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Astronomy"
+    ],
+    "year": 973,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "avicenna",
+    "title": "Avicenna",
+    "type": "People",
+    "category": "Medicine",
+    "summary": "Authored the Canon of Medicine and influential philosophical works.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Medicine"
+    ],
+    "year": 980,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "albertus-magnus",
+    "title": "Albertus Magnus",
+    "type": "People",
+    "category": "Natural philosophy",
+    "summary": "Integrated Aristotelian natural philosophy into medieval scholarship and studied plants and animals.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Natural philosophy"
+    ],
+    "year": 1200,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "theodoric-of-freiberg",
+    "title": "Theodoric of Freiberg",
+    "type": "People",
+    "category": "Physics",
+    "summary": "Explained primary and secondary rainbows through refraction and internal reflection in water droplets.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Physics"
+    ],
+    "year": 1250,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "leonardo-da-vinci",
+    "title": "Leonardo da Vinci",
+    "type": "People",
+    "category": "Engineering",
+    "summary": "Combined art, anatomy, mechanics and engineering through detailed observational notebooks.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Engineering"
+    ],
+    "year": 1452,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "nicolaus-copernicus",
+    "title": "Nicolaus Copernicus",
+    "type": "People",
+    "category": "Astronomy",
+    "summary": "Developed a heliocentric model of planetary motion.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Astronomy"
+    ],
+    "year": 1473,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "michelangelo",
+    "title": "Michelangelo",
+    "type": "People",
+    "category": "Art",
+    "summary": "Transformative Renaissance sculptor, painter and architect whose work exemplified anatomical understanding.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Art"
+    ],
+    "year": 1475,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "paracelsus",
+    "title": "Paracelsus",
+    "type": "People",
+    "category": "Medicine",
+    "summary": "Promoted chemical remedies and the principle that toxicity depends on dose.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Medicine"
+    ],
+    "year": 1493,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "pierre-belon",
+    "title": "Pierre Belon",
+    "type": "People",
+    "category": "Biology",
+    "summary": "Compared bird and human skeletons, contributing to comparative anatomy.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Biology"
+    ],
+    "year": 1517,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "william-gilbert",
+    "title": "William Gilbert",
+    "type": "People",
+    "category": "Physics",
+    "summary": "Investigated magnetism experimentally and argued that Earth behaves like a magnet.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Physics"
+    ],
+    "year": 1544,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "santorio-santorio",
+    "title": "Santorio Santorio",
+    "type": "People",
+    "category": "Medicine",
+    "summary": "Pioneered quantitative physiology through measurements of body weight and metabolism.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Medicine"
+    ],
+    "year": 1561,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "galileo-galilei",
+    "title": "Galileo Galilei",
+    "type": "People",
+    "category": "Physics",
+    "summary": "Advanced experimental mechanics and telescopic astronomy, supporting heliocentrism.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Physics"
+    ],
+    "year": 1564,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "johannes-kepler",
+    "title": "Johannes Kepler",
+    "type": "People",
+    "category": "Astronomy",
+    "summary": "Formulated three laws of planetary motion.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Astronomy"
+    ],
+    "year": 1571,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "william-harvey",
+    "title": "William Harvey",
+    "type": "People",
+    "category": "Medicine",
+    "summary": "Demonstrated systemic blood circulation driven by the heart.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Medicine"
+    ],
+    "year": 1578,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "marin-mersenne",
+    "title": "Marin Mersenne",
+    "type": "People",
+    "category": "Mathematics",
+    "summary": "Studied acoustics and prime numbers and connected European scientific correspondents.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Mathematics"
+    ],
+    "year": 1588,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "rene-descartes",
+    "title": "René Descartes",
+    "type": "People",
+    "category": "Philosophy",
+    "summary": "Developed analytic geometry and influential rationalist philosophy.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Philosophy"
+    ],
+    "year": 1596,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "john-graunt",
+    "title": "John Graunt",
+    "type": "People",
+    "category": "Demography",
+    "summary": "Analyzed mortality records, laying foundations for demography and vital statistics.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Demography"
+    ],
+    "year": 1620,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "blaise-pascal",
+    "title": "Blaise Pascal",
+    "type": "People",
+    "category": "Mathematics",
+    "summary": "Contributed to probability, fluid pressure and philosophical theology.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Mathematics"
+    ],
+    "year": 1623,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "robert-boyle",
+    "title": "Robert Boyle",
+    "type": "People",
+    "category": "Chemistry",
+    "summary": "Advanced experimental chemistry and established the pressure-volume relationship of gases.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Chemistry"
+    ],
+    "year": 1627,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "christiaan-huygens",
+    "title": "Christiaan Huygens",
+    "type": "People",
+    "category": "Physics",
+    "summary": "Developed wave theory of light, pendulum clocks and studies of planetary rings.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Physics"
+    ],
+    "year": 1629,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "henning-brand",
+    "title": "Henning Brand",
+    "type": "People",
+    "category": "Chemistry",
+    "summary": "Discovered phosphorus through experiments with urine; birth year is approximate.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Chemistry"
+    ],
+    "year": 1630,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "robert-hooke",
+    "title": "Robert Hooke",
+    "type": "People",
+    "category": "Physics",
+    "summary": "Described cells in cork, studied elasticity and advanced microscopy.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Physics"
+    ],
+    "year": 1635,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "nicolas-steno",
+    "title": "Nicolas Steno",
+    "type": "People",
+    "category": "Geology",
+    "summary": "Established principles of stratigraphy and explained fossils as remains of organisms.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Geology"
+    ],
+    "year": 1638,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "isaac-newton",
+    "title": "Isaac Newton",
+    "type": "People",
+    "category": "Physics",
+    "summary": "Formulated laws of motion and universal gravitation and developed calculus and optics.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Physics"
+    ],
+    "year": 1643,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "edmond-halley",
+    "title": "Edmond Halley",
+    "type": "People",
+    "category": "Astronomy",
+    "summary": "Predicted the return of the comet bearing his name and supported Newton's work.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Astronomy"
+    ],
+    "year": 1656,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "benjamin-franklin",
+    "title": "Benjamin Franklin",
+    "type": "People",
+    "category": "Physics",
+    "summary": "Investigated electricity and lightning and developed the lightning rod.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Physics"
+    ],
+    "year": 1706,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "carl-linnaeus",
+    "title": "Carl Linnaeus",
+    "type": "People",
+    "category": "Biology",
+    "summary": "Standardized binomial nomenclature and hierarchical biological classification.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Biology"
+    ],
+    "year": 1707,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "gilbert-white",
+    "title": "Gilbert White",
+    "type": "People",
+    "category": "Ecology",
+    "summary": "Pioneered detailed long-term observations of local natural history.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Ecology"
+    ],
+    "year": 1720,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "james-hutton",
+    "title": "James Hutton",
+    "type": "People",
+    "category": "Geology",
+    "summary": "Developed ideas of deep geological time and gradual geological processes.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Geology"
+    ],
+    "year": 1726,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "joseph-black",
+    "title": "Joseph Black",
+    "type": "People",
+    "category": "Chemistry",
+    "summary": "Identified carbon dioxide and investigated latent and specific heat.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Chemistry"
+    ],
+    "year": 1728,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "joseph-priestley",
+    "title": "Joseph Priestley",
+    "type": "People",
+    "category": "Chemistry",
+    "summary": "Isolated oxygen independently and investigated gases.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Chemistry"
+    ],
+    "year": 1733,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "antoine-lavoisier",
+    "title": "Antoine Lavoisier",
+    "type": "People",
+    "category": "Chemistry",
+    "summary": "Established quantitative chemistry and explained combustion using oxygen.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Chemistry"
+    ],
+    "year": 1743,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "alessandro-volta",
+    "title": "Alessandro Volta",
+    "type": "People",
+    "category": "Physics",
+    "summary": "Invented the voltaic pile, an early continuous electric battery.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Physics"
+    ],
+    "year": 1745,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "daniel-rutherford",
+    "title": "Daniel Rutherford",
+    "type": "People",
+    "category": "Chemistry",
+    "summary": "Identified nitrogen as a distinct component of air.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Chemistry"
+    ],
+    "year": 1749,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "alexander-von-humboldt",
+    "title": "Alexander von Humboldt",
+    "type": "People",
+    "category": "Ecology",
+    "summary": "Linked climate, geography and vegetation, helping establish biogeography.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Ecology"
+    ],
+    "year": 1769,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "hans-christian-rsted",
+    "title": "Hans Christian Ørsted",
+    "type": "People",
+    "category": "Physics",
+    "summary": "Discovered that electric currents produce magnetic effects.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Physics"
+    ],
+    "year": 1777,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "humphry-davy",
+    "title": "Humphry Davy",
+    "type": "People",
+    "category": "Chemistry",
+    "summary": "Used electrolysis to isolate elements and developed a miners' safety lamp.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Chemistry"
+    ],
+    "year": 1778,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "michael-faraday",
+    "title": "Michael Faraday",
+    "type": "People",
+    "category": "Physics",
+    "summary": "Discovered electromagnetic induction and advanced electrochemistry.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Physics"
+    ],
+    "year": 1791,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "sadi-carnot",
+    "title": "Sadi Carnot",
+    "type": "People",
+    "category": "Physics",
+    "summary": "Established theoretical foundations of heat engines and thermodynamics.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Physics"
+    ],
+    "year": 1796,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "charles-lyell",
+    "title": "Charles Lyell",
+    "type": "People",
+    "category": "Geology",
+    "summary": "Popularized explanations of geological change through observable natural processes.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Geology"
+    ],
+    "year": 1797,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "matthias-schleiden",
+    "title": "Matthias Schleiden",
+    "type": "People",
+    "category": "Biology",
+    "summary": "Argued that plants consist of cells, contributing to cell theory.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Biology"
+    ],
+    "year": 1804,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "louis-agassiz",
+    "title": "Louis Agassiz",
+    "type": "People",
+    "category": "Geology",
+    "summary": "Advanced evidence for past glaciation and studied fossil fishes.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Geology"
+    ],
+    "year": 1807,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "charles-darwin",
+    "title": "Charles Darwin",
+    "type": "People",
+    "category": "Evolution",
+    "summary": "Developed evolution by natural selection and common descent.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Evolution"
+    ],
+    "year": 1809,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "theodor-schwann",
+    "title": "Theodor Schwann",
+    "type": "People",
+    "category": "Biology",
+    "summary": "Extended cell theory to animals and studied nerve cells.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Biology"
+    ],
+    "year": 1810,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "john-snow",
+    "title": "John Snow",
+    "type": "People",
+    "category": "Medicine",
+    "summary": "Used epidemiological evidence to link cholera transmission to contaminated water.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Medicine"
+    ],
+    "year": 1813,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "george-boole",
+    "title": "George Boole",
+    "type": "People",
+    "category": "Mathematics",
+    "summary": "Developed Boolean algebra, foundational to formal logic and digital computing.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Mathematics"
+    ],
+    "year": 1815,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "james-prescott-joule",
+    "title": "James Prescott Joule",
+    "type": "People",
+    "category": "Physics",
+    "summary": "Established the mechanical equivalent of heat and advanced energy conservation.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Physics"
+    ],
+    "year": 1818,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "ignaz-semmelweis",
+    "title": "Ignaz Semmelweis",
+    "type": "People",
+    "category": "Medicine",
+    "summary": "Demonstrated that hand disinfection dramatically reduced puerperal fever.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Medicine"
+    ],
+    "year": 1818,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "gregor-mendel",
+    "title": "Gregor Mendel",
+    "type": "People",
+    "category": "Genetics",
+    "summary": "Discovered foundational patterns of inheritance through pea experiments.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Genetics"
+    ],
+    "year": 1822,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "lord-kelvin",
+    "title": "Lord Kelvin",
+    "type": "People",
+    "category": "Physics",
+    "summary": "Developed absolute temperature scale and contributed to thermodynamics.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Physics"
+    ],
+    "year": 1824,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "camillo-golgi",
+    "title": "Camillo Golgi",
+    "type": "People",
+    "category": "Neuroscience",
+    "summary": "Developed silver staining of neurons and identified the Golgi apparatus.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Neuroscience"
+    ],
+    "year": 1843,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "j-j-thomson",
+    "title": "J. J. Thomson",
+    "type": "People",
+    "category": "Physics",
+    "summary": "Discovered the electron through cathode-ray experiments.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Physics"
+    ],
+    "year": 1856,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "sigmund-freud",
+    "title": "Sigmund Freud",
+    "type": "People",
+    "category": "Psychology",
+    "summary": "Founded psychoanalysis; many specific theories remain scientifically contested.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Psychology"
+    ],
+    "year": 1856,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "konstantin-tsiolkovsky",
+    "title": "Konstantin Tsiolkovsky",
+    "type": "People",
+    "category": "Astronautics",
+    "summary": "Developed theoretical foundations of rocket propulsion and spaceflight.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Astronautics"
+    ],
+    "year": 1857,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "max-planck",
+    "title": "Max Planck",
+    "type": "People",
+    "category": "Physics",
+    "summary": "Introduced energy quantization, initiating quantum theory.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Physics"
+    ],
+    "year": 1858,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "william-bateson",
+    "title": "William Bateson",
+    "type": "People",
+    "category": "Genetics",
+    "summary": "Promoted Mendelian inheritance and introduced the term genetics.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Genetics"
+    ],
+    "year": 1861,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "marie-curie",
+    "title": "Marie Curie",
+    "type": "People",
+    "category": "Physics",
+    "summary": "Pioneered radioactivity research and discovered polonium and radium with Pierre Curie.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Physics"
+    ],
+    "year": 1867,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "henrietta-swan-leavitt",
+    "title": "Henrietta Swan Leavitt",
+    "type": "People",
+    "category": "Astronomy",
+    "summary": "Discovered the Cepheid period-luminosity relation, enabling cosmic distance measurements.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Astronomy"
+    ],
+    "year": 1868,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "ernest-rutherford",
+    "title": "Ernest Rutherford",
+    "type": "People",
+    "category": "Physics",
+    "summary": "Established the nuclear model of the atom and advanced radioactivity research.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Physics"
+    ],
+    "year": 1871,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "vesto-slipher",
+    "title": "Vesto Slipher",
+    "type": "People",
+    "category": "Astronomy",
+    "summary": "Measured galaxy spectral shifts that helped establish evidence for cosmic expansion.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Astronomy"
+    ],
+    "year": 1875,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "albert-einstein",
+    "title": "Albert Einstein",
+    "type": "People",
+    "category": "Physics",
+    "summary": "Developed special and general relativity and explained the photoelectric effect.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Physics"
+    ],
+    "year": 1879,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "robert-goddard",
+    "title": "Robert Goddard",
+    "type": "People",
+    "category": "Astronautics",
+    "summary": "Pioneered liquid-fueled rockets.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Astronautics"
+    ],
+    "year": 1882,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "niels-bohr",
+    "title": "Niels Bohr",
+    "type": "People",
+    "category": "Physics",
+    "summary": "Developed a quantized atomic model and shaped quantum mechanics.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Physics"
+    ],
+    "year": 1885,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "julian-huxley",
+    "title": "Julian Huxley",
+    "type": "People",
+    "category": "Evolution",
+    "summary": "Helped synthesize Darwinian evolution and genetics and promoted conservation.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Evolution"
+    ],
+    "year": 1887,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "edwin-hubble",
+    "title": "Edwin Hubble",
+    "type": "People",
+    "category": "Astronomy",
+    "summary": "Established the extragalactic nature of many nebulae and documented the distance-redshift relation.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Astronomy"
+    ],
+    "year": 1889,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "louis-leakey",
+    "title": "Louis Leakey",
+    "type": "People",
+    "category": "Paleoanthropology",
+    "summary": "Advanced research into African human origins and supported primate field studies.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Paleoanthropology"
+    ],
+    "year": 1903,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "john-von-neumann",
+    "title": "John von Neumann",
+    "type": "People",
+    "category": "Mathematics",
+    "summary": "Advanced game theory, quantum mathematics and stored-program computer architecture.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Mathematics"
+    ],
+    "year": 1903,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "j-robert-oppenheimer",
+    "title": "J. Robert Oppenheimer",
+    "type": "People",
+    "category": "Physics",
+    "summary": "Contributed to theoretical physics and directed the Los Alamos laboratory during the Manhattan Project.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Physics"
+    ],
+    "year": 1904,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "donald-hebb",
+    "title": "Donald Hebb",
+    "type": "People",
+    "category": "Neuroscience",
+    "summary": "Proposed influential mechanisms linking synaptic plasticity and learning.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Neuroscience"
+    ],
+    "year": 1904,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "rachel-carson",
+    "title": "Rachel Carson",
+    "type": "People",
+    "category": "Ecology",
+    "summary": "Documented ecological harms of pesticides and helped catalyze modern environmentalism.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Ecology"
+    ],
+    "year": 1907,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "peter-scott",
+    "title": "Peter Scott",
+    "type": "People",
+    "category": "Conservation",
+    "summary": "Helped found WWF and advanced wetland and wildlife conservation.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Conservation"
+    ],
+    "year": 1909,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "william-shockley",
+    "title": "William Shockley",
+    "type": "People",
+    "category": "Engineering",
+    "summary": "Co-invented the transistor; later promoted scientifically discredited eugenic claims.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Engineering"
+    ],
+    "year": 1910,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "alan-turing",
+    "title": "Alan Turing",
+    "type": "People",
+    "category": "Computer science",
+    "summary": "Formalized computation and contributed to cryptanalysis and early artificial intelligence.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Computer science"
+    ],
+    "year": 1912,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "wernher-von-braun",
+    "title": "Wernher von Braun",
+    "type": "People",
+    "category": "Astronautics",
+    "summary": "Led major rocket development programs, including Saturn V; his earlier Nazi-era work involved forced labor.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Astronautics"
+    ],
+    "year": 1912,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "mary-leakey",
+    "title": "Mary Leakey",
+    "type": "People",
+    "category": "Paleoanthropology",
+    "summary": "Discovered important hominin fossils and led excavations of the Laetoli footprints.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Paleoanthropology"
+    ],
+    "year": 1913,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "richard-feynman",
+    "title": "Richard Feynman",
+    "type": "People",
+    "category": "Physics",
+    "summary": "Advanced quantum electrodynamics and introduced Feynman diagrams.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Physics"
+    ],
+    "year": 1918,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "thomas-kuhn",
+    "title": "Thomas Kuhn",
+    "type": "People",
+    "category": "Philosophy",
+    "summary": "Analyzed scientific revolutions and popularized the concept of paradigm shifts.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Philosophy"
+    ],
+    "year": 1922,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "jack-kilby",
+    "title": "Jack Kilby",
+    "type": "People",
+    "category": "Engineering",
+    "summary": "Co-pioneered the integrated circuit.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Engineering"
+    ],
+    "year": 1923,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "david-attenborough",
+    "title": "David Attenborough",
+    "type": "People",
+    "category": "Conservation",
+    "summary": "Brought natural history and biodiversity conservation to global audiences through documentaries.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Conservation"
+    ],
+    "year": 1926,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "paul-baran",
+    "title": "Paul Baran",
+    "type": "People",
+    "category": "Computer science",
+    "summary": "Developed distributed communications and packet-switching concepts.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Computer science"
+    ],
+    "year": 1926,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "vera-rubin",
+    "title": "Vera Rubin",
+    "type": "People",
+    "category": "Astronomy",
+    "summary": "Measured galaxy rotation curves that provided compelling evidence for dark matter.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Astronomy"
+    ],
+    "year": 1928,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "eric-kandel",
+    "title": "Eric Kandel",
+    "type": "People",
+    "category": "Neuroscience",
+    "summary": "Investigated cellular and molecular mechanisms of memory.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Neuroscience"
+    ],
+    "year": 1929,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "peter-higgs",
+    "title": "Peter Higgs",
+    "type": "People",
+    "category": "Physics",
+    "summary": "Co-developed the mechanism explaining elementary particle masses associated with the Higgs boson.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Physics"
+    ],
+    "year": 1929,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "bob-kahn",
+    "title": "Bob Kahn",
+    "type": "People",
+    "category": "Computer science",
+    "summary": "Co-designed TCP/IP and advanced open-architecture networking.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Computer science"
+    ],
+    "year": 1938,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "rudolf-jaenisch",
+    "title": "Rudolf Jaenisch",
+    "type": "People",
+    "category": "Genetics",
+    "summary": "Pioneered transgenic mice and research on epigenetics and cellular reprogramming.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Genetics"
+    ],
+    "year": 1942,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "vint-cerf",
+    "title": "Vint Cerf",
+    "type": "People",
+    "category": "Computer science",
+    "summary": "Co-designed TCP/IP, foundational protocols of the internet.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Computer science"
+    ],
+    "year": 1943,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "richard-leakey",
+    "title": "Richard Leakey",
+    "type": "People",
+    "category": "Paleoanthropology",
+    "summary": "Led discoveries of African hominin fossils and advanced wildlife conservation.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Paleoanthropology"
+    ],
+    "year": 1944,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "edward-witten",
+    "title": "Edward Witten",
+    "type": "People",
+    "category": "Physics",
+    "summary": "Made foundational contributions to string theory, mathematical physics and topology.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Physics"
+    ],
+    "year": 1951,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "tim-berners-lee",
+    "title": "Tim Berners-Lee",
+    "type": "People",
+    "category": "Computer science",
+    "summary": "Invented the World Wide Web and its foundational standards.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Computer science"
+    ],
+    "year": 1955,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "jennifer-doudna",
+    "title": "Jennifer Doudna",
+    "type": "People",
+    "category": "Genetics",
+    "summary": "Co-developed CRISPR-Cas9 as a programmable genome-editing technology.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Genetics"
+    ],
+    "year": 1964,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": "adam-riess",
+    "title": "Adam Riess",
+    "type": "People",
+    "category": "Astronomy",
+    "summary": "Helped discover the accelerating expansion of the universe.",
+    "body": "",
+    "notes": "",
+    "tags": [
+      "Astronomy"
+    ],
+    "year": 1969,
+    "status": "Unexplored",
+    "sources": [],
+    "links": [],
+    "favorite": false,
+    "updated": "2026-12-27T00:00:00Z"
+  }
+]
