@@ -16368,7 +16368,7 @@
     "title": "Biophysics",
     "type": "Concepts",
     "category": "Physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Application of physical principles and quantitative methods to living systems.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16382,14 +16382,14 @@
       "physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.357Z"
   },
   {
     "id": "field-theory",
     "title": "Field theory",
     "type": "Concepts",
     "category": "Physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A framework describing physical quantities distributed throughout space and time and their governing dynamics.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16403,14 +16403,14 @@
       "physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.357Z"
   },
   {
     "id": "unified-field-theory",
     "title": "Unified field theory",
     "type": "Concepts",
     "category": "Physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An attempt to describe distinct fundamental interactions within a single theoretical framework.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16424,14 +16424,14 @@
       "physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.357Z"
   },
   {
     "id": "field",
     "title": "Field",
     "type": "Concepts",
     "category": "Physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A quantity assigned to each point of a region of space or spacetime.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16445,14 +16445,14 @@
       "physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.357Z"
   },
   {
     "id": "kinematics",
     "title": "Kinematics",
     "type": "Concepts",
     "category": "Physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Description of motion without analyzing the forces responsible for it.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16461,19 +16461,21 @@
     ],
     "year": null,
     "status": "Unexplored",
-    "sources": [],
+    "sources": [
+      "https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29"
+    ],
     "links": [
       "physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.357Z"
   },
   {
     "id": "kinetics",
     "title": "Kinetics",
     "type": "Concepts",
     "category": "Physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of forces and torques associated with motion in mechanics.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16487,14 +16489,14 @@
       "physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.357Z"
   },
   {
     "id": "statics",
     "title": "Statics",
     "type": "Concepts",
     "category": "Physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of mechanical systems in equilibrium under applied forces and torques.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16503,19 +16505,21 @@
     ],
     "year": null,
     "status": "Unexplored",
-    "sources": [],
+    "sources": [
+      "https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29"
+    ],
     "links": [
       "physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.357Z"
   },
   {
     "id": "optics",
     "title": "Optics",
     "type": "Concepts",
     "category": "Physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of light, its propagation and its interactions with matter.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16524,19 +16528,21 @@
     ],
     "year": null,
     "status": "Unexplored",
-    "sources": [],
+    "sources": [
+      "https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29"
+    ],
     "links": [
       "physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.357Z"
   },
   {
     "id": "modern-physics",
     "title": "Modern physics",
     "type": "Concepts",
     "category": "Physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Physics developed beyond classical frameworks, notably relativity and quantum theory.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16550,14 +16556,14 @@
       "physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.357Z"
   },
   {
     "id": "computer",
     "title": "Computer",
     "type": "Concepts",
     "category": "Physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A programmable device that processes information according to instructions.",
     "body": "",
     "notes": "Original or normalized terminology retained; intended meaning needs confirmation.",
     "tags": [
@@ -16571,14 +16577,14 @@
       "physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.357Z"
   },
   {
     "id": "atomic-physics",
     "title": "Atomic physics",
     "type": "Concepts",
     "category": "Physics / Atomic physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of atoms, especially their electronic structure, spectra and interactions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16588,19 +16594,21 @@
     ],
     "year": null,
     "status": "Unexplored",
-    "sources": [],
+    "sources": [
+      "https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29"
+    ],
     "links": [
       "physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.357Z"
   },
   {
     "id": "fermion",
     "title": "Fermion",
     "type": "Concepts",
     "category": "Physics / Atomic physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A particle obeying Fermi–Dirac statistics and, in ordinary relativistic quantum field theory, possessing half-integer spin.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16615,14 +16623,14 @@
       "atomic-physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.357Z"
   },
   {
     "id": "quark",
     "title": "Quark",
     "type": "Concepts",
     "category": "Physics / Atomic physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An elementary fermion carrying color charge and participating in the strong interaction.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16637,14 +16645,14 @@
       "atomic-physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.357Z"
   },
   {
     "id": "down-quark",
     "title": "Down quark",
     "type": "Concepts",
     "category": "Physics / Atomic physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A first-generation quark with electric charge −1/3 of the elementary charge.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16659,14 +16667,14 @@
       "atomic-physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.357Z"
   },
   {
     "id": "hadrons",
     "title": "Hadrons",
     "type": "Concepts",
     "category": "Physics / Atomic physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Composite particles made of quarks and gluons bound by the strong interaction.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16681,14 +16689,14 @@
       "atomic-physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.357Z"
   },
   {
     "id": "classical-physics",
     "title": "Classical physics",
     "type": "Concepts",
     "category": "Physics / Classical physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Physical theories that do not require quantum mechanics, including classical mechanics and electrodynamics.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16703,14 +16711,14 @@
       "physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.357Z"
   },
   {
     "id": "applied-physics",
     "title": "Applied physics",
     "type": "Concepts",
     "category": "Physics / Classical physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Use of physical principles to address practical technological and scientific problems.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16725,14 +16733,14 @@
       "classical-physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.357Z"
   },
   {
     "id": "continuum-mechanics",
     "title": "Continuum mechanics",
     "type": "Concepts",
     "category": "Physics / Classical physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Modeling matter as continuously distributed rather than resolving its individual particles.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16747,14 +16755,14 @@
       "classical-physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.358Z"
   },
   {
     "id": "solid-mechanics",
     "title": "Solid mechanics",
     "type": "Concepts",
     "category": "Physics / Classical physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of the response of solid materials to forces, deformation and failure.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16769,14 +16777,14 @@
       "classical-physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.358Z"
   },
   {
     "id": "liquid-mechanics",
     "title": "Liquid mechanics",
     "type": "Concepts",
     "category": "Physics / Classical physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of the motion and equilibrium of liquids under applied forces.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16791,14 +16799,14 @@
       "classical-physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.358Z"
   },
   {
     "id": "hydrostatic-equilibrium",
     "title": "Hydrostatic equilibrium",
     "type": "Concepts",
     "category": "Physics / Classical physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A state in which a fluid's pressure gradient balances body forces such as gravity.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16808,19 +16816,21 @@
     ],
     "year": null,
     "status": "Unexplored",
-    "sources": [],
+    "sources": [
+      "https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29"
+    ],
     "links": [
       "classical-physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.358Z"
   },
   {
     "id": "gases",
     "title": "Gases",
     "type": "Concepts",
     "category": "Physics / Classical physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "States of matter that expand to occupy available volume and are generally highly compressible.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16835,14 +16845,14 @@
       "classical-physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.358Z"
   },
   {
     "id": "deformation",
     "title": "Deformation",
     "type": "Concepts",
     "category": "Physics / Classical physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A change in the shape or dimensions of a material body.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16857,14 +16867,14 @@
       "classical-physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.358Z"
   },
   {
     "id": "strain",
     "title": "Strain",
     "type": "Concepts",
     "category": "Physics / Classical physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A measure of local deformation relative to a reference configuration.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16874,19 +16884,21 @@
     ],
     "year": null,
     "status": "Unexplored",
-    "sources": [],
+    "sources": [
+      "https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29"
+    ],
     "links": [
       "classical-physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.358Z"
   },
   {
     "id": "elasticity",
     "title": "Elasticity",
     "type": "Concepts",
     "category": "Physics / Classical physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The capacity of a material to recover its original configuration after removal of a load.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16896,19 +16908,21 @@
     ],
     "year": null,
     "status": "Unexplored",
-    "sources": [],
+    "sources": [
+      "https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29"
+    ],
     "links": [
       "classical-physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.358Z"
   },
   {
     "id": "stiffness",
     "title": "Stiffness",
     "type": "Concepts",
     "category": "Physics / Classical physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Resistance to deformation under an applied load, often expressed as force per displacement.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16923,14 +16937,14 @@
       "classical-physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.358Z"
   },
   {
     "id": "dynamics",
     "title": "Dynamics",
     "type": "Concepts",
     "category": "Physics / Classical physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of motion and the forces or governing laws that produce it.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16940,19 +16954,21 @@
     ],
     "year": null,
     "status": "Unexplored",
-    "sources": [],
+    "sources": [
+      "https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29"
+    ],
     "links": [
       "classical-physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.358Z"
   },
   {
     "id": "statistical-mechanics",
     "title": "Statistical mechanics",
     "type": "Concepts",
     "category": "Physics / Statistical mechanics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Use of probability and microscopic states to explain macroscopic physical behavior.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16967,14 +16983,14 @@
       "physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.358Z"
   },
   {
     "id": "brownian-motion",
     "title": "Brownian motion",
     "type": "Concepts",
     "category": "Physics / Statistical mechanics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Irregular motion of suspended particles arising from interactions with surrounding molecules.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -16989,14 +17005,14 @@
       "statistical-mechanics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.358Z"
   },
   {
     "id": "boltzmann-machine",
     "title": "Boltzmann machine",
     "type": "Concepts",
     "category": "Physics / Statistical mechanics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A stochastic neural network defining a probability distribution through an energy function.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17011,14 +17027,14 @@
       "statistical-mechanics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.358Z"
   },
   {
     "id": "fermi-dirac-statistics",
     "title": "Fermi–Dirac statistics",
     "type": "Concepts",
     "category": "Physics / Statistical mechanics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The equilibrium occupation statistics of indistinguishable fermions subject to the Pauli exclusion principle.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17033,14 +17049,14 @@
       "statistical-mechanics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.358Z"
   },
   {
     "id": "electromagnetism",
     "title": "Electromagnetism",
     "type": "Concepts",
     "category": "Physics / Electromagnetism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of electric and magnetic fields, charges, currents and their interactions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17050,19 +17066,21 @@
     ],
     "year": null,
     "status": "Unexplored",
-    "sources": [],
+    "sources": [
+      "https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29"
+    ],
     "links": [
       "physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.358Z"
   },
   {
     "id": "electromagnetic-field",
     "title": "Electromagnetic field",
     "type": "Concepts",
     "category": "Physics / Electromagnetism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A physical field combining electric and magnetic components that interact with charged matter.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17072,19 +17090,21 @@
     ],
     "year": null,
     "status": "Unexplored",
-    "sources": [],
+    "sources": [
+      "https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29"
+    ],
     "links": [
       "electromagnetism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.358Z"
   },
   {
     "id": "radio-waves",
     "title": "Radio waves",
     "type": "Concepts",
     "category": "Physics / Electromagnetism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Electromagnetic waves in the radio-frequency portion of the spectrum.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17099,14 +17119,14 @@
       "electromagnetism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.358Z"
   },
   {
     "id": "electromagnetic-radiation",
     "title": "Electromagnetic radiation",
     "type": "Concepts",
     "category": "Physics / Electromagnetism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Energy propagated through electromagnetic waves or, in quantum descriptions, photons.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17116,19 +17136,21 @@
     ],
     "year": null,
     "status": "Unexplored",
-    "sources": [],
+    "sources": [
+      "https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29"
+    ],
     "links": [
       "electromagnetism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.358Z"
   },
   {
     "id": "transmission-medium",
     "title": "Transmission medium",
     "type": "Concepts",
     "category": "Physics / Electromagnetism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A material or physical environment through which a signal propagates.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17143,14 +17165,14 @@
       "electromagnetism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.358Z"
   },
   {
     "id": "condensed-matter-physics",
     "title": "Condensed matter physics",
     "type": "Concepts",
     "category": "Physics / Condensed matter physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of collective properties of matter in condensed phases and related many-body systems.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17165,14 +17187,14 @@
       "physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.358Z"
   },
   {
     "id": "bose-einstein-condensate",
     "title": "Bose–Einstein condensate",
     "type": "Concepts",
     "category": "Physics / Condensed matter physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A state in which a macroscopic fraction of bosons occupies a common quantum state.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17187,14 +17209,14 @@
       "condensed-matter-physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.358Z"
   },
   {
     "id": "order-and-disorder",
     "title": "Order and disorder",
     "type": "Concepts",
     "category": "Physics / Condensed matter physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The degree of organization or symmetry in a physical system, often characterized by an order parameter.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17209,14 +17231,14 @@
       "condensed-matter-physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.358Z"
   },
   {
     "id": "geophysics",
     "title": "Geophysics",
     "type": "Concepts",
     "category": "Physics / Geophysics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Application of physical methods to Earth's structure, dynamics and properties.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17231,14 +17253,14 @@
       "physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.358Z"
   },
   {
     "id": "plate-tectonics",
     "title": "Plate tectonics",
     "type": "Concepts",
     "category": "Physics / Geophysics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The theory that Earth's lithosphere consists of moving plates whose interactions shape geological activity.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17253,14 +17275,14 @@
       "geophysics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.358Z"
   },
   {
     "id": "seismic-wave",
     "title": "Seismic wave",
     "type": "Concepts",
     "category": "Physics / Geophysics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An elastic disturbance propagating through Earth or along its surface.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17275,14 +17297,14 @@
       "geophysics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.358Z"
   },
   {
     "id": "seismology",
     "title": "Seismology",
     "type": "Concepts",
     "category": "Physics / Geophysics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of earthquakes, seismic waves and the structures they reveal.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17297,14 +17319,14 @@
       "geophysics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.359Z"
   },
   {
     "id": "classical-mechanics",
     "title": "Classical mechanics",
     "type": "Concepts",
     "category": "Physics / Classical mechanics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The nonquantum description of motion and interactions of material bodies.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17319,7 +17341,7 @@
       "physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.359Z"
   },
   {
     "id": "stretch-rule",
@@ -17348,7 +17370,7 @@
     "title": "Oscillation",
     "type": "Concepts",
     "category": "Physics / Classical mechanics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Repeated variation of a quantity around a reference or equilibrium value.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17358,19 +17380,21 @@
     ],
     "year": null,
     "status": "Unexplored",
-    "sources": [],
+    "sources": [
+      "https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29"
+    ],
     "links": [
       "classical-mechanics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.359Z"
   },
   {
     "id": "displacement",
     "title": "Displacement",
     "type": "Concepts",
     "category": "Physics / Classical mechanics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The vector difference between final and initial position.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17380,19 +17404,21 @@
     ],
     "year": null,
     "status": "Unexplored",
-    "sources": [],
+    "sources": [
+      "https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29"
+    ],
     "links": [
       "classical-mechanics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.359Z"
   },
   {
     "id": "vibration",
     "title": "Vibration",
     "type": "Concepts",
     "category": "Physics / Classical mechanics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Oscillatory mechanical motion of a body or its constituent parts.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17407,14 +17433,14 @@
       "classical-mechanics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.359Z"
   },
   {
     "id": "mechanical-wave",
     "title": "Mechanical wave",
     "type": "Concepts",
     "category": "Physics / Classical mechanics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A propagating disturbance that transfers energy through a material medium.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17424,19 +17450,21 @@
     ],
     "year": null,
     "status": "Unexplored",
-    "sources": [],
+    "sources": [
+      "https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29"
+    ],
     "links": [
       "classical-mechanics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.359Z"
   },
   {
     "id": "wave-equation",
     "title": "Wave equation",
     "type": "Concepts",
     "category": "Physics / Classical mechanics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A differential equation describing wave propagation, commonly relating second time derivatives to spatial derivatives.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17451,14 +17479,14 @@
       "classical-mechanics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.359Z"
   },
   {
     "id": "routhian-mechanics",
     "title": "Routhian mechanics",
     "type": "Concepts",
     "category": "Physics / Classical mechanics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A formulation combining Lagrangian and Hamiltonian methods through a partial Legendre transformation.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17473,14 +17501,14 @@
       "classical-mechanics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.359Z"
   },
   {
     "id": "newtons-laws-of-motion",
     "title": "Newton's laws of motion",
     "type": "Concepts",
     "category": "Physics / Classical mechanics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Three classical principles describing inertia, the relation between force and momentum change, and reciprocal interaction forces.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17490,19 +17518,21 @@
     ],
     "year": null,
     "status": "Unexplored",
-    "sources": [],
+    "sources": [
+      "https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29"
+    ],
     "links": [
       "classical-mechanics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.359Z"
   },
   {
     "id": "momentum",
     "title": "Momentum",
     "type": "Concepts",
     "category": "Physics / Classical mechanics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A conserved vector quantity for isolated systems, equal to mass times velocity in nonrelativistic particle mechanics.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17512,19 +17542,21 @@
     ],
     "year": null,
     "status": "Unexplored",
-    "sources": [],
+    "sources": [
+      "https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29"
+    ],
     "links": [
       "classical-mechanics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.359Z"
   },
   {
     "id": "bose-einstein-correlations",
     "title": "Bose–Einstein correlations",
     "type": "Concepts",
     "category": "Physics / Classical mechanics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Correlations between identical bosons arising from symmetrization of their quantum states.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17539,14 +17571,14 @@
       "classical-mechanics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.359Z"
   },
   {
     "id": "nuclear-physics",
     "title": "Nuclear physics",
     "type": "Concepts",
     "category": "Physics / Nuclear physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of atomic nuclei, their constituents, structure, reactions and decay.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17556,19 +17588,21 @@
     ],
     "year": null,
     "status": "Unexplored",
-    "sources": [],
+    "sources": [
+      "https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29"
+    ],
     "links": [
       "physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.359Z"
   },
   {
     "id": "weak-interaction",
     "title": "Weak interaction",
     "type": "Concepts",
     "category": "Physics / Nuclear physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A fundamental interaction responsible for processes including beta decay and changes in quark flavor.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17583,14 +17617,14 @@
       "nuclear-physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.359Z"
   },
   {
     "id": "strong-interaction",
     "title": "Strong interaction",
     "type": "Concepts",
     "category": "Physics / Nuclear physics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The fundamental interaction of color-charged particles described by quantum chromodynamics.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17605,14 +17639,14 @@
       "nuclear-physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.359Z"
   },
   {
     "id": "thermodynamics",
     "title": "Thermodynamics",
     "type": "Concepts",
     "category": "Physics / Thermodynamics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of macroscopic energy transformations, heat, work and equilibrium.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17622,19 +17656,21 @@
     ],
     "year": null,
     "status": "Unexplored",
-    "sources": [],
+    "sources": [
+      "https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29"
+    ],
     "links": [
       "physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.359Z"
   },
   {
     "id": "intensive-and-extensive-properties",
     "title": "Intensive and extensive properties",
     "type": "Concepts",
     "category": "Physics / Thermodynamics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Intensive properties are independent of system size; extensive properties scale with the amount of matter for homogeneous systems.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17649,14 +17685,14 @@
       "thermodynamics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.359Z"
   },
   {
     "id": "gibbs-free-energy",
     "title": "Gibbs free energy",
     "type": "Concepts",
     "category": "Physics / Thermodynamics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The thermodynamic potential G = H − TS, minimized at equilibrium for a closed system at fixed temperature and pressure.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17671,14 +17707,14 @@
       "thermodynamics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.359Z"
   },
   {
     "id": "thermodynamic-potential",
     "title": "Thermodynamic potential",
     "type": "Concepts",
     "category": "Physics / Thermodynamics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A state function obtained from internal energy or its Legendre transforms, useful for describing equilibrium under specified constraints.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17693,14 +17729,14 @@
       "thermodynamics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.359Z"
   },
   {
     "id": "thermodynamic-system",
     "title": "Thermodynamic system",
     "type": "Concepts",
     "category": "Physics / Thermodynamics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A defined portion of the physical universe selected for thermodynamic analysis.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17715,14 +17751,14 @@
       "thermodynamics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.359Z"
   },
   {
     "id": "physical-cosmology",
     "title": "Physical cosmology",
     "type": "Concepts",
     "category": "Physics / Physical cosmology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of the large-scale structure, history and evolution of the universe using physical models.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17737,7 +17773,7 @@
       "physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.359Z"
   },
   {
     "id": "cosmological-constant",
@@ -17766,7 +17802,7 @@
     "title": "Quantum mechanics",
     "type": "Concepts",
     "category": "Physics / Quantum mechanics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A mathematical framework describing physical systems through quantum states, observables and probabilistic measurement outcomes.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17776,19 +17812,21 @@
     ],
     "year": null,
     "status": "Unexplored",
-    "sources": [],
+    "sources": [
+      "https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_%28OpenStax%29"
+    ],
     "links": [
       "physics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.360Z"
   },
   {
     "id": "planck-relation",
     "title": "Planck relation",
     "type": "Concepts",
     "category": "Physics / Quantum mechanics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The relation E = hf connecting photon energy with frequency through Planck's constant.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17803,14 +17841,14 @@
       "quantum-mechanics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.360Z"
   },
   {
     "id": "ensemble-interpretation",
     "title": "Ensemble interpretation",
     "type": "Concepts",
     "category": "Physics / Quantum mechanics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An interpretation treating the quantum state as describing statistical properties of similarly prepared systems.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17825,14 +17863,14 @@
       "quantum-mechanics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.360Z"
   },
   {
     "id": "bound-state",
     "title": "Bound state",
     "type": "Concepts",
     "category": "Physics / Quantum mechanics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A state in which interacting constituents remain spatially localized rather than freely separating.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17847,14 +17885,14 @@
       "quantum-mechanics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.360Z"
   },
   {
     "id": "matter-wave",
     "title": "Matter wave",
     "type": "Concepts",
     "category": "Physics / Quantum mechanics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The wave-like behavior associated with material particles, with de Broglie wavelength h/p.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17869,7 +17907,7 @@
       "quantum-mechanics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.360Z"
   },
   {
     "id": "quantization",
@@ -17898,7 +17936,7 @@
     "title": "Second quantization",
     "type": "Concepts",
     "category": "Physics / Quantum mechanics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A formalism representing quantum many-particle systems using occupation numbers and creation and annihilation operators.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17913,7 +17951,7 @@
       "quantum-mechanics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.360Z"
   },
   {
     "id": "social-sciences",
@@ -17959,7 +17997,7 @@
     "title": "Ethnology",
     "type": "Concepts",
     "category": "Anthropology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Comparative study of cultures and societies, drawing on ethnographic and historical evidence.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17973,14 +18011,14 @@
       "anthropology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.360Z"
   },
   {
     "id": "kinship",
     "title": "Kinship",
     "type": "Concepts",
     "category": "Anthropology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Socially recognized relationships based on descent, marriage, adoption or other culturally defined ties.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -17994,14 +18032,14 @@
       "anthropology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.360Z"
   },
   {
     "id": "physical-anthropology",
     "title": "Physical anthropology",
     "type": "Concepts",
     "category": "Anthropology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of human biological evolution, variation and relationships with other primates.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18015,14 +18053,14 @@
       "anthropology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.360Z"
   },
   {
     "id": "three-age-system",
     "title": "Three-age system",
     "type": "Concepts",
     "category": "Anthropology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An archaeological classification of technological periods into Stone, Bronze and Iron Ages.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18036,14 +18074,14 @@
       "anthropology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.360Z"
   },
   {
     "id": "hominini",
     "title": "Hominini",
     "type": "Concepts",
     "category": "Anthropology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A taxonomic tribe generally including humans and chimpanzees and their extinct relatives, with boundaries varying by classification.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18057,14 +18095,14 @@
       "anthropology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.360Z"
   },
   {
     "id": "cultural-anthropology",
     "title": "Cultural anthropology",
     "type": "Concepts",
     "category": "Anthropology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of human cultures, practices, meanings and social organization.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18078,14 +18116,14 @@
       "anthropology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.360Z"
   },
   {
     "id": "cultural-variation",
     "title": "Cultural variation",
     "type": "Concepts",
     "category": "Anthropology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Differences in learned practices, beliefs and institutions across or within human groups.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18099,14 +18137,14 @@
       "anthropology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.360Z"
   },
   {
     "id": "cultural-relativism",
     "title": "Cultural relativism",
     "type": "Concepts",
     "category": "Anthropology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An approach interpreting cultural practices within their own social and historical contexts rather than imposing external standards.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18120,14 +18158,14 @@
       "anthropology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.360Z"
   },
   {
     "id": "reciprocity",
     "title": "Reciprocity",
     "type": "Concepts",
     "category": "Anthropology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Social exchange involving mutual obligations or transfers of goods, services or favors.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18141,14 +18179,14 @@
       "anthropology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.360Z"
   },
   {
     "id": "social-anthropology",
     "title": "Social anthropology",
     "type": "Concepts",
     "category": "Anthropology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of social relationships, institutions and practices through comparative and ethnographic methods.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18162,14 +18200,14 @@
       "anthropology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.360Z"
   },
   {
     "id": "linguistic-anthropology",
     "title": "Linguistic anthropology",
     "type": "Concepts",
     "category": "Anthropology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of language as a component of social life, cultural practice and identity.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18183,14 +18221,14 @@
       "anthropology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.360Z"
   },
   {
     "id": "deixis",
     "title": "Deixis",
     "type": "Concepts",
     "category": "Anthropology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Context-dependent reference through expressions such as I, here and now.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18204,14 +18242,14 @@
       "anthropology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.360Z"
   },
   {
     "id": "economic-anthropology",
     "title": "Economic anthropology",
     "type": "Concepts",
     "category": "Anthropology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of production, distribution, exchange and consumption within social and cultural contexts.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18225,14 +18263,14 @@
       "anthropology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.360Z"
   },
   {
     "id": "archaeology",
     "title": "Archaeology",
     "type": "Concepts",
     "category": "Archaeology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of past human societies through material remains and their contexts.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18246,14 +18284,14 @@
       "social-sciences"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.360Z"
   },
   {
     "id": "material-culture",
     "title": "Material culture",
     "type": "Concepts",
     "category": "Archaeology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Physical objects and environments through which people express and organize social life.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18267,14 +18305,14 @@
       "archaeology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.360Z"
   },
   {
     "id": "artifact",
     "title": "Artifact",
     "type": "Concepts",
     "category": "Archaeology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An object made, modified or used by humans and studied as material evidence.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18288,7 +18326,7 @@
       "archaeology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.360Z"
   },
   {
     "id": "economics",
@@ -18338,7 +18376,7 @@
     "title": "Economic growth",
     "type": "Concepts",
     "category": "Economics / Macroeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An increase in an economy's inflation-adjusted output over time.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18353,14 +18391,14 @@
       "macroeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.360Z"
   },
   {
     "id": "overlapping-generations-model",
     "title": "Overlapping generations model",
     "type": "Concepts",
     "category": "Economics / Macroeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An economic model in which individuals from different generations coexist and interact across periods.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18375,14 +18413,14 @@
       "macroeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.361Z"
   },
   {
     "id": "harrod-domar-model",
     "title": "Harrod–Domar model",
     "type": "Concepts",
     "category": "Economics / Macroeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A growth model relating output growth to saving and the capital-output ratio.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18397,14 +18435,14 @@
       "macroeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.361Z"
   },
   {
     "id": "business-cycle",
     "title": "Business cycle",
     "type": "Concepts",
     "category": "Economics / Macroeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Fluctuations in aggregate economic activity around longer-term trends.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18419,14 +18457,14 @@
       "macroeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.361Z"
   },
   {
     "id": "national-accounts",
     "title": "National accounts",
     "type": "Concepts",
     "category": "Economics / Macroeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A standardized accounting framework measuring economic production, income, expenditure and related aggregates.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18441,14 +18479,14 @@
       "macroeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.361Z"
   },
   {
     "id": "post-keynesian-economics",
     "title": "Post-Keynesian economics",
     "type": "Concepts",
     "category": "Economics / Macroeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A tradition emphasizing effective demand, fundamental uncertainty, historical time and monetary institutions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18463,14 +18501,14 @@
       "macroeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.361Z"
   },
   {
     "id": "debt-deflation",
     "title": "Debt deflation",
     "type": "Concepts",
     "category": "Economics / Macroeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A process in which falling prices increase real debt burdens and can intensify financial distress and economic contraction.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18485,14 +18523,14 @@
       "macroeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.361Z"
   },
   {
     "id": "is-lm-model",
     "title": "IS-LM model",
     "type": "Concepts",
     "category": "Economics / Macroeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A macroeconomic model relating output and interest rates through equilibrium in goods and money markets.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18507,14 +18545,14 @@
       "macroeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.361Z"
   },
   {
     "id": "secular-stagnation",
     "title": "Secular stagnation",
     "type": "Concepts",
     "category": "Economics / Macroeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A prolonged condition of weak economic growth or demand, often associated with low equilibrium real interest rates.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18529,14 +18567,14 @@
       "macroeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.361Z"
   },
   {
     "id": "output-gap",
     "title": "Output gap",
     "type": "Concepts",
     "category": "Economics / Macroeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The difference between actual output and estimated potential output.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18551,14 +18589,14 @@
       "macroeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.361Z"
   },
   {
     "id": "unemployment",
     "title": "Unemployment",
     "type": "Concepts",
     "category": "Economics / Macroeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The condition of being without employment while available for and actively seeking work under standard statistical definitions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18573,14 +18611,14 @@
       "macroeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.361Z"
   },
   {
     "id": "fair-division",
     "title": "Fair division",
     "type": "Concepts",
     "category": "Economics / Macroeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of procedures for allocating resources among participants according to specified fairness criteria.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18595,14 +18633,14 @@
       "macroeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.361Z"
   },
   {
     "id": "phillips-curve",
     "title": "Phillips curve",
     "type": "Concepts",
     "category": "Economics / Macroeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A relationship between inflation or wage growth and labor-market slack, conditional on expectations and other factors.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18617,14 +18655,14 @@
       "macroeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.361Z"
   },
   {
     "id": "exchange-rate",
     "title": "Exchange rate",
     "type": "Concepts",
     "category": "Economics / Macroeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The price of one currency expressed in units of another currency.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18639,14 +18677,14 @@
       "macroeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.361Z"
   },
   {
     "id": "floating-exchange-rate",
     "title": "Floating exchange rate",
     "type": "Concepts",
     "category": "Economics / Macroeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An exchange rate determined primarily by market supply and demand rather than a fixed official parity.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18661,14 +18699,14 @@
       "macroeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.361Z"
   },
   {
     "id": "inflation-and-interest-rate",
     "title": "Inflation and interest rate",
     "type": "Concepts",
     "category": "Economics / Macroeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The relationship between changes in the price level and borrowing costs, mediated by expectations, monetary policy and economic conditions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18683,14 +18721,14 @@
       "macroeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.361Z"
   },
   {
     "id": "fisher-equation",
     "title": "Fisher equation",
     "type": "Concepts",
     "category": "Economics / Macroeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The relation linking nominal interest, real interest and expected inflation, approximately i = r + π.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18705,14 +18743,14 @@
       "macroeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.361Z"
   },
   {
     "id": "money",
     "title": "Money",
     "type": "Concepts",
     "category": "Economics / Macroeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An asset generally accepted as a medium of exchange, unit of account and store of value.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18727,14 +18765,14 @@
       "macroeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.361Z"
   },
   {
     "id": "endogenous-money",
     "title": "Endogenous money",
     "type": "Concepts",
     "category": "Economics / Macroeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The view that money supply responds to economic activity and credit creation rather than being independently fixed.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18749,14 +18787,14 @@
       "macroeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.361Z"
   },
   {
     "id": "aggregate-demand",
     "title": "Aggregate demand",
     "type": "Concepts",
     "category": "Economics / Macroeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Total planned expenditure on domestic output at a given price level and specified economic conditions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18771,14 +18809,14 @@
       "macroeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.361Z"
   },
   {
     "id": "ricardian-equivalence",
     "title": "Ricardian equivalence",
     "type": "Concepts",
     "category": "Economics / Macroeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The proposition that debt-financed tax reductions may not affect consumption if households anticipate equivalent future taxes under restrictive assumptions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18793,14 +18831,14 @@
       "macroeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.361Z"
   },
   {
     "id": "aggregate-supply",
     "title": "Aggregate supply",
     "type": "Concepts",
     "category": "Economics / Macroeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The relationship between the price level and total output producers are willing to supply.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18815,14 +18853,14 @@
       "macroeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.361Z"
   },
   {
     "id": "government-debt",
     "title": "Government debt",
     "type": "Concepts",
     "category": "Economics / Macroeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Outstanding financial liabilities incurred by a government through borrowing and related obligations.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18837,14 +18875,14 @@
       "macroeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.361Z"
   },
   {
     "id": "neoclassical-synthesis",
     "title": "Neoclassical synthesis",
     "type": "Concepts",
     "category": "Economics / Macroeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An approach combining Keynesian short-run macroeconomic analysis with neoclassical long-run and microeconomic reasoning.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18859,14 +18897,14 @@
       "macroeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.362Z"
   },
   {
     "id": "microfoundations",
     "title": "Microfoundations",
     "type": "Concepts",
     "category": "Economics / Macroeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Derivation of aggregate economic relationships from models of individual agents and their interactions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18881,14 +18919,14 @@
       "macroeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.362Z"
   },
   {
     "id": "monetary-economics",
     "title": "Monetary economics",
     "type": "Concepts",
     "category": "Economics / Macroeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of money, credit, interest rates, monetary institutions and policy.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18903,14 +18941,14 @@
       "macroeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.362Z"
   },
   {
     "id": "equation-of-exchange",
     "title": "Equation of exchange",
     "type": "Concepts",
     "category": "Economics / Macroeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The accounting identity MV = PY relating money stock, velocity, price level and real output.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18925,14 +18963,14 @@
       "macroeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.362Z"
   },
   {
     "id": "money-illusion",
     "title": "Money illusion",
     "type": "Concepts",
     "category": "Economics / Macroeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A tendency to evaluate monetary amounts in nominal rather than inflation-adjusted terms.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18947,14 +18985,14 @@
       "macroeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.362Z"
   },
   {
     "id": "helicopter-money",
     "title": "Helicopter money",
     "type": "Concepts",
     "category": "Economics / Macroeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A proposed monetary stimulus involving direct transfers financed by money creation rather than ordinary debt issuance.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18969,14 +19007,14 @@
       "macroeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.362Z"
   },
   {
     "id": "monetarism",
     "title": "Monetarism",
     "type": "Concepts",
     "category": "Economics / Macroeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An economic tradition emphasizing the role of money supply in nominal income and inflation.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -18991,14 +19029,14 @@
       "macroeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.362Z"
   },
   {
     "id": "friedman-rule",
     "title": "Friedman rule",
     "type": "Concepts",
     "category": "Economics / Macroeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A monetary policy prescription setting the nominal interest rate to zero to reduce the opportunity cost of holding money.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19013,14 +19051,14 @@
       "macroeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.362Z"
   },
   {
     "id": "friedmans-k-percent-rule",
     "title": "Friedman's k-percent rule",
     "type": "Concepts",
     "category": "Economics / Macroeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A proposal to increase the money supply at a constant predetermined percentage rate.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19035,7 +19073,7 @@
       "macroeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.362Z"
   },
   {
     "id": "microeconomics",
@@ -19064,7 +19102,7 @@
     "title": "Behavioral economics",
     "type": "Concepts",
     "category": "Economics / Microeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of economic decisions incorporating psychological evidence and departures from conventional rational-choice assumptions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19079,14 +19117,14 @@
       "microeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.362Z"
   },
   {
     "id": "time-inconsistency",
     "title": "Time inconsistency",
     "type": "Concepts",
     "category": "Economics / Microeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A situation in which a previously optimal plan ceases to be optimal when the decision time arrives.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19101,14 +19139,14 @@
       "microeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.362Z"
   },
   {
     "id": "prospect-theory",
     "title": "Prospect theory",
     "type": "Concepts",
     "category": "Economics / Microeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A descriptive theory of choice under risk using reference-dependent value and nonlinear probability weighting.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19123,14 +19161,14 @@
       "microeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.362Z"
   },
   {
     "id": "loss-aversion",
     "title": "Loss aversion",
     "type": "Concepts",
     "category": "Economics / Microeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A tendency for losses relative to a reference point to carry greater psychological weight than comparable gains.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19145,14 +19183,14 @@
       "microeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.362Z"
   },
   {
     "id": "happiness-economics",
     "title": "Happiness economics",
     "type": "Concepts",
     "category": "Economics / Microeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of subjective well-being and its relationship to economic conditions and policy.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19167,14 +19205,14 @@
       "microeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.362Z"
   },
   {
     "id": "revealed-preference",
     "title": "Revealed preference",
     "type": "Concepts",
     "category": "Economics / Microeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An approach inferring restrictions on preferences from observed choices under budget or feasibility constraints.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19189,14 +19227,14 @@
       "microeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.362Z"
   },
   {
     "id": "search-theory",
     "title": "Search theory",
     "type": "Concepts",
     "category": "Economics / Microeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of decisions involving costly acquisition of information or opportunities, such as job offers.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19211,14 +19249,14 @@
       "microeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.362Z"
   },
   {
     "id": "diamond-coconut-model",
     "title": "Diamond coconut model",
     "type": "Concepts",
     "category": "Economics / Microeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A search-theoretic macroeconomic model illustrating how trading opportunities and coordination can generate multiple equilibria.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19233,14 +19271,14 @@
       "microeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.362Z"
   },
   {
     "id": "labour-economics",
     "title": "Labour economics",
     "type": "Concepts",
     "category": "Economics / Microeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of employment, wages, labor supply and demand, and labor-market institutions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19255,14 +19293,14 @@
       "microeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.362Z"
   },
   {
     "id": "frisch-elasticity-of-labour-supply",
     "title": "Frisch elasticity of labour supply",
     "type": "Concepts",
     "category": "Economics / Microeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The responsiveness of labor supply to wages holding the marginal utility of wealth constant.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19277,14 +19315,14 @@
       "microeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.362Z"
   },
   {
     "id": "welfare-economics",
     "title": "Welfare economics",
     "type": "Concepts",
     "category": "Economics / Microeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of economic allocations and policies using criteria of social welfare and efficiency.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19299,14 +19337,14 @@
       "microeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.362Z"
   },
   {
     "id": "social-choice-theory",
     "title": "Social choice theory",
     "type": "Concepts",
     "category": "Economics / Microeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of methods for aggregating individual preferences or judgments into collective decisions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19321,14 +19359,14 @@
       "microeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.362Z"
   },
   {
     "id": "gibbard-satterthwaite-theorem",
     "title": "Gibbard–Satterthwaite theorem",
     "type": "Concepts",
     "category": "Economics / Microeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Under standard assumptions, every deterministic, onto, strategy-proof voting rule over at least three alternatives with unrestricted strict preferences is dictatorial.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19343,7 +19381,7 @@
       "microeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.362Z"
   },
   {
     "id": "quota-borda-system",
@@ -19394,7 +19432,7 @@
     "title": "Capability approach",
     "type": "Concepts",
     "category": "Economics / Microeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A normative framework evaluating well-being and justice through people's substantive freedoms to achieve valued ways of living.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19409,14 +19447,14 @@
       "microeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.363Z"
   },
   {
     "id": "price-theory",
     "title": "Price theory",
     "type": "Concepts",
     "category": "Economics / Microeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of how prices arise and coordinate resource allocation through individual choices and market interactions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19431,14 +19469,14 @@
       "microeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.363Z"
   },
   {
     "id": "consumer-theory",
     "title": "Consumer theory",
     "type": "Concepts",
     "category": "Economics / Microeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of how consumers choose bundles of goods subject to preferences and constraints.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19453,14 +19491,14 @@
       "microeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.363Z"
   },
   {
     "id": "permanent-income-hypothesis",
     "title": "Permanent income hypothesis",
     "type": "Concepts",
     "category": "Economics / Microeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The theory that consumption depends primarily on expected long-term resources rather than current income alone.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19475,14 +19513,14 @@
       "microeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.363Z"
   },
   {
     "id": "utility-function-types",
     "title": "Utility function types",
     "type": "Concepts",
     "category": "Economics / Microeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Classes of mathematical representations of preferences, distinguished by functional form and assumptions about substitution or risk.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19497,14 +19535,14 @@
       "microeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.363Z"
   },
   {
     "id": "friedman-savage-utility-function",
     "title": "Friedman–Savage utility function",
     "type": "Concepts",
     "category": "Economics / Microeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A proposed utility-of-wealth function with alternating curvature that can explain both insurance purchases and gambling.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19519,14 +19557,14 @@
       "microeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.363Z"
   },
   {
     "id": "econometrics",
     "title": "Econometrics",
     "type": "Concepts",
     "category": "Economics / Econometrics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Application of statistical and mathematical methods to economic data and hypotheses.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19541,14 +19579,14 @@
       "economics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.363Z"
   },
   {
     "id": "frisch-waugh-lovell-theorem",
     "title": "Frisch–Waugh–Lovell theorem",
     "type": "Concepts",
     "category": "Economics / Econometrics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A regression result showing that a coefficient can be obtained by regressing residualized outcomes on residualized regressors after removing the effects of other covariates.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19563,14 +19601,14 @@
       "econometrics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.363Z"
   },
   {
     "id": "choice-modelling",
     "title": "Choice modelling",
     "type": "Concepts",
     "category": "Economics / Econometrics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Statistical modeling of decisions among alternatives using observed choices and their attributes.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19585,14 +19623,14 @@
       "econometrics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.363Z"
   },
   {
     "id": "political-economy",
     "title": "Political Economy",
     "type": "Concepts",
     "category": "Economics / Political Economy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of interactions between economic systems, political institutions, power and public policy.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19607,14 +19645,14 @@
       "economics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.363Z"
   },
   {
     "id": "shareholder-theory",
     "title": "Shareholder theory",
     "type": "Concepts",
     "category": "Economics / Political Economy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A view of corporate purpose emphasizing the interests of shareholders, typically within legal and ethical constraints.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19629,14 +19667,14 @@
       "political-economy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.363Z"
   },
   {
     "id": "accounting",
     "title": "Accounting",
     "type": "Concepts",
     "category": "Economics / Accounting",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Systematic recording, classification and reporting of financial transactions and positions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19651,14 +19689,14 @@
       "economics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.363Z"
   },
   {
     "id": "unit-of-account",
     "title": "Unit of account",
     "type": "Concepts",
     "category": "Economics / Accounting",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A common measurement standard in which prices, debts and financial values are expressed.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19673,14 +19711,14 @@
       "accounting"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.363Z"
   },
   {
     "id": "geography",
     "title": "Geography",
     "type": "Concepts",
     "category": "Geography",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of spatial patterns, places, environments and relationships between people and Earth.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19694,14 +19732,14 @@
       "social-sciences"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.363Z"
   },
   {
     "id": "behavioral-geography",
     "title": "Behavioral geography",
     "type": "Concepts",
     "category": "Geography",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of how perception, cognition and decision-making influence spatial behavior.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19715,14 +19753,14 @@
       "geography"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.363Z"
   },
   {
     "id": "mental-mapping",
     "title": "Mental mapping",
     "type": "Concepts",
     "category": "Geography",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Formation or representation of internal cognitive models of places and spatial relationships.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19736,14 +19774,14 @@
       "geography"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.363Z"
   },
   {
     "id": "spatial-analysis",
     "title": "Spatial analysis",
     "type": "Concepts",
     "category": "Geography",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Methods for examining geographic distributions, spatial relationships and location-dependent processes.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19757,7 +19795,7 @@
       "geography"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-28T15:53:13.363Z"
   },
   {
     "id": "hydrography",
