@@ -4501,7 +4501,7 @@
     "title": "Sylvester domain",
     "type": "Concepts",
     "category": "Mathematics / Algebra",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A ring satisfying the Sylvester rank inequality for inner ranks of matrices, with additional domain conditions used in noncommutative algebra.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -4516,7 +4516,7 @@
       "algebra"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "dedekind-domain",
@@ -8107,7 +8107,7 @@
     "title": "Routh–Hurwitz matrix",
     "type": "Concepts",
     "category": "Mathematics / Matrix Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A matrix constructed from polynomial coefficients whose principal minors enter the Hurwitz test for roots with negative real parts.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -8122,7 +8122,7 @@
       "matrix-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "order-theory",
@@ -19802,7 +19802,7 @@
     "title": "Hydrography",
     "type": "Concepts",
     "category": "Geography",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Measurement and description of bodies of water, their depths, shorelines and physical features, especially for navigation.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19816,14 +19816,14 @@
       "geography"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "topography",
     "title": "Topography",
     "type": "Concepts",
     "category": "Geography",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Description of the shape, elevation and surface features of a geographical area.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19837,14 +19837,14 @@
       "geography"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "history",
     "title": "History",
     "type": "Concepts",
     "category": "History",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Systematic investigation of the human past through interpretation of surviving evidence.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19858,14 +19858,14 @@
       "social-sciences"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "historiography",
     "title": "Historiography",
     "type": "Concepts",
     "category": "History",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of how historical accounts are produced, interpreted and revised, including their methods and assumptions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19879,14 +19879,14 @@
       "history"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "periodization",
     "title": "Periodization",
     "type": "Concepts",
     "category": "History",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Division of historical time into analytically useful periods based on selected changes or continuities.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19900,14 +19900,14 @@
       "history"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "complex-society",
     "title": "Complex society",
     "type": "Concepts",
     "category": "History",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A society characterized by differentiated institutions, specialized roles and substantial coordination across groups.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19921,14 +19921,14 @@
       "history"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "postmodernity",
     "title": "Postmodernity",
     "type": "Concepts",
     "category": "History",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A contested designation for social and cultural conditions associated with the fragmentation of modern institutions and narratives.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19942,14 +19942,14 @@
       "history"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "management",
     "title": "Management",
     "type": "Concepts",
     "category": "Management",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Coordination of people and resources to achieve organizational objectives.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19963,14 +19963,14 @@
       "social-sciences"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "project-management",
     "title": "Project management",
     "type": "Concepts",
     "category": "Management",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Planning and coordinating a temporary undertaking to meet defined objectives within resource and time constraints.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19984,14 +19984,14 @@
       "management"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "resource-allocation",
     "title": "Resource allocation",
     "type": "Concepts",
     "category": "Management",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Distribution of limited resources among competing uses or recipients.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20005,14 +20005,14 @@
       "management"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "communication-studies",
     "title": "Communication Studies",
     "type": "Concepts",
     "category": "Communication Studies",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Interdisciplinary investigation of how messages, meanings and information circulate among people and institutions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20026,7 +20026,7 @@
       "social-sciences"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "psychology",
@@ -20054,7 +20054,7 @@
     "title": "Neuropsychology",
     "type": "Concepts",
     "category": "Psychology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of relationships between nervous-system function and cognition, emotion and behavior.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20068,14 +20068,14 @@
       "psychology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "neurological-disorders",
     "title": "Neurological disorders",
     "type": "Concepts",
     "category": "Psychology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Conditions affecting the central or peripheral nervous system and its functioning.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20089,14 +20089,14 @@
       "psychology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "comparative-and-evolutionary-psychology",
     "title": "Comparative and evolutionary psychology",
     "type": "Concepts",
     "category": "Psychology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of behavioral and cognitive similarities across species and their evolutionary origins.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20110,14 +20110,14 @@
       "psychology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "educational-psychology",
     "title": "Educational psychology",
     "type": "Concepts",
     "category": "Psychology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of learning, motivation and development in educational settings.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20131,14 +20131,14 @@
       "psychology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "pedagogy",
     "title": "Pedagogy",
     "type": "Concepts",
     "category": "Psychology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Theory and practice of teaching, including instructional methods and their underlying purposes.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20152,14 +20152,14 @@
       "psychology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "behaviourism",
     "title": "Behaviourism",
     "type": "Concepts",
     "category": "Psychology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A family of psychological approaches emphasizing observable behavior and the environmental conditions shaping it.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20173,14 +20173,14 @@
       "psychology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "inferiority-complex",
     "title": "Inferiority complex",
     "type": "Concepts",
     "category": "Psychology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An Adlerian concept describing persistent feelings of inadequacy that influence motivation and behavior.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20194,14 +20194,14 @@
       "psychology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "applied-behavior-analysis",
     "title": "Applied behavior analysis",
     "type": "Concepts",
     "category": "Psychology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Application of behavioral principles and systematic measurement to change socially significant behavior.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20215,14 +20215,14 @@
       "psychology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "operant-conditioning",
     "title": "Operant conditioning",
     "type": "Concepts",
     "category": "Psychology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Learning in which consequences alter the future probability of a behavior.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20236,14 +20236,14 @@
       "psychology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "radical-behaviorism",
     "title": "Radical behaviorism",
     "type": "Concepts",
     "category": "Psychology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Skinner's philosophy of behavioral science, treating private events as behavior subject to naturalistic explanation.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20257,14 +20257,14 @@
       "psychology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "affordance",
     "title": "Affordance",
     "type": "Concepts",
     "category": "Psychology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An opportunity for action arising from the relationship between an organism's capabilities and its environment.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20278,14 +20278,14 @@
       "psychology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "depth-psychology",
     "title": "Depth psychology",
     "type": "Concepts",
     "category": "Psychology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A family of approaches emphasizing unconscious processes in psychological life.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20299,14 +20299,14 @@
       "psychology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "anti-psychiatry",
     "title": "Anti-psychiatry",
     "type": "Concepts",
     "category": "Psychology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A heterogeneous movement criticizing psychiatric institutions, concepts of mental illness and coercive treatment.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20320,7 +20320,7 @@
       "psychology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "bias-theory",
@@ -20348,7 +20348,7 @@
     "title": "Black swan theory",
     "type": "Concepts",
     "category": "Psychology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Taleb's account of rare, consequential events that lie outside ordinary expectations and are retrospectively rationalized.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20362,14 +20362,14 @@
       "psychology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "ludic-fallacy",
     "title": "Ludic fallacy",
     "type": "Concepts",
     "category": "Psychology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The error of treating real-world uncertainty as if it were fully represented by the known probabilities of a game.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20383,14 +20383,14 @@
       "psychology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "inert-knowledge",
     "title": "Inert knowledge",
     "type": "Concepts",
     "category": "Psychology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Knowledge that a person possesses but fails to apply when it is relevant to a new situation.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20404,14 +20404,14 @@
       "psychology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "psychometrics",
     "title": "Psychometrics",
     "type": "Concepts",
     "category": "Psychology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of the measurement of psychological attributes, including reliability, validity and test construction.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20425,14 +20425,14 @@
       "psychology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "psychoanalysis",
     "title": "Psychoanalysis",
     "type": "Concepts",
     "category": "Psychology / Psychoanalysis",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A theory and therapeutic tradition originating with Freud that emphasizes unconscious conflict, development and interpretation.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20447,14 +20447,14 @@
       "psychology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "interpassivity",
     "title": "Interpassivity",
     "type": "Concepts",
     "category": "Psychology / Psychoanalysis",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A cultural-theoretical concept describing delegation of one's enjoyment or passive experience to another person or object.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20469,14 +20469,14 @@
       "psychoanalysis"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "subversive-affirmation",
     "title": "Subversive affirmation",
     "type": "Concepts",
     "category": "Psychology / Psychoanalysis",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A critical strategy that exaggerates or adopts an existing discourse to expose its contradictions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20491,14 +20491,14 @@
       "psychoanalysis"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "overdetermination",
     "title": "Overdetermination",
     "type": "Concepts",
     "category": "Psychology / Psychoanalysis",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A situation in which an outcome is shaped by multiple determining factors; in psychoanalysis, a symptom may express several unconscious processes.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20513,14 +20513,14 @@
       "psychoanalysis"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "ideological-state-apparatuses",
     "title": "Ideological state apparatuses",
     "type": "Concepts",
     "category": "Psychology / Psychoanalysis",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Althusser's term for institutions such as schools and media that reproduce social relations primarily through ideology.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20535,14 +20535,14 @@
       "psychoanalysis"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "social-psychology",
     "title": "Social Psychology",
     "type": "Concepts",
     "category": "Psychology / Social Psychology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of how social situations and relationships influence thought, emotion and behavior.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20557,14 +20557,14 @@
       "psychology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "character-orientation",
     "title": "Character orientation",
     "type": "Concepts",
     "category": "Psychology / Social Psychology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Fromm's concept of relatively stable ways of relating to people and acquiring or using resources.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20579,14 +20579,14 @@
       "social-psychology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "moral-foundations-theory",
     "title": "Moral foundations theory",
     "type": "Concepts",
     "category": "Psychology / Social Psychology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A psychological framework proposing multiple intuitive domains underlying moral judgment, with variation across individuals and cultures.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20601,14 +20601,14 @@
       "social-psychology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "social-intuitionism",
     "title": "Social intuitionism",
     "type": "Concepts",
     "category": "Psychology / Social Psychology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Haidt's model proposing that moral judgments often arise from intuitions, with reasoning frequently occurring afterward.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20623,14 +20623,14 @@
       "social-psychology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "attitude-object",
     "title": "Attitude object",
     "type": "Concepts",
     "category": "Psychology / Social Psychology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The person, group, issue or other entity toward which an evaluative attitude is directed.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20645,14 +20645,14 @@
       "social-psychology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "cognitive-psychology",
     "title": "Cognitive Psychology",
     "type": "Concepts",
     "category": "Psychology / Cognitive Psychology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of mental processes including perception, memory, attention, reasoning and language.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20667,14 +20667,14 @@
       "psychology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "stanford-binet-intelligence-scales",
     "title": "Stanford–Binet intelligence scales",
     "type": "Concepts",
     "category": "Psychology / Cognitive Psychology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A standardized family of individually administered tests assessing intellectual abilities across age groups.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20689,14 +20689,14 @@
       "cognitive-psychology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "embodied-cognition",
     "title": "Embodied cognition",
     "type": "Concepts",
     "category": "Psychology / Cognitive Psychology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A family of theories emphasizing the contribution of bodily processes and environmental interaction to cognition.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20711,7 +20711,7 @@
       "cognitive-psychology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "haidts-third-dimension-of-social-cognition",
@@ -20740,7 +20740,7 @@
     "title": "Enactivism",
     "type": "Concepts",
     "category": "Psychology / Cognitive Psychology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An approach to cognition emphasizing the active, embodied interaction of organisms with their environments.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20755,7 +20755,7 @@
       "cognitive-psychology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "ballonist-theory",
@@ -20784,7 +20784,7 @@
     "title": "Existential Humanistic Psychology",
     "type": "Concepts",
     "category": "Psychology / Existential Humanistic Psychology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An approach emphasizing lived experience, freedom, responsibility, meaning and personal growth.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20799,14 +20799,14 @@
       "psychology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "self-actualization",
     "title": "Self-actualization",
     "type": "Concepts",
     "category": "Psychology / Existential Humanistic Psychology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Development or realization of one's capacities and potential, particularly in humanistic psychology.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20821,14 +20821,14 @@
       "existential-humanistic-psychology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "personality",
     "title": "Personality",
     "type": "Concepts",
     "category": "Psychology / Personality",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Relatively enduring patterns of thought, emotion and behavior that distinguish individuals.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20843,14 +20843,14 @@
       "psychology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "openness-to-experience",
     "title": "Openness to experience",
     "type": "Concepts",
     "category": "Psychology / Personality",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A Big Five personality dimension associated with curiosity, imagination and receptivity to novel experiences.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20865,14 +20865,14 @@
       "personality"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "projective-test",
     "title": "Projective test",
     "type": "Concepts",
     "category": "Psychology / Personality",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A psychological assessment using ambiguous stimuli to elicit responses interpreted as reflecting aspects of personality; validity varies by method.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20887,14 +20887,14 @@
       "personality"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "thematic-apperception-test",
     "title": "Thematic apperception test",
     "type": "Concepts",
     "category": "Psychology / Personality",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A projective assessment in which respondents construct stories about ambiguous pictures.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20909,7 +20909,7 @@
       "personality"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "sociology",
@@ -20937,7 +20937,7 @@
     "title": "Sociology of law",
     "type": "Concepts",
     "category": "Sociology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of law as a social institution, including its formation, application and effects.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20951,14 +20951,14 @@
       "sociology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "sociology-of-scientific-ignorance",
     "title": "Sociology of scientific ignorance",
     "type": "Concepts",
     "category": "Sociology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of how scientific communities and institutions produce, maintain or distribute gaps in knowledge.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20972,14 +20972,14 @@
       "sociology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "agnotology",
     "title": "Agnotology",
     "type": "Concepts",
     "category": "Sociology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of the cultural and social production of ignorance, including deliberate manufacture of doubt.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -20993,14 +20993,14 @@
       "sociology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "institutionalisation",
     "title": "Institutionalisation",
     "type": "Concepts",
     "category": "Sociology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Process through which practices or norms become established and sustained as institutions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21014,14 +21014,14 @@
       "sociology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "social-facts",
     "title": "Social facts",
     "type": "Concepts",
     "category": "Sociology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Durkheim's concept of collective ways of acting, thinking and feeling that exert constraint on individuals.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21035,14 +21035,14 @@
       "sociology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "social-control",
     "title": "Social control",
     "type": "Concepts",
     "category": "Sociology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Formal and informal processes through which societies encourage conformity to norms.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21056,14 +21056,14 @@
       "sociology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "social-control-theory",
     "title": "Social control theory",
     "type": "Concepts",
     "category": "Sociology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Criminological approaches explaining conformity and offending through social bonds and constraints.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21077,14 +21077,14 @@
       "sociology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "institutions",
     "title": "Institutions",
     "type": "Concepts",
     "category": "Sociology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Durable systems of rules, norms and practices organizing recurring social activity.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21098,14 +21098,14 @@
       "sociology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "medical-sociology",
     "title": "Medical sociology",
     "type": "Concepts",
     "category": "Sociology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of the social determinants, organization and experience of health, illness and medical care.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21119,14 +21119,14 @@
       "sociology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "sick-role",
     "title": "Sick role",
     "type": "Concepts",
     "category": "Sociology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Parsons's model of socially recognized rights and obligations associated with illness.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21140,7 +21140,7 @@
       "sociology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "analytic-social-psychology",
@@ -21168,7 +21168,7 @@
     "title": "Social character",
     "type": "Concepts",
     "category": "Sociology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Fromm's concept of shared character tendencies shaped by the socioeconomic conditions of a group.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21182,14 +21182,14 @@
       "sociology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "structuration-theory",
     "title": "Structuration theory",
     "type": "Concepts",
     "category": "Sociology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Giddens's theory explaining social life through the reciprocal constitution of agency and structure.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21203,14 +21203,14 @@
       "sociology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "duality-of-structure",
     "title": "Duality of structure",
     "type": "Concepts",
     "category": "Sociology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The principle in structuration theory that social structures are both the medium and outcome of recurring practices.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21224,14 +21224,14 @@
       "sociology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "rhizome",
     "title": "Rhizome",
     "type": "Concepts",
     "category": "Sociology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Deleuze and Guattari's metaphor for nonhierarchical networks with multiple connections and entry points.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21245,14 +21245,14 @@
       "sociology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "social-theory",
     "title": "Social Theory",
     "type": "Concepts",
     "category": "Sociology / Social Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Conceptual frameworks explaining social relations, institutions, power and social change.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21267,14 +21267,14 @@
       "sociology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "metanarrative",
     "title": "Metanarrative",
     "type": "Concepts",
     "category": "Sociology / Social Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An overarching explanatory or legitimating narrative that organizes diverse historical or cultural phenomena.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21289,7 +21289,7 @@
       "social-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "invagination",
@@ -21318,7 +21318,7 @@
     "title": "Double hermeneutic",
     "type": "Concepts",
     "category": "Sociology / Social Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Giddens's account of reciprocal interpretation between social scientists and the people whose practices they study.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21333,14 +21333,14 @@
       "social-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "critical-theory",
     "title": "Critical theory",
     "type": "Concepts",
     "category": "Sociology / Social Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A tradition of social inquiry that analyzes domination and seeks conditions for emancipation, especially associated with the Frankfurt School.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21358,14 +21358,14 @@
       "philosophy-of-language"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "positivism",
     "title": "Positivism",
     "type": "Concepts",
     "category": "Sociology / Social Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A family of philosophical approaches emphasizing empirical knowledge and rejecting or restricting speculative metaphysics.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21380,14 +21380,14 @@
       "social-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "operationalization",
     "title": "Operationalization",
     "type": "Concepts",
     "category": "Sociology / Social Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Translation of an abstract concept into specified procedures or indicators for empirical measurement.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21402,14 +21402,14 @@
       "social-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "agil-paradigm",
     "title": "AGIL paradigm",
     "type": "Concepts",
     "category": "Sociology / Social Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Parsons's framework identifying adaptation, goal attainment, integration and latency as functional requirements of social systems.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21424,7 +21424,7 @@
       "social-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "articulation",
@@ -21475,7 +21475,7 @@
     "title": "Culturology",
     "type": "Concepts",
     "category": "Culturology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Interdisciplinary study of culture as a system of practices, meanings and institutions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21489,7 +21489,7 @@
       "social-sciences"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "political-science",
@@ -21517,7 +21517,7 @@
     "title": "Utilitarianism",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A consequentialist ethical tradition evaluating actions or rules by their effects on aggregate well-being.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21531,14 +21531,14 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "original-position",
     "title": "Original position",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Rawls's hypothetical choice situation in which parties select principles of justice behind a veil of ignorance.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21552,14 +21552,14 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "preference-utilitarianism",
     "title": "Preference utilitarianism",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A form of utilitarianism evaluating outcomes according to the satisfaction of preferences rather than pleasure alone.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21573,14 +21573,14 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "two-level-utilitarianism",
     "title": "Two-level utilitarianism",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Hare's approach combining everyday intuitive moral rules with critical utilitarian reasoning when those rules conflict.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21594,14 +21594,14 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "utility-theory",
     "title": "Utility theory",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Formal study of preferences and their numerical representation in decision-making.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21615,14 +21615,14 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "asceticism",
     "title": "Asceticism",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Voluntary restraint or renunciation of material pleasures for ethical, spiritual or disciplinary purposes.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21636,14 +21636,14 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "capitalism",
     "title": "Capitalism",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An economic system characterized by private ownership of productive assets, market exchange and investment for profit.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21657,14 +21657,14 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "monarchism",
     "title": "Monarchism",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Political advocacy of monarchy as a legitimate or desirable form of government.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21678,14 +21678,14 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "agrarianism",
     "title": "Agrarianism",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A political and social tradition emphasizing agriculture, rural communities and the value of land-based livelihoods.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21699,14 +21699,14 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "altruism",
     "title": "Altruism",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Concern or action directed toward the welfare of others; in evolutionary biology, behavior benefiting another at a fitness cost to the actor.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21720,14 +21720,14 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "effective-altruism",
     "title": "Effective altruism",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A movement and intellectual approach using evidence and reasoning to identify comparatively effective ways of benefiting others.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21741,14 +21741,14 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "anarchism",
     "title": "Anarchism",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A family of political philosophies opposing coercive hierarchy and advocating forms of voluntary, nonstate social organization.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21762,14 +21762,14 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "pan-africanism",
     "title": "Pan-Africanism",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A movement and tradition promoting solidarity and cooperation among African peoples and the African diaspora.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21783,14 +21783,14 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "afrocentrism",
     "title": "Afrocentrism",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An intellectual orientation placing African experiences and perspectives at the center of interpretation of African history and culture.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21804,14 +21804,14 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "centrism",
     "title": "Centrism",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A political orientation favoring positions understood as intermediate within a particular political spectrum.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21825,14 +21825,14 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "third-way",
     "title": "Third Way",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A political approach seeking to reconcile market-oriented economic policy with selected social-democratic goals.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21846,14 +21846,14 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "humanism",
     "title": "Humanism",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A diverse intellectual tradition emphasizing human agency, dignity, reason and flourishing.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21867,14 +21867,14 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "christian-humanism",
     "title": "Christian humanism",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A tradition integrating Christian theology and ethics with humanist learning and concern for human dignity.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21892,14 +21892,14 @@
       "christianity"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "communitarianism",
     "title": "Communitarianism",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A family of political and moral views emphasizing the role of communities and shared practices in shaping individuals and obligations.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21913,14 +21913,14 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "elections",
     "title": "Elections",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Institutional procedures through which eligible voters choose representatives or decide public questions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21934,14 +21934,14 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "electoral-boundary-delimitation",
     "title": "Electoral boundary delimitation",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The process of establishing or revising geographical electoral district boundaries.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21955,14 +21955,14 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "single-member-district",
     "title": "Single-member district",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An electoral district returning one representative.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21976,14 +21976,14 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "multi-member-district",
     "title": "Multi-member district",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An electoral district returning more than one representative.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21997,14 +21997,14 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "cosmopolitanism",
     "title": "Cosmopolitanism",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A family of ethical and political views holding that individuals belong to a wider human community beyond national boundaries.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22018,14 +22018,14 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "monarchy",
     "title": "Monarchy",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A form of government in which a monarch occupies the position of head of state.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22039,14 +22039,14 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "hereditary-monarchy",
     "title": "Hereditary monarchy",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A monarchy in which succession to the throne is determined primarily by rules of inheritance.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22060,14 +22060,14 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "imperial-royal-and-noble-ranks",
     "title": "Imperial, royal and noble ranks",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Hierarchical titles distinguishing positions within imperial, royal and aristocratic systems.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22081,14 +22081,14 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "autism-rights-movement",
     "title": "Autism rights movement",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A social movement advocating autistic people's rights, self-determination, accessibility and acceptance of neurological diversity.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22102,14 +22102,14 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "occidentalism",
     "title": "Occidentalism",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Representations of the West as a cultural or political category, sometimes involving reductive or hostile stereotypes.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22123,14 +22123,14 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "orientalism",
     "title": "Orientalism",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "In Said's influential critique, a discourse through which Western institutions construct and represent an imagined Orient in relation to power.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22144,14 +22144,14 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "egalitarianism",
     "title": "Egalitarianism",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A family of normative views assigning fundamental importance to equality in moral, social or political arrangements.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22165,14 +22165,14 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "postcolonialism",
     "title": "Postcolonialism",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An interdisciplinary field examining colonial power, its legacies and resistance to its cultural and political effects.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22186,14 +22186,14 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "subalterns",
     "title": "Subalterns",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Groups occupying subordinated social positions with limited access to dominant institutions and representation.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22207,14 +22207,14 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "conspiracy-theory",
     "title": "Conspiracy theory",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An explanation attributing events to secret coordination by powerful actors, often extending beyond available evidence.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22228,14 +22228,14 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "anti-nationalism",
     "title": "Anti-nationalism",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Opposition to nationalism or to treating national identity as a primary basis of political legitimacy.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22249,14 +22249,14 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "oikophobia",
     "title": "Oikophobia",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A term used in political and cultural commentary for aversion to one's own home culture or national traditions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22270,14 +22270,14 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "neoplatonism",
     "title": "Neoplatonism",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A philosophical tradition originating with Plotinus that develops Platonic metaphysics around the One, intellect and soul.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22291,14 +22291,14 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "emanationism",
     "title": "Emanationism",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A metaphysical view in which levels of reality proceed from a primary source without necessarily diminishing it.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22312,14 +22312,14 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "body-politic",
     "title": "Body politic",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A metaphor representing a political community as an organized collective body.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22333,14 +22333,14 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "executive-government",
     "title": "Executive government",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The branch or institutions responsible for implementing laws and administering public policy.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22354,14 +22354,14 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "westminster-system",
     "title": "Westminster system",
     "type": "Concepts",
     "category": "Political Science",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A parliamentary governmental tradition in which the executive is drawn from and accountable to the legislature.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22375,7 +22375,7 @@
       "political-science"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "democracy",
@@ -22404,7 +22404,7 @@
     "title": "Property-owning democracy",
     "type": "Concepts",
     "category": "Political Science / Democracy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Rawls's institutional ideal distributing productive assets and opportunities widely to prevent concentrated economic and political power.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22419,14 +22419,14 @@
       "democracy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "empowered-democracy",
     "title": "Empowered democracy",
     "type": "Concepts",
     "category": "Political Science / Democracy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Roberto Unger's proposal for institutional arrangements enabling sustained democratic experimentation and expanded participation.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22441,14 +22441,14 @@
       "democracy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "liberal-democracy",
     "title": "Liberal democracy",
     "type": "Concepts",
     "category": "Political Science / Democracy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A political system combining competitive elections with civil liberties, legal constraints on power and protection of rights.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22463,14 +22463,14 @@
       "democracy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "representative-democracy",
     "title": "Representative democracy",
     "type": "Concepts",
     "category": "Political Science / Democracy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A system in which citizens exercise political authority primarily through elected representatives.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22485,14 +22485,14 @@
       "democracy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "direct-democracy",
     "title": "Direct democracy",
     "type": "Concepts",
     "category": "Political Science / Democracy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A system or procedure allowing citizens to decide public issues directly rather than exclusively through representatives.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22507,14 +22507,14 @@
       "democracy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "participatory-democracy",
     "title": "Participatory democracy",
     "type": "Concepts",
     "category": "Political Science / Democracy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A democratic approach emphasizing citizens' active involvement in public decision-making beyond periodic elections.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22529,14 +22529,14 @@
       "democracy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "deliberative-democracy",
     "title": "Deliberative democracy",
     "type": "Concepts",
     "category": "Political Science / Democracy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A democratic theory emphasizing inclusive public reasoning and justification in legitimate collective decisions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22551,14 +22551,14 @@
       "democracy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "social-democracy",
     "title": "Social democracy",
     "type": "Concepts",
     "category": "Political Science / Democracy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A political tradition pursuing social equality and welfare through democratic institutions and regulation of a predominantly market economy.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22573,14 +22573,14 @@
       "democracy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "christian-democracy",
     "title": "Christian democracy",
     "type": "Concepts",
     "category": "Political Science / Democracy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A political tradition drawing on Christian social thought, emphasizing human dignity, solidarity and subsidiarity.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22595,14 +22595,14 @@
       "democracy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "constitutional-democracy",
     "title": "Constitutional democracy",
     "type": "Concepts",
     "category": "Political Science / Democracy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A democracy in which public authority is constrained by constitutional rules and rights.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22617,14 +22617,14 @@
       "democracy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "pluralist-democracy",
     "title": "Pluralist democracy",
     "type": "Concepts",
     "category": "Political Science / Democracy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A model of democracy emphasizing competition and bargaining among diverse organized interests.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22639,14 +22639,14 @@
       "democracy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "consensus-democracy",
     "title": "Consensus democracy",
     "type": "Concepts",
     "category": "Political Science / Democracy",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A democratic institutional model emphasizing broad agreement, power sharing and inclusion rather than concentrated majority rule.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22661,7 +22661,7 @@
       "democracy"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "liberalism",
@@ -22690,7 +22690,7 @@
     "title": "Classical liberalism",
     "type": "Concepts",
     "category": "Political Science / Liberalism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A liberal tradition emphasizing individual liberty, private property, rule of law and limited government.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22705,7 +22705,7 @@
       "liberalism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "conservative-liberalism",
@@ -22734,7 +22734,7 @@
     "title": "Constitutional liberalism",
     "type": "Concepts",
     "category": "Political Science / Liberalism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A political tradition emphasizing individual rights and constitutional limitations on arbitrary government.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22749,7 +22749,7 @@
       "liberalism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "cultural-liberalism",
@@ -22778,7 +22778,7 @@
     "title": "Economic liberalism",
     "type": "Concepts",
     "category": "Political Science / Liberalism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A doctrine emphasizing market coordination, private enterprise and freedom of economic exchange.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22793,14 +22793,14 @@
       "liberalism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "new-liberalism",
     "title": "New liberalism",
     "type": "Concepts",
     "category": "Political Science / Liberalism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A historical liberal movement emphasizing positive freedom and the social conditions necessary for effective individual liberty.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22815,14 +22815,14 @@
       "liberalism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "green-liberalism",
     "title": "Green liberalism",
     "type": "Concepts",
     "category": "Political Science / Liberalism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A political orientation combining liberal commitments to rights and freedom with ecological sustainability.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22837,14 +22837,14 @@
       "liberalism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "manchester-liberalism",
     "title": "Manchester liberalism",
     "type": "Concepts",
     "category": "Political Science / Liberalism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A nineteenth-century liberal tradition associated with free trade, opposition to protectionism and limited economic intervention.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22859,7 +22859,7 @@
       "liberalism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "muscular-liberalism",
@@ -22932,7 +22932,7 @@
     "title": "Ordoliberalism",
     "type": "Concepts",
     "category": "Political Science / Liberalism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A German liberal tradition advocating a strong legal framework to maintain competitive markets and prevent private concentrations of economic power.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22947,7 +22947,7 @@
       "liberalism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "radical-liberalism",
@@ -22976,7 +22976,7 @@
     "title": "Religious liberalism",
     "type": "Concepts",
     "category": "Political Science / Liberalism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An orientation favoring interpretive openness, individual conscience and reform within religious thought or institutions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22991,14 +22991,14 @@
       "liberalism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "secular-liberalism",
     "title": "Secular liberalism",
     "type": "Concepts",
     "category": "Political Science / Liberalism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A liberal political orientation emphasizing freedom of conscience and governmental neutrality or separation from religious authority.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -23013,14 +23013,14 @@
       "liberalism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "social-liberalism",
     "title": "Social liberalism",
     "type": "Concepts",
     "category": "Political Science / Liberalism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A liberal tradition supporting individual freedoms alongside public measures addressing social disadvantage and expanding opportunity.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -23035,7 +23035,7 @@
       "liberalism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "technoliberalism",
@@ -23109,7 +23109,7 @@
     "title": "Leninism",
     "type": "Concepts",
     "category": "Political Science / Marxism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A Marxist political tradition associated with Lenin, emphasizing revolutionary organization and a disciplined vanguard party.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -23125,14 +23125,14 @@
       "vladimir-lenin"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "stalinism",
     "title": "Stalinism",
     "type": "Concepts",
     "category": "Political Science / Marxism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The political and economic system associated with Stalin, characterized by centralized party rule, coercive collectivization and state-directed industrialization.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -23147,14 +23147,14 @@
       "marxism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "trotskyism",
     "title": "Trotskyism",
     "type": "Concepts",
     "category": "Political Science / Marxism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A Marxist tradition associated with Trotsky, emphasizing permanent revolution and criticizing Stalinist bureaucratic rule.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -23170,7 +23170,7 @@
       "leon-trotsky"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2026-12-30T15:49:09.319Z"
   },
   {
     "id": "anarcho-marxism",
