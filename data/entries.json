@@ -4096,7 +4096,7 @@
     "title": "Sylvester’s triangle problem",
     "type": "Concepts",
     "category": "Mathematics / Geometry",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A geometric probability problem asking for the probability that four random points in a convex region form a convex quadrilateral.",
     "body": "",
     "notes": "Original terminology retained; intended meaning needs confirmation.",
     "tags": [
@@ -4111,7 +4111,7 @@
       "geometry"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.971Z"
   },
   {
     "id": "algebra",
@@ -4963,7 +4963,7 @@
     "title": "Specialized calculus",
     "type": "Concepts",
     "category": "Mathematics / Calculus",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Application of differential and integral calculus to particular mathematical structures or classes of problems.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -4978,7 +4978,7 @@
       "calculus"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.971Z"
   },
   {
     "id": "miscellanea",
@@ -6197,7 +6197,7 @@
     "title": "Bernays–Tarski axiom system",
     "type": "Concepts",
     "category": "Mathematics / Set Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An axiomatization of classical propositional logic associated with Paul Bernays and Alfred Tarski.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -6212,7 +6212,7 @@
       "set-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.971Z"
   },
   {
     "id": "nbg-set-theory",
@@ -19388,7 +19388,7 @@
     "title": "Quota Borda system",
     "type": "Concepts",
     "category": "Economics / Microeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A preferential multiwinner electoral method combining quota-based election with Borda-style ranking scores.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19403,14 +19403,14 @@
       "microeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.971Z"
   },
   {
     "id": "proportionality-for-solid-coalitions",
     "title": "Proportionality for solid coalitions",
     "type": "Concepts",
     "category": "Economics / Microeconomics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An electoral criterion requiring sufficiently large groups of voters who rank a common candidate set above outsiders to receive a proportional share of seats from that set.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -19425,7 +19425,7 @@
       "microeconomics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.971Z"
   },
   {
     "id": "capability-approach",
@@ -21296,7 +21296,7 @@
     "title": "Invagination",
     "type": "Concepts",
     "category": "Sociology / Social Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Inward folding of a tissue or membrane, as occurs during embryonic gastrulation.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21311,7 +21311,7 @@
       "social-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.972Z"
   },
   {
     "id": "double-hermeneutic",
@@ -21431,7 +21431,7 @@
     "title": "Articulation",
     "type": "Concepts",
     "category": "Sociology / Social Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "In anatomy, a junction between skeletal elements that may permit movement.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21446,14 +21446,14 @@
       "social-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.972Z"
   },
   {
     "id": "action-theory",
     "title": "Action theory",
     "type": "Concepts",
     "category": "Sociology / Social Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Philosophical and social-scientific study of intentional action, agency, reasons and the explanation of behavior.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -21468,7 +21468,7 @@
       "social-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.972Z"
   },
   {
     "id": "culturology",
@@ -22910,7 +22910,7 @@
     "title": "Neoclassical liberalism",
     "type": "Concepts",
     "category": "Political Science / Liberalism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A contemporary liberal tradition combining strong market institutions and individual liberty with concern for distributive justice.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -22925,7 +22925,7 @@
       "liberalism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.972Z"
   },
   {
     "id": "ordoliberalism",
@@ -24740,7 +24740,7 @@
     "title": "Neolibertarianism",
     "type": "Concepts",
     "category": "Political Science / Libertarianism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A political tendency combining libertarian domestic policies with a more interventionist approach to foreign affairs.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -24755,7 +24755,7 @@
       "libertarianism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.972Z"
   },
   {
     "id": "paleolibertarianism",
@@ -24784,7 +24784,7 @@
     "title": "Paternalistic libertarianism",
     "type": "Concepts",
     "category": "Political Science / Libertarianism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An approach to policy that seeks to improve people's choices through choice architecture while preserving their ability to opt out.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -24799,7 +24799,7 @@
       "libertarianism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.972Z"
   },
   {
     "id": "right-libertarianism",
@@ -24894,7 +24894,7 @@
     "title": "Anarchist nationalism",
     "type": "Concepts",
     "category": "Political Science / Nationalism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A family of attempts to reconcile national self-determination or cultural autonomy with opposition to centralized state authority.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -24909,7 +24909,7 @@
       "nationalism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.972Z"
   },
   {
     "id": "authoritarian-nationalism-fascism",
@@ -25140,7 +25140,7 @@
     "title": "Ecological nationalism",
     "type": "Concepts",
     "category": "Political Science / Nationalism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Political discourse linking national identity or sovereignty to environmental protection and stewardship of territory.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -25155,7 +25155,7 @@
       "nationalism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.972Z"
   },
   {
     "id": "economic-nationalism",
@@ -25274,7 +25274,7 @@
     "title": "Internet nationalism",
     "type": "Concepts",
     "category": "Political Science / Nationalism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Expression and mobilization of nationalist identities through online networks and digital communities.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -25289,7 +25289,7 @@
       "nationalism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.972Z"
   },
   {
     "id": "left-wing-nationalism",
@@ -25342,7 +25342,7 @@
     "title": "Musical nationalism",
     "type": "Concepts",
     "category": "Political Science / Nationalism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Use of musical styles, folk traditions or historical themes to express national identity.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -25357,7 +25357,7 @@
       "nationalism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.972Z"
   },
   {
     "id": "mystic-nationalism",
@@ -25386,7 +25386,7 @@
     "title": "Neo-nationalism",
     "type": "Concepts",
     "category": "Political Science / Nationalism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Contemporary nationalist movements emphasizing national sovereignty and identity, often in response to globalization.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -25401,7 +25401,7 @@
       "nationalism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.972Z"
   },
   {
     "id": "pan-nationalism",
@@ -26078,7 +26078,7 @@
     "title": "Tort of deceit",
     "type": "Concepts",
     "category": "Law",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A civil wrong involving fraudulent misrepresentation intended to induce reliance, resulting in legally recognized loss.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26092,7 +26092,7 @@
       "law"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.972Z"
   },
   {
     "id": "philosophy",
@@ -26138,7 +26138,7 @@
     "title": "Anti-realism",
     "type": "Concepts",
     "category": "Metaphysics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A family of positions questioning the existence or mind-independence of entities or facts in a specified domain.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26147,19 +26147,21 @@
     ],
     "year": null,
     "status": "Unexplored",
-    "sources": [],
+    "sources": [
+      "https://plato.stanford.edu/entries/realism/"
+    ],
     "links": [
       "metaphysics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.972Z"
   },
   {
     "id": "conceptualism",
     "title": "Conceptualism",
     "type": "Concepts",
     "category": "Metaphysics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The view that universals exist as concepts rather than independently existing abstract entities.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26173,14 +26175,14 @@
       "metaphysics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.972Z"
   },
   {
     "id": "materialism",
     "title": "Materialism",
     "type": "Concepts",
     "category": "Metaphysics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The metaphysical view that reality is fundamentally material, with mental phenomena dependent on material processes.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26194,14 +26196,14 @@
       "metaphysics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.972Z"
   },
   {
     "id": "lucretian-materialism",
     "title": "Lucretian materialism",
     "type": "Concepts",
     "category": "Metaphysics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The Epicurean account presented by Lucretius in which natural phenomena arise from atoms moving through void rather than divine intervention.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26215,14 +26217,14 @@
       "metaphysics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.972Z"
   },
   {
     "id": "the-realms-of-being",
     "title": "The Realms of Being",
     "type": "Concepts",
     "category": "Metaphysics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "George Santayana's ontology distinguishing the realms of essence, matter, truth and spirit.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26236,14 +26238,14 @@
       "metaphysics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.972Z"
   },
   {
     "id": "aleatory-materialism",
     "title": "Aleatory materialism",
     "type": "Concepts",
     "category": "Metaphysics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Louis Althusser's late philosophy emphasizing contingency and encounters rather than predetermined historical necessity.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26257,14 +26259,14 @@
       "metaphysics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.972Z"
   },
   {
     "id": "physicalism",
     "title": "Physicalism",
     "type": "Concepts",
     "category": "Metaphysics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The thesis that everything is physical or appropriately dependent upon the physical.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26278,14 +26280,14 @@
       "metaphysics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.972Z"
   },
   {
     "id": "dualism",
     "title": "Dualism",
     "type": "Concepts",
     "category": "Metaphysics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A metaphysical position recognizing two fundamentally distinct kinds of reality or explanatory principles.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26299,14 +26301,14 @@
       "metaphysics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.972Z"
   },
   {
     "id": "dualism-in-cosmology",
     "title": "Dualism in cosmology",
     "type": "Concepts",
     "category": "Metaphysics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A cosmological outlook explaining the universe through two fundamental and often opposed principles.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26320,14 +26322,14 @@
       "metaphysics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.972Z"
   },
   {
     "id": "substance-theory",
     "title": "Substance theory",
     "type": "Concepts",
     "category": "Metaphysics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An account of objects as substances that bear properties and may persist through changes in those properties.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26341,14 +26343,14 @@
       "metaphysics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.972Z"
   },
   {
     "id": "eternalism",
     "title": "Eternalism",
     "type": "Concepts",
     "category": "Metaphysics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The view that past, present and future entities or events are equally real.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26362,14 +26364,14 @@
       "metaphysics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.972Z"
   },
   {
     "id": "correspondence-theory-of-truth",
     "title": "Correspondence theory of truth",
     "type": "Concepts",
     "category": "Metaphysics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The view that truth consists in an appropriate correspondence between a truth bearer and reality.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26383,14 +26385,14 @@
       "metaphysics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.972Z"
   },
   {
     "id": "presentism",
     "title": "Presentism",
     "type": "Concepts",
     "category": "Metaphysics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The metaphysical view that only presently existing entities exist.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26404,14 +26406,14 @@
       "metaphysics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.972Z"
   },
   {
     "id": "monism",
     "title": "Monism",
     "type": "Concepts",
     "category": "Metaphysics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The view that reality has a single fundamental kind, principle or substance.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26425,14 +26427,14 @@
       "metaphysics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.972Z"
   },
   {
     "id": "neutral-monism",
     "title": "Neutral monism",
     "type": "Concepts",
     "category": "Metaphysics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The view that mental and physical phenomena derive from a more fundamental basis that is intrinsically neither mental nor physical.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26446,14 +26448,14 @@
       "metaphysics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.972Z"
   },
   {
     "id": "anomalous-monism",
     "title": "Anomalous monism",
     "type": "Concepts",
     "category": "Metaphysics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Donald Davidson's position that mental events are physical events but mental descriptions are not governed by strict psychophysical laws.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26467,14 +26469,14 @@
       "metaphysics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.972Z"
   },
   {
     "id": "pluralism",
     "title": "Pluralism",
     "type": "Concepts",
     "category": "Metaphysics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The view that a domain requires multiple fundamental kinds, principles or explanatory frameworks rather than one.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26488,14 +26490,14 @@
       "metaphysics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.972Z"
   },
   {
     "id": "emergentism",
     "title": "Emergentism",
     "type": "Concepts",
     "category": "Metaphysics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The view that higher-level properties arise from underlying components and exhibit distinctive explanatory or causal features.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26509,14 +26511,14 @@
       "metaphysics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.972Z"
   },
   {
     "id": "truthmaker-theory",
     "title": "Truthmaker theory",
     "type": "Concepts",
     "category": "Metaphysics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The study of what entities or features of reality make propositions or other truth bearers true.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26530,14 +26532,14 @@
       "metaphysics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.973Z"
   },
   {
     "id": "panpsychism",
     "title": "Panpsychism",
     "type": "Concepts",
     "category": "Metaphysics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The view that mentality or experiential properties are fundamental and widespread in nature.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26551,7 +26553,7 @@
       "metaphysics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.973Z"
   },
   {
     "id": "structural-reality",
@@ -26579,7 +26581,7 @@
     "title": "Modal metaphysics",
     "type": "Concepts",
     "category": "Metaphysics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of the nature and foundations of possibility, necessity and contingency.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26593,14 +26595,14 @@
       "metaphysics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.973Z"
   },
   {
     "id": "actualism",
     "title": "Actualism",
     "type": "Concepts",
     "category": "Metaphysics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The view that everything that exists is actual, often combined with accounts of possibility that do not posit concrete nonactual individuals.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26614,14 +26616,14 @@
       "metaphysics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.973Z"
   },
   {
     "id": "grounding",
     "title": "Grounding",
     "type": "Concepts",
     "category": "Metaphysics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A proposed noncausal relation of metaphysical dependence explaining what holds in virtue of what.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26635,14 +26637,14 @@
       "metaphysics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.973Z"
   },
   {
     "id": "antireductionism",
     "title": "Antireductionism",
     "type": "Concepts",
     "category": "Metaphysics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Rejection of the claim that a domain can be exhaustively explained or identified with a more fundamental domain.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26656,14 +26658,14 @@
       "metaphysics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.973Z"
   },
   {
     "id": "aztec-philosophy",
     "title": "Aztec philosophy",
     "type": "Concepts",
     "category": "Metaphysics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Philosophical traditions of the Nahua peoples, including reflection on reality, knowledge, ethical conduct and human flourishing.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26677,14 +26679,14 @@
       "metaphysics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.973Z"
   },
   {
     "id": "discordianism",
     "title": "Discordianism",
     "type": "Concepts",
     "category": "Metaphysics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A modern religious and philosophical movement centered on Eris, emphasizing chaos, humor and challenges to rigid systems of belief.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26698,14 +26700,14 @@
       "metaphysics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.973Z"
   },
   {
     "id": "atomism",
     "title": "Atomism",
     "type": "Concepts",
     "category": "Metaphysics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The view that complex entities are composed of fundamental discrete units; historically associated with Leucippus and Democritus.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26719,14 +26721,14 @@
       "metaphysics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.973Z"
   },
   {
     "id": "buddhist-atomism",
     "title": "Buddhist atomism",
     "type": "Concepts",
     "category": "Metaphysics",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A family of Buddhist philosophical theories analyzing material phenomena into momentary or minimal constituent units.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26740,7 +26742,7 @@
       "metaphysics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.973Z"
   },
   {
     "id": "realism",
@@ -26791,7 +26793,7 @@
     "title": "Agential realism",
     "type": "Concepts",
     "category": "Metaphysics / Realism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Karen Barad's framework in which phenomena and their boundaries emerge through material-discursive practices rather than preexisting independent relata.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26806,14 +26808,14 @@
       "realism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.973Z"
   },
   {
     "id": "intra-action",
     "title": "Intra-action",
     "type": "Concepts",
     "category": "Metaphysics / Realism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Barad's term for processes through which interacting agencies and their boundaries become determinate, rather than assuming they exist independently beforehand.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26828,14 +26830,14 @@
       "realism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.973Z"
   },
   {
     "id": "aristotelian-realism",
     "title": "Aristotelian realism",
     "type": "Concepts",
     "category": "Metaphysics / Realism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A view of universals as real features instantiated in particulars rather than separately existing Platonic forms.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26851,14 +26853,14 @@
       "aristotle"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.973Z"
   },
   {
     "id": "australian-realism",
     "title": "Australian realism",
     "type": "Concepts",
     "category": "Metaphysics / Realism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A philosophical tradition associated with John Anderson and later Australian metaphysicians emphasizing mind-independent reality and naturalistic inquiry.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26873,14 +26875,14 @@
       "realism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.973Z"
   },
   {
     "id": "austrian-realism",
     "title": "Austrian realism",
     "type": "Concepts",
     "category": "Metaphysics / Realism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A tradition associated with Brentano and his successors emphasizing objective structures of experience, intentionality and objects of thought.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26895,14 +26897,14 @@
       "realism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.973Z"
   },
   {
     "id": "christian-realism",
     "title": "Christian realism",
     "type": "Concepts",
     "category": "Metaphysics / Realism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A theological and political tradition associated with Reinhold Niebuhr emphasizing moral responsibility alongside the limitations imposed by human sin and power.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26917,14 +26919,14 @@
       "realism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.973Z"
   },
   {
     "id": "augustinianism",
     "title": "Augustinianism",
     "type": "Concepts",
     "category": "Metaphysics / Realism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Philosophical and theological traditions drawing on Augustine's accounts of grace, knowledge, will, evil and divine reality.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26940,14 +26942,14 @@
       "augustine-of-hippo"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.973Z"
   },
   {
     "id": "augustinian-soteriology",
     "title": "Augustinian soteriology",
     "type": "Concepts",
     "category": "Metaphysics / Realism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Augustine's account of salvation emphasizing divine grace, original sin and the dependence of human redemption on God.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -26962,7 +26964,7 @@
       "realism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.973Z"
   },
   {
     "id": "augustinian-hypothesis",
@@ -27013,7 +27015,7 @@
     "title": "Common-sense realism",
     "type": "Concepts",
     "category": "Metaphysics / Realism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The view that ordinary perceptual beliefs about an external world are generally justified and need not depend on prior philosophical proof.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -27028,14 +27030,14 @@
       "realism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.973Z"
   },
   {
     "id": "capitalist-realism",
     "title": "Capitalist realism",
     "type": "Concepts",
     "category": "Metaphysics / Realism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Mark Fisher's concept of a cultural condition in which capitalism appears to be the only viable political and economic system.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -27050,7 +27052,7 @@
       "realism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.973Z"
   },
   {
     "id": "conceptualist-realism",
@@ -27101,7 +27103,7 @@
     "title": "Cornell realism",
     "type": "Concepts",
     "category": "Metaphysics / Realism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A naturalistic form of moral realism treating moral properties as real, explanatory properties not necessarily reducible to simple nonmoral definitions.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -27116,14 +27118,14 @@
       "realism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.973Z"
   },
   {
     "id": "critical-realism",
     "title": "Critical realism",
     "type": "Concepts",
     "category": "Metaphysics / Realism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A philosophy associated with Roy Bhaskar distinguishing observed events from underlying structures and causal mechanisms that exist independently of observation.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -27138,7 +27140,7 @@
       "realism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.973Z"
   },
   {
     "id": "dialectical-realism",
@@ -27189,7 +27191,7 @@
     "title": "Entity realism",
     "type": "Concepts",
     "category": "Metaphysics / Realism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A philosophy of science emphasizing justified belief in theoretical entities, particularly when they can be experimentally manipulated, without requiring belief in entire theories.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -27204,14 +27206,14 @@
       "realism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.973Z"
   },
   {
     "id": "epistemic-structural-realism",
     "title": "Epistemic structural realism",
     "type": "Concepts",
     "category": "Metaphysics / Realism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The view that science can disclose the relational structure of reality even when the intrinsic nature of its entities remains unknown.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -27226,14 +27228,14 @@
       "realism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.973Z"
   },
   {
     "id": "ontic-structural-realism",
     "title": "Ontic structural realism",
     "type": "Concepts",
     "category": "Metaphysics / Realism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The view that relational structure is metaphysically fundamental, with objects derivative or dependent upon that structure.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -27248,14 +27250,14 @@
       "realism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.973Z"
   },
   {
     "id": "epistemological-realism",
     "title": "Epistemological realism",
     "type": "Concepts",
     "category": "Metaphysics / Realism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The view that knowledge can concern a reality that exists independently of the knowing subject.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -27270,7 +27272,7 @@
       "realism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.973Z"
   },
   {
     "id": "hermeneutic-realism",
@@ -27299,7 +27301,7 @@
     "title": "Internal/pragmatic realism",
     "type": "Concepts",
     "category": "Metaphysics / Realism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Hilary Putnam's approach rejecting a uniquely privileged description of reality while retaining objective truth within conceptual practices.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -27314,14 +27316,14 @@
       "realism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.973Z"
   },
   {
     "id": "local-realism",
     "title": "Local realism",
     "type": "Concepts",
     "category": "Metaphysics / Realism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "In discussions of Bell's theorem, a family of assumptions combining locality with realist or hidden-variable accounts of measurement outcomes.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -27336,7 +27338,7 @@
       "realism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.973Z"
   },
   {
     "id": "logical-realism",
@@ -27387,7 +27389,7 @@
     "title": "Metaphysical realism",
     "type": "Concepts",
     "category": "Metaphysics / Realism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The view that at least some constituents or structures of reality exist independently of our beliefs and conceptual schemes.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -27397,19 +27399,21 @@
     ],
     "year": null,
     "status": "Unexplored",
-    "sources": [],
+    "sources": [
+      "https://plato.stanford.edu/entries/realism-sem-challenge/"
+    ],
     "links": [
       "realism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.973Z"
   },
   {
     "id": "modal-realism",
     "title": "Modal realism",
     "type": "Concepts",
     "category": "Metaphysics / Realism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "David Lewis's theory that possible worlds are concrete realities of the same general kind as the actual world.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -27424,14 +27428,14 @@
       "realism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.974Z"
   },
   {
     "id": "model-dependent-realism",
     "title": "Model-dependent realism",
     "type": "Concepts",
     "category": "Metaphysics / Realism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An approach associated with Hawking and Mlodinow treating physical descriptions as model-based and evaluating models by their explanatory and predictive success.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -27446,14 +27450,14 @@
       "realism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.974Z"
   },
   {
     "id": "moderate-realism",
     "title": "Moderate realism",
     "type": "Concepts",
     "category": "Metaphysics / Realism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A theory of universals holding that common natures are instantiated in particulars rather than existing separately from them.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -27468,14 +27472,14 @@
       "realism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.974Z"
   },
   {
     "id": "moral-realism",
     "title": "Moral realism",
     "type": "Concepts",
     "category": "Metaphysics / Realism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The view that at least some moral judgments are true and their truth is not merely a matter of individual approval.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -27490,14 +27494,14 @@
       "realism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.974Z"
   },
   {
     "id": "homeostatic-property-cluster-theory",
     "title": "Homeostatic property cluster theory",
     "type": "Concepts",
     "category": "Metaphysics / Realism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Richard Boyd's account of natural kinds as clusters of properties whose recurring association is sustained by underlying causal mechanisms.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -27512,7 +27516,7 @@
       "realism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.974Z"
   },
   {
     "id": "mystical-realism",
@@ -27541,7 +27545,7 @@
     "title": "Naïve realism",
     "type": "Concepts",
     "category": "Metaphysics / Realism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A theory of perception holding that veridical experience directly involves mind-independent objects and their properties.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -27556,14 +27560,14 @@
       "realism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.974Z"
   },
   {
     "id": "new-realism",
     "title": "New realism",
     "type": "Concepts",
     "category": "Metaphysics / Realism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A label for philosophical movements rejecting idealism or constructivism and defending the independence of reality, including early twentieth-century American New Realism.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -27578,14 +27582,14 @@
       "realism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.974Z"
   },
   {
     "id": "peircean-realism",
     "title": "Peircean realism",
     "type": "Concepts",
     "category": "Metaphysics / Realism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Peirce's view that reality is independent of individual opinion and that inquiry can converge toward truth, including truths about real generals.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -27600,14 +27604,14 @@
       "realism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.974Z"
   },
   {
     "id": "perspectival-realism",
     "title": "Perspectival realism",
     "type": "Concepts",
     "category": "Metaphysics / Realism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The view that scientific knowledge is obtained through historically situated perspectives while still providing genuine access to reality.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -27622,14 +27626,14 @@
       "realism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.974Z"
   },
   {
     "id": "platonic-realism",
     "title": "Platonic realism",
     "type": "Concepts",
     "category": "Metaphysics / Realism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The view that universals or abstract entities exist independently of particular instances and human thought.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -27639,20 +27643,22 @@
     ],
     "year": null,
     "status": "Unexplored",
-    "sources": [],
+    "sources": [
+      "https://plato.stanford.edu/entries/metaphysics/"
+    ],
     "links": [
       "realism",
       "plato"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.974Z"
   },
   {
     "id": "abstract-object-theory",
     "title": "Abstract object theory",
     "type": "Concepts",
     "category": "Metaphysics / Realism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Metaphysical study of nonconcrete entities such as numbers, properties and propositions, including theories of their existence and identity.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -27667,14 +27673,14 @@
       "realism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.974Z"
   },
   {
     "id": "nonexistent-objects",
     "title": "Nonexistent objects",
     "type": "Concepts",
     "category": "Metaphysics / Realism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Objects of thought or reference that do not exist, whose apparent properties and logical status raise problems for ontology.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -27689,14 +27695,14 @@
       "realism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.974Z"
   },
   {
     "id": "meinongs-jungle",
     "title": "Meinong's jungle",
     "type": "Concepts",
     "category": "Metaphysics / Realism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A metaphor for the extensive ontology of objects associated with Meinongian theories, including objects that lack existence or are impossible.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -27711,7 +27717,7 @@
       "realism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.974Z"
   },
   {
     "id": "pluralistic-realism",
@@ -27740,7 +27746,7 @@
     "title": "Quasi-realism",
     "type": "Concepts",
     "category": "Metaphysics / Realism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Simon Blackburn's expressivist project explaining how moral discourse can exhibit realist-seeming features without positing independent moral facts.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -27755,7 +27761,7 @@
       "realism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.974Z"
   },
   {
     "id": "rational-realism",
@@ -27916,7 +27922,7 @@
     "title": "Scientific realism",
     "type": "Concepts",
     "category": "Metaphysics / Realism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The view that successful scientific theories aim at truth about observable and unobservable reality and can warrant belief in their central claims.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -27931,7 +27937,7 @@
       "realism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.974Z"
   },
   {
     "id": "musgraves-scientific-realism",
@@ -27960,7 +27966,7 @@
     "title": "Scotistic realism",
     "type": "Concepts",
     "category": "Metaphysics / Realism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Duns Scotus's account of common natures as real in particulars, with individual entities distinguished by their haecceity.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -27975,7 +27981,7 @@
       "realism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.974Z"
   },
   {
     "id": "semantic-realism-epistemology",
@@ -28048,7 +28054,7 @@
     "title": "Set-theoretic realism",
     "type": "Concepts",
     "category": "Metaphysics / Realism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The view that sets and set-theoretic facts exist independently of mathematical thought or convention.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -28063,14 +28069,14 @@
       "realism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.974Z"
   },
   {
     "id": "speculative-realism",
     "title": "Speculative realism",
     "type": "Concepts",
     "category": "Metaphysics / Realism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A diverse contemporary philosophical movement challenging the restriction of philosophy to correlations between thought and being.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -28085,7 +28091,7 @@
       "realism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.974Z"
   },
   {
     "id": "spiritual-realism",
@@ -28158,7 +28164,7 @@
     "title": "Transcendental realism",
     "type": "Concepts",
     "category": "Metaphysics / Realism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "In Kant's terminology, the position that treats appearances as things in themselves rather than as objects conditioned by human forms of intuition.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -28173,7 +28179,7 @@
       "realism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.974Z"
   },
   {
     "id": "truth-value-link-realism",
@@ -28225,7 +28231,7 @@
     "title": "Mereology",
     "type": "Concepts",
     "category": "Metaphysics / Ontology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Formal study of parts, wholes and relations of parthood and composition.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -28240,14 +28246,14 @@
       "ontology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.974Z"
   },
   {
     "id": "gunk",
     "title": "Gunk",
     "type": "Concepts",
     "category": "Metaphysics / Ontology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Matter or an entity every part of which has a further proper part, so that no ultimate indivisible parts exist.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -28262,14 +28268,14 @@
       "ontology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.974Z"
   },
   {
     "id": "formal-ontology",
     "title": "Formal ontology",
     "type": "Concepts",
     "category": "Metaphysics / Ontology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Study of general categories and structural relations of being using explicit formal methods.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -28284,14 +28290,14 @@
       "ontology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.974Z"
   },
   {
     "id": "mereotopology",
     "title": "Mereotopology",
     "type": "Concepts",
     "category": "Metaphysics / Ontology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A formal framework combining parthood relations with topological notions such as connection and boundary.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -28306,14 +28312,14 @@
       "ontology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.974Z"
   },
   {
     "id": "intrinsic-and-extrinsic-properties",
     "title": "Intrinsic and extrinsic properties",
     "type": "Concepts",
     "category": "Metaphysics / Ontology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Intrinsic properties belong to an entity in virtue of how it is itself, whereas extrinsic properties depend on relations to other entities or circumstances.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -28328,14 +28334,14 @@
       "ontology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.974Z"
   },
   {
     "id": "identity-of-indiscernibles",
     "title": "Identity of indiscernibles",
     "type": "Concepts",
     "category": "Metaphysics / Ontology",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The principle that distinct entities cannot share every property, subject to qualifications about which properties count.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -28350,14 +28356,14 @@
       "ontology"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.974Z"
   },
   {
     "id": "bundle-theory",
     "title": "Bundle Theory",
     "type": "Concepts",
     "category": "Metaphysics / Bundle Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The view that an object consists of a collection of properties rather than a distinct underlying substratum.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -28372,14 +28378,14 @@
       "metaphysics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.974Z"
   },
   {
     "id": "humean-bundle-theory",
     "title": "Humean bundle theory",
     "type": "Concepts",
     "category": "Metaphysics / Bundle Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An account of the self as a succession or collection of perceptions without an independently discoverable enduring substance.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -28395,14 +28401,14 @@
       "david-hume"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.974Z"
   },
   {
     "id": "bundle-theory-of-objects",
     "title": "Bundle theory of objects",
     "type": "Concepts",
     "category": "Metaphysics / Bundle Theory",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The metaphysical account of ordinary objects as bundles of co-instantiated properties or tropes.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -28417,7 +28423,7 @@
       "bundle-theory"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.974Z"
   },
   {
     "id": "phenomenal-bundle-theory",
@@ -28490,7 +28496,7 @@
     "title": "Actual idealism",
     "type": "Concepts",
     "category": "Metaphysics / Idealism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Giovanni Gentile's idealism identifying concrete reality with the ongoing act of thinking rather than independently given objects.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -28505,14 +28511,14 @@
       "idealism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.974Z"
   },
   {
     "id": "british-idealism",
     "title": "British idealism",
     "type": "Concepts",
     "category": "Metaphysics / Idealism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A philosophical movement associated with Bradley, Green and Bosanquet emphasizing the systematic and relational character of reality and experience.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -28527,14 +28533,14 @@
       "idealism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.975Z"
   },
   {
     "id": "german-idealism",
     "title": "German idealism",
     "type": "Concepts",
     "category": "Metaphysics / Idealism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The philosophical tradition developing from Kant through Fichte, Schelling and Hegel, examining the relation of thought, freedom and reality.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -28549,14 +28555,14 @@
       "idealism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.975Z"
   },
   {
     "id": "dialectic",
     "title": "Dialectic",
     "type": "Concepts",
     "category": "Metaphysics / Idealism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A method of reasoning or development through tensions, oppositions and their examination or transformation.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -28571,14 +28577,14 @@
       "idealism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.975Z"
   },
   {
     "id": "absolute-idealism",
     "title": "Absolute idealism",
     "type": "Concepts",
     "category": "Metaphysics / Idealism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The view associated with Hegel and later idealists that reality is an intelligible, comprehensive whole in which apparent divisions are ultimately integrated.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -28594,14 +28600,14 @@
       "georg-wilhelm-friedrich-hegel"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.975Z"
   },
   {
     "id": "hegelianism",
     "title": "Hegelianism",
     "type": "Concepts",
     "category": "Metaphysics / Idealism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Philosophical traditions developing Hegel's accounts of dialectical development, freedom, history and the systematic character of thought.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -28616,14 +28622,14 @@
       "idealism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.975Z"
   },
   {
     "id": "libertarian-free-will",
     "title": "Libertarian Free Will",
     "type": "Concepts",
     "category": "Metaphysics / Libertarian Free Will",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The incompatibilist position that free will exists and is incompatible with causal determinism.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -28638,14 +28644,14 @@
       "metaphysics"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.975Z"
   },
   {
     "id": "agent-causal-libertarianism",
     "title": "Agent-causal libertarianism",
     "type": "Concepts",
     "category": "Metaphysics / Libertarian Free Will",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The view that free actions can originate through irreducible causal powers of agents rather than solely through prior events.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -28660,14 +28666,14 @@
       "libertarian-free-will"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.975Z"
   },
   {
     "id": "event-causal-libertarianism",
     "title": "Event-causal libertarianism",
     "type": "Concepts",
     "category": "Metaphysics / Libertarian Free Will",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An account of free will in which actions arise from indeterministic causal processes involving events such as deliberation and intention.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -28682,14 +28688,14 @@
       "libertarian-free-will"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.975Z"
   },
   {
     "id": "non-causal-libertarianism",
     "title": "Non-causal libertarianism",
     "type": "Concepts",
     "category": "Metaphysics / Libertarian Free Will",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The view that some free actions are intentional but need not be caused by prior events or by an agent as a substance.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -28704,7 +28710,7 @@
       "libertarian-free-will"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.975Z"
   },
   {
     "id": "reasons-responsive-libertarianism",
@@ -28887,7 +28893,7 @@
     "title": "Causal determinism",
     "type": "Concepts",
     "category": "Metaphysics / Determinism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The thesis that the state of the world at a time together with the laws of nature entails its subsequent states.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -28902,14 +28908,14 @@
       "determinism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.975Z"
   },
   {
     "id": "principle-of-alternate-possibilities",
     "title": "Principle of alternate possibilities",
     "type": "Concepts",
     "category": "Metaphysics / Determinism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The principle that a person is morally responsible for an action only if they could have acted otherwise.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -28924,14 +28930,14 @@
       "determinism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.975Z"
   },
   {
     "id": "hard-determinism",
     "title": "Hard determinism",
     "type": "Concepts",
     "category": "Metaphysics / Determinism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The position that determinism is true and excludes the free will required for moral responsibility.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -28946,14 +28952,14 @@
       "determinism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.975Z"
   },
   {
     "id": "soft-determinism",
     "title": "Soft determinism",
     "type": "Concepts",
     "category": "Metaphysics / Determinism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The position that determinism is true but compatible with free will.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -28968,14 +28974,14 @@
       "determinism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.975Z"
   },
   {
     "id": "scientific-determinism",
     "title": "Scientific determinism",
     "type": "Concepts",
     "category": "Metaphysics / Determinism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The view that natural events are fixed by antecedent conditions and scientific laws, distinguished from mere predictability.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -28990,14 +28996,14 @@
       "determinism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.975Z"
   },
   {
     "id": "biological-determinism",
     "title": "Biological determinism",
     "type": "Concepts",
     "category": "Metaphysics / Determinism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The claim that biological factors determine human traits or behavior, often criticized for neglecting environmental and social influences.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -29012,14 +29018,14 @@
       "determinism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.975Z"
   },
   {
     "id": "psychological-determinism",
     "title": "Psychological determinism",
     "type": "Concepts",
     "category": "Metaphysics / Determinism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The view that choices and actions are determined by antecedent psychological conditions such as motives and beliefs.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -29034,14 +29040,14 @@
       "determinism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.975Z"
   },
   {
     "id": "environmental-determinism",
     "title": "Environmental determinism",
     "type": "Concepts",
     "category": "Metaphysics / Determinism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The view that physical environmental conditions determine social or cultural development, often criticized for oversimplifying historical processes.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -29056,14 +29062,14 @@
       "determinism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.975Z"
   },
   {
     "id": "theological-determinism",
     "title": "Theological determinism",
     "type": "Concepts",
     "category": "Metaphysics / Determinism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The view that divine will or decree determines all events.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -29078,14 +29084,14 @@
       "determinism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.975Z"
   },
   {
     "id": "logical-determinism",
     "title": "Logical determinism",
     "type": "Concepts",
     "category": "Metaphysics / Determinism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The view that the truth of propositions about future events entails that those events are already fixed.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -29100,14 +29106,14 @@
       "determinism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.975Z"
   },
   {
     "id": "fatalism",
     "title": "Fatalism",
     "type": "Concepts",
     "category": "Metaphysics / Determinism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The view that certain outcomes are unavoidable regardless of what agents do.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -29122,14 +29128,14 @@
       "determinism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.975Z"
   },
   {
     "id": "ajivika",
     "title": "Ajivika",
     "type": "Concepts",
     "category": "Metaphysics / Determinism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An ancient Indian philosophical and ascetic tradition associated with Makkhali Gosala and a doctrine of cosmic destiny.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -29144,14 +29150,14 @@
       "determinism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.975Z"
   },
   {
     "id": "linguistic-determinism",
     "title": "Linguistic determinism",
     "type": "Concepts",
     "category": "Metaphysics / Determinism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The strong thesis that the structure of a language determines the thought of its speakers.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -29166,14 +29172,14 @@
       "determinism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.975Z"
   },
   {
     "id": "linguistic-relativity",
     "title": "Linguistic relativity",
     "type": "Concepts",
     "category": "Metaphysics / Determinism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The hypothesis that linguistic categories can influence habitual thought and perception without necessarily determining them.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -29188,14 +29194,14 @@
       "determinism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.975Z"
   },
   {
     "id": "compatibilism",
     "title": "Compatibilism",
     "type": "Concepts",
     "category": "Metaphysics / Determinism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The view that free will or moral responsibility can coexist with causal determinism.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -29210,14 +29216,14 @@
       "determinism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.975Z"
   },
   {
     "id": "incompatibilism",
     "title": "Incompatibilism",
     "type": "Concepts",
     "category": "Metaphysics / Determinism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The view that causal determinism and free will of the relevant kind cannot both obtain.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -29232,14 +29238,14 @@
       "determinism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.975Z"
   },
   {
     "id": "agent-causal-theory",
     "title": "Agent causal theory",
     "type": "Concepts",
     "category": "Metaphysics / Determinism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An account of action in which agents themselves exercise causal powers not reducible to event causation.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -29254,7 +29260,7 @@
       "determinism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.975Z"
   },
   {
     "id": "agent-non-causal-theory",
@@ -29350,7 +29356,7 @@
     "title": "Absurdism",
     "type": "Concepts",
     "category": "Metaphysics / Existentialism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The philosophical view associated with Camus that human demands for meaning confront a world that offers no guaranteed ultimate answer.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -29365,14 +29371,14 @@
       "existentialism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.975Z"
   },
   {
     "id": "abandonment",
     "title": "Abandonment",
     "type": "Concepts",
     "category": "Metaphysics / Existentialism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "In Sartrean existentialism, the condition of lacking a divine or predetermined moral authority and having to assume responsibility for one's choices.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -29387,14 +29393,14 @@
       "existentialism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.975Z"
   },
   {
     "id": "alterity",
     "title": "Alterity",
     "type": "Concepts",
     "category": "Metaphysics / Existentialism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The philosophical concept of otherness, especially the irreducible difference of another person or perspective.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -29409,14 +29415,14 @@
       "existentialism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.976Z"
   },
   {
     "id": "anguish",
     "title": "Anguish",
     "type": "Concepts",
     "category": "Metaphysics / Existentialism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "In existentialism, anxiety arising from awareness of freedom, responsibility and the contingency of one's choices.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -29431,14 +29437,14 @@
       "existentialism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.976Z"
   },
   {
     "id": "apeirophobia",
     "title": "Apeirophobia",
     "type": "Concepts",
     "category": "Metaphysics / Existentialism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Intense fear of infinity or eternity.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -29453,14 +29459,14 @@
       "existentialism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.976Z"
   },
   {
     "id": "apollonian-and-dionysian",
     "title": "Apollonian and Dionysian",
     "type": "Concepts",
     "category": "Metaphysics / Existentialism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Nietzsche's contrast between artistic principles of order, individuation and form on one hand and ecstatic dissolution and excess on the other.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -29476,14 +29482,14 @@
       "friedrich-nietzsche"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.976Z"
   },
   {
     "id": "authenticity",
     "title": "Authenticity",
     "type": "Concepts",
     "category": "Metaphysics / Existentialism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "An existential ideal of owning one's choices and manner of existence rather than unreflectively conforming to external expectations.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -29498,14 +29504,14 @@
       "existentialism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.976Z"
   },
   {
     "id": "cosmicism",
     "title": "Cosmicism",
     "type": "Concepts",
     "category": "Metaphysics / Existentialism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A literary and philosophical outlook associated with H. P. Lovecraft emphasizing human insignificance in an indifferent cosmos.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -29520,14 +29526,14 @@
       "existentialism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.976Z"
   },
   {
     "id": "philosophy-of-dialogue",
     "title": "Philosophy of dialogue",
     "type": "Concepts",
     "category": "Metaphysics / Existentialism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "A tradition emphasizing interpersonal encounter and dialogical relations as fundamental to human existence, notably in Martin Buber.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -29542,14 +29548,14 @@
       "existentialism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.976Z"
   },
   {
     "id": "immanence",
     "title": "Immanence",
     "type": "Concepts",
     "category": "Metaphysics / Existentialism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "The condition of being inherent within a domain or reality rather than existing beyond it.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -29564,14 +29570,14 @@
       "existentialism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.976Z"
   },
   {
     "id": "plane-of-immanence",
     "title": "Plane of immanence",
     "type": "Concepts",
     "category": "Metaphysics / Existentialism",
-    "summary": "Imported study topic; definition and references pending.",
+    "summary": "Deleuze and Guattari's concept of a nontranscendent field on which philosophical concepts and processes of becoming are articulated.",
     "body": "",
     "notes": "Imported from personal master knowledge map.",
     "tags": [
@@ -29586,7 +29592,7 @@
       "existentialism"
     ],
     "favorite": false,
-    "updated": "2026-12-27T00:00:00Z"
+    "updated": "2027-01-01T15:44:00.976Z"
   },
   {
     "id": "epistemology",
